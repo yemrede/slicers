@@ -1,0 +1,31 @@
+{
+ "script": "[[s:v:./clean/a_hook.mp4@0@0]][[hook]]{Ci Ti Ey Six'te|GTA 6'da} araçların gizli tuşları! [[s:v:./clean/b_sig.mp4@0@0]][[ov:v1]]Bir: Yön tuşunda sağa ya da sola bas, sinyal yanar; [[s:v:./clean/b_sig2.mp4@0@0]]tekrar basınca söner. [[s:v:./clean/c_menu.mp4@0@0]][[ov:v2]]İki: Yön tuşunda solu basılı tut, sağ çubuğu yukarı it; gizli araç menüsü açılır. [[s:v:./clean/c_menu2.mp4@0@0]]Farlar, dörtlüler, neon, motor ve cam burada. [[s:v:./clean/d_eng2.mp4@0@0]][[ov:v3]]Üç: Araçtan inerken üçgene iki kez bas, [[s:v:./clean/d_eng.mp4@0@0]]motor çalışır kalır. [[s:v:./clean/e_trunk.mp4@0@0]][[ov:v4]]Dört: Arabanın arkasında üçgene bas, bagaja silahlarını sakla. [[s:v:./clean/f_cta.mp4@0@0]][[ov:none]][[cta]]Hangisini bilmiyordun? Yorumlara yaz!",
+ "voice_file": "./v/nil.mp3",
+ "tag": "GİZLİ TUŞLAR #3 • ARAÇLAR",
+ "hook_lines": [
+  [
+   "GİZLİ TUŞLAR #3",
+   [
+    255,
+    222,
+    0
+   ]
+  ],
+  [
+   "ARAÇLAR",
+   [
+    255,
+    255,
+    255
+   ]
+  ]
+ ],
+ "hook_until": 3.0,
+ "cta_lines": [
+  "HANGİSİNİ",
+  "BİLMİYORDUN?"
+ ],
+ "cta_sub": "1-4 YORUMLARA YAZ",
+ "caption_y": 1430,
+ "out": "GTA6_gizli_tuslar_3_araclar.mp4"
+}

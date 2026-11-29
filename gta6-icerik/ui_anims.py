@@ -764,3 +764,39 @@ OVERLAYS.update({
  "q3": _ps5(3, "KONTROLCÜ POLİS TELSİZİ", "AYARLAR › SES › AÇ", [("t","Ses › Controller Cop Scanner: AÇ")], _speaker, (30, 140, 200)),
  "q4": _ps5(4, "TETİK DİRENCİNİ KAPAT", "PARMAKLARIN YORULMASIN", [("trig","L2"),("trig","R2"),("t","direnç: KAPAT")], None, (40, 150, 90)),
 })
+
+# --- Para bugu (çanta katlama) ---
+def _step(n, title, sub, ps=None, xb=None, color=(200, 0, 20)):
+    def f(fr, t, dur, font):
+        _rank(fr, n, t, font)
+        if ps: _btn_panel(fr, t, font, ps, xb)
+        _card(fr, title, sub if (sub and t > dur * 0.3) else None, t, font, color)
+    return f
+
+def _money_pop(fr, t, font, a, b):
+    d = ImageDraw.Draw(fr, "RGBA"); k = ease(min(1, t / 0.3))
+    y = 700; f = font(110)
+    txt = a if t < 1.0 else b
+    w = d.textbbox((0, 0), txt, font=f)[2]
+    x = (W - w) // 2
+    d.rounded_rectangle([x - 40, y - 20, x + w + 40, y + 140], 40, fill=(10, 8, 25, int(210 * k)))
+    d.text((x, y), txt, font=f, fill=(90, 230, 120) if t >= 1.0 else WHITE, stroke_width=6, stroke_fill=(0, 0, 0))
+    if t >= 1.0:
+        fx = font(70); d.text((x + w + 50, y - 40), "x2", font=fx, fill=YELLOW, stroke_width=5, stroke_fill=(0, 0, 0))
+
+OVERLAYS.update({
+ "b1": _step(1, "PARA / MÜCEVHER DOLU ÇANTA", "SIRTINDA OLSUN", color=(200, 120, 0)),
+ "b2": _step(2, "ÇÖMEL, HİÇ KIPIRDAMA", None, [("ps","o")], [("xb","B")], (120, 60, 220)),
+ "b3": _step(3, "ÇARKTAN ÇANTAYI SEÇ", "BASILI TUTUP YERE BIRAK", [("trig","L1"),("t","basılı"),("t","→"),("ps","o"),("t","basılı")], [("trig","LB"),("t","basılı"),("t","→"),("xb","B"),("t","basılı")], (200, 0, 20)),
+ "b4": _step(4, "SADECE KAMERAYI ÇEVİR", "ÇANTAYI GERİ AL", color=(30, 140, 200)),
+ "b5": lambda fr, t, dur, font: (_money_pop(fr, t, font, "6.720$", "14.280$"), _card(fr, "DEĞER KATLANIYOR!", "TEKRARLA", t, font, (40, 150, 90))),
+ "bw": lambda fr, t, dur, font: _card(fr, "⚠ BÖLÜM 1'DE YAPMA", "BİR SINIRDA DURUYOR" if t > dur * 0.4 else None, t, font, (200, 0, 20)),
+})
+
+# --- Gizli Tuşlar #3: Araçlar ---
+OVERLAYS.update({
+ "v1": _tus(1, "SİNYAL", "TEKRAR BAS = SÖNER", [("dpad","L"),("t","/"),("dpad","R")], [("dpad","L"),("t","/"),("dpad","R")], (230, 140, 0)),
+ "v2": _tus(2, "GİZLİ ARAÇ MENÜSÜ", "FAR • DÖRTLÜ • NEON • MOTOR • CAM", [("dpad","L"),("t","basılı +"),("t","sağ çubuk ↑")], [("dpad","L"),("t","basılı +"),("t","sağ çubuk ↑")], (200, 0, 20)),
+ "v3": _tus(3, "MOTOR ÇALIŞIR KALSIN", "İNERKEN İKİ KEZ BAS", [("ps","tri"),("ps","tri"),("t","x2")], [("xb","Y"),("xb","Y"),("t","x2")], (40, 150, 90)),
+ "v4": _tus(4, "BAGAJA SİLAH SAKLA", "ARABANIN ARKASINDA", [("ps","tri")], [("xb","Y")], (120, 60, 220)),
+})

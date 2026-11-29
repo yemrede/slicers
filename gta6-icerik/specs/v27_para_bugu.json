@@ -1,0 +1,31 @@
+{
+ "script": "[[s:v:./clean/a_hook.mp4@0@0]][[hook]]{Ci Ti Ey Six'te|GTA 6'da} çantadaki parayı katlayan bug bulundu! [[s:v:./clean/b_walk.mp4@0@0]][[ov:b1]]Sırtında para ya da mücevher dolu bir çanta olsun. [[s:v:./clean/c_crouch.mp4@0@0]][[ov:b2]]Çömel, hiç kıpırdamadan [[s:v:./clean/d_wheel.mp4@0@0]][[ov:b3]]eşya çarkından çantayı seç [[s:v:./clean/e_panel.mp4@0@700]]ve daireyi basılı tutup yere bırak. [[s:v:./clean/f_pick.mp4@0@0]][[ov:b4]]Sadece kamerayı çevir, çantayı geri al. [[s:v:./clean/h_val2.mp4@0@0]][[ov:b5]]Değer ikiye katlanıyor! [[s:v:./clean/i_sell.mp4@0@520]][[ov:bw]]Bir sınırda duruyor ve Bölüm 1'de yapma, para siliniyor. [[s:v:./clean/j_cta.mp4@0@0]][[ov:none]][[cta]]Rockstar yakında kapatabilir. Denedin mi? Yorumlara yaz!",
+ "voice_file": "./v/nil.mp3",
+ "tag": "SINIRSIZ PARA BUGU",
+ "hook_lines": [
+  [
+   "SINIRSIZ PARA BUGU",
+   [
+    255,
+    222,
+    0
+   ]
+  ],
+  [
+   "ÇANTAYI KATLA!",
+   [
+    255,
+    255,
+    255
+   ]
+  ]
+ ],
+ "hook_until": 3.0,
+ "cta_lines": [
+  "YAMA GELMEDEN",
+  "DENEDİN Mİ?"
+ ],
+ "cta_sub": "YORUMLARA YAZ",
+ "caption_y": 1430,
+ "out": "GTA6_para_bugu.mp4"
+}
