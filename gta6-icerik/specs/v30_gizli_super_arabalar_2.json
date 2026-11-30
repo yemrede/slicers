@@ -1,0 +1,31 @@
+{
+ "script": "[[s:v:./clean/a_hook.mp4@0@0]][[hook]]{Ci Ti Ey Six'in|GTA 6'nın} gizli süper arabaları, Bölüm 2! [[s:v:./clean/b_map.mp4@0@0]][[ov:g21]]Bir: Rialto Islands'taki malikanenin garajında [[s:v:./clean/b_door.mp4@0@0]]altın Pegassi Toros. Kapı kilitli, Key Cloner lazım. [[s:v:./clean/c_sneak.mp4@0@0]][[ov:g22]]İki: Randy'nin istek listesindeki Pegassi Infernus, [[s:v:./clean/c_car.mp4@0@0]]Crosstown polis otoparkının üst katında; polislere görünmeden gir. [[s:v:./clean/d_fence.mp4@0@0]][[ov:g23]]Üç: adalardaki bir malikanenin çitinin ardında [[s:v:./clean/d_car.mp4@0@0]]Royal Ruby Emerus. [[s:v:./clean/e_panel.mp4@0@0]][[ov:g2w]]Kaydettirmezsen araba kaybolur! [[s:v:./clean/f_cta.mp4@0@0]][[ov:none]][[cta]]Hangisini alırdın? Bir, iki ya da üç, yorumlara yaz!",
+ "voice_file": "./v/nil.mp3",
+ "tag": "GİZLİ SÜPER ARABALAR • BÖLÜM 2",
+ "hook_lines": [
+  [
+   "GİZLİ SÜPER ARABALAR",
+   [
+    255,
+    222,
+    0
+   ]
+  ],
+  [
+   "BÖLÜM 2",
+   [
+    255,
+    255,
+    255
+   ]
+  ]
+ ],
+ "hook_until": 3.0,
+ "cta_lines": [
+  "HANGİSİNİ",
+  "ALIRDIN?"
+ ],
+ "cta_sub": "1, 2, 3 YORUMLARA YAZ",
+ "caption_y": 1430,
+ "out": "GTA6_gizli_super_arabalar_2.mp4"
+}

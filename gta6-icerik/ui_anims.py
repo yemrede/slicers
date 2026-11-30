@@ -837,3 +837,11 @@ OVERLAYS.update({
  "w5": _wi("YA LUCIA'YA HİÇ GİTMESEYDİ…", None, False, (30, 90, 160)),
  "w6": _wi("ROCKSTAR BU SONU VERMEDİ", None, False, (200, 0, 20)),
 })
+
+# --- Gizli süper arabalar 2 ---
+OVERLAYS.update({
+ "g21": lambda fr, t, dur, font: (_rank(fr, 1, t, font), _card(fr, "ALTIN PEGASSI TOROS", "RIALTO ISLANDS • KEY CLONER" if t > dur * 0.3 else None, t, font, (200, 150, 0))),
+ "g22": lambda fr, t, dur, font: (_rank(fr, 2, t, font), _card(fr, "PEGASSI INFERNUS", "POLİS OTOPARKI 7. KAT" if t > dur * 0.3 else None, t, font, (120, 60, 220))),
+ "g23": lambda fr, t, dur, font: (_rank(fr, 3, t, font), _card(fr, "ROYAL RUBY EMERUS", "MALİKANE ÇİTİNİN ARDINDA" if t > dur * 0.3 else None, t, font, (200, 0, 20))),
+ "g2w": lambda fr, t, dur, font: _card(fr, "KAYDETTİR YOKSA KAYBOLUR", "TOROS KAYDI: 29.900$" if t > dur * 0.3 else None, t, font, (200, 0, 20)),
+})
