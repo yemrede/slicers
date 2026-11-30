@@ -1,0 +1,31 @@
+{
+ "script": "[[s:v:./clean/a_mandy.mp4@0@0]][[hook]][[ov:w0]]Oyunun başlarında hangimiz Mandy sahnesini unutabilir ki? [[s:v:./clean/b_bed.mp4@0@0]]Ve Mandy, Jason'ı hiç unutmadı. [[s:v:./clean/c_msg.mp4@0@0]][[ov:w1]]İlerleyen bölümlerde ona mesaj atmaya devam ediyor. [[s:v:./clean/d_walk.mp4@0@0]][[ov:w2]]Jason gidiyor… [[s:v:./clean/e_door.mp4@0@0]][[ov:w3]]Kapı yavaşça açılıyor… ve o an hepimizin yüzünde aynı tebessüm beliriyor. [[s:v:./clean/f_enter.mp4@0@0]][[ov:w4]]Peki ya Jason o kapıdan hiç çıkmasaydı? [[s:v:./clean/g_drive.mp4@0@0]][[ov:w5]]Ya Lucia'yı hapisten almaya hiç gitmeseydi… [[s:v:./clean/h_bed2.mp4@0@0]][[ov:w6]]Rockstar bize bu sonu vermedi. [[s:v:./clean/i_cta.mp4@0@0]][[ov:w0]][[cta]]Ama sen Jason olsan ne yapardın? Kalır mıydın, gider miydin? Yorumlara yaz!",
+ "voice_file": "./v/nil.mp3",
+ "tag": "MANDY • WHAT IF",
+ "hook_lines": [
+  [
+   "HANGİMİZ",
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  [
+   "UNUTABİLİR Kİ?",
+   [
+    255,
+    120,
+    170
+   ]
+  ]
+ ],
+ "hook_until": 3.0,
+ "cta_lines": [
+  "KAL MI",
+  "GİT Mİ?"
+ ],
+ "cta_sub": "YORUMLARA YAZ",
+ "caption_y": 1430,
+ "out": "GTA6_mandy_whatif.mp4"
+}

@@ -800,3 +800,40 @@ OVERLAYS.update({
  "v3": _tus(3, "MOTOR ÇALIŞIR KALSIN", "İNERKEN İKİ KEZ BAS", [("ps","tri"),("ps","tri"),("t","x2")], [("xb","Y"),("xb","Y"),("t","x2")], (40, 150, 90)),
  "v4": _tus(4, "BAGAJA SİLAH SAKLA", "ARABANIN ARKASINDA", [("ps","tri")], [("xb","Y")], (120, 60, 220)),
 })
+
+# --- Mandy What If ---
+def _whatif(fr, t, font):
+    d = ImageDraw.Draw(fr, "RGBA"); f = font(46)
+    txt = "WHAT IF?"; w = d.textbbox((0, 0), txt, font=f)[2]
+    x, y = W - w - 70, 150
+    a = int(200 + 40 * math.sin(t * 3))
+    d.rounded_rectangle([x - 24, y - 12, x + w + 24, y + 62], 16, outline=(255, 90, 150, a), width=6, fill=(20, 0, 20, 120))
+    d.text((x, y), txt, font=f, fill=(255, 120, 170, a))
+
+def _heart(d, cx, cy, s, col):
+    d.ellipse([cx - s, cy - s, cx, cy], fill=col); d.ellipse([cx, cy - s, cx + s, cy], fill=col)
+    d.polygon([(cx - s, cy - s // 2), (cx + s, cy - s // 2), (cx, cy + s)], fill=col)
+
+def _hearts(fr, t):
+    d = ImageDraw.Draw(fr, "RGBA")
+    for i in range(6):
+        p = (t * 0.25 + i / 6) % 1
+        x = 140 + i * 160 + int(30 * math.sin(t * 2 + i)); y = int(1300 - p * 700)
+        _heart(d, x, y, 22 + (i % 3) * 8, (255, 80, 140, int(200 * (1 - p))))
+
+def _wi(title, sub=None, hearts=False, color=(200, 40, 110)):
+    def f(fr, t, dur, font):
+        if hearts: _hearts(fr, t)
+        _whatif(fr, t, font)
+        if title: _card(fr, title, sub if (sub and t > dur * 0.35) else None, t, font, color)
+    return f
+
+OVERLAYS.update({
+ "w0": _wi(None),
+ "w1": _wi("MESAJLAR DEVAM EDİYOR…", None, False, (120, 60, 220)),
+ "w2": _wi("JASON GİDİYOR…", None, False, (40, 40, 60)),
+ "w3": _wi(None, None, True),
+ "w4": _wi("YA HİÇ ÇIKMASAYDI?", None, True),
+ "w5": _wi("YA LUCIA'YA HİÇ GİTMESEYDİ…", None, False, (30, 90, 160)),
+ "w6": _wi("ROCKSTAR BU SONU VERMEDİ", None, False, (200, 0, 20)),
+})
