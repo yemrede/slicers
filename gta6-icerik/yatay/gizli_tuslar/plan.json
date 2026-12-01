@@ -1,0 +1,51 @@
+{
+ "out": "GTA6_Gizli_Tuslar_Tam_Rehber_Yatay.mp4",
+ "tag": "GTA 6 • GİZLİ TUŞLAR REHBERİ",
+ "card_head": "GİZLİ TUŞLAR",
+ "parts": [
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ytus/intro_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ytus/intro.mp3",
+   "align": null
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ytus/tus1_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/tus1/v/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/tus1/v/align.json",
+   "card": [
+    1,
+    "DÖVÜŞ & SİLAH"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ytus/tus_ps5_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/tus_ps5/v/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/tus_ps5/v/align.json",
+   "card": [
+    2,
+    "PS5'E ÖZEL"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ytus/tus3_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/tus3/v/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/tus3/v/align.json",
+   "card": [
+    3,
+    "ARAÇLAR"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ytus/outro_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ytus/outro.mp3",
+   "align": null,
+   "card": [
+    null,
+    "SON SÖZ"
+   ]
+  }
+ ]
+}
