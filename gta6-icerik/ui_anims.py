@@ -845,3 +845,41 @@ OVERLAYS.update({
  "g23": lambda fr, t, dur, font: (_rank(fr, 3, t, font), _card(fr, "ROYAL RUBY EMERUS", "MALİKANE ÇİTİNİN ARDINDA" if t > dur * 0.3 else None, t, font, (200, 0, 20))),
  "g2w": lambda fr, t, dur, font: _card(fr, "KAYDETTİR YOKSA KAYBOLUR", "TOROS KAYDI: 29.900$" if t > dur * 0.3 else None, t, font, (200, 0, 20)),
 })
+
+# --- GTA 6 mitleri ---
+def _stamp(fr, txt, col, t, font, cy=330):
+    k = ease(t / 0.18)
+    f = font(150)
+    d0 = ImageDraw.Draw(fr); b = d0.textbbox((0, 0), txt, font=f)
+    tw, th = b[2] - b[0], b[3] - b[1]
+    im = Image.new("RGBA", (tw + 120, th + 110), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([6, 6, im.width - 6, im.height - 6], 26, fill=col + (235,), outline=WHITE, width=12)
+    d.text((60 - b[0], 55 - b[1]), txt, font=f, fill=WHITE)
+    s = 1.6 - 0.6 * k
+    im = im.resize((max(1, int(im.width * s)), max(1, int(im.height * s)))).rotate(-7, expand=True, resample=Image.BICUBIC)
+    fr.alpha_composite(im, (W // 2 - im.width // 2, cy - im.height // 2))
+
+def _qmark(fr, t, font, cy=330):
+    d = ImageDraw.Draw(fr); f = font(int(200 + 18 * math.sin(t * 9)))
+    b = d.textbbox((0, 0), "?", font=f)
+    d.text((W // 2 - (b[2] - b[0]) // 2 - b[0], cy - (b[3] - b[1]) // 2 - b[1]), "?", font=f, fill=YELLOW, stroke_width=10, stroke_fill=(0, 0, 0))
+
+def _mq(n, title):
+    def f(fr, t, dur, font):
+        _rank(fr, n, t, font); _qmark(fr, t, font); _card(fr, title, None, 0.5, font, (40, 40, 60))
+    return f
+
+def _ma(n, title, ok, sub):
+    def f(fr, t, dur, font):
+        _rank(fr, n, 1, font)
+        _stamp(fr, "GERÇEK" if ok else "YALAN", (20, 160, 60) if ok else (210, 20, 30), t, font)
+        _card(fr, title, sub if t > 0.35 else None, 0.5, font, (20, 140, 60) if ok else (200, 0, 20))
+    return f
+
+OVERLAYS.update({
+ "m1q": _mq(1, "SİREN = YOL AÇILIR MI?"), "m1a": _ma(1, "SİREN = YOL AÇILIR MI?", True, "ARABALAR KENARA ÇEKİLİYOR"),
+ "m2q": _mq(2, "NPC SİLAHINI ALIR MI?"), "m2a": _ma(2, "NPC SİLAHINI ALIR MI?", True, "DİKKAT: ELİNDEN KAPIYOR"),
+ "m3q": _mq(3, "FOTO ÇEK = TELEFON KIRILIR?"), "m3a": _ma(3, "FOTO ÇEK = TELEFON KIRILIR?", True, "NPC SİNİRLENİYOR"),
+ "m4q": _mq(4, "ÇOK YE = ANINDA ŞİŞMANLA?"), "m4a": _ma(4, "ÇOK YE = ANINDA ŞİŞMANLA?", False, "ANINDA DEĞİL, ZAMANLA"),
+ "m5q": _mq(5, "SU = DÜŞME HASARI YOK?"), "m5a": _ma(5, "SU = DÜŞME HASARI YOK?", False, "YÜKSEKTEN = WASTED"),
+})

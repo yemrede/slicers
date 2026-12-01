@@ -1,0 +1,31 @@
+{
+ "script": "[[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/a_hook.mp4@0@944]][[hook]]Bunu duyduysan dur! {Ci Ti Ey Six|GTA 6} hakkında herkesin inandığı 5 mit… ikisi tamamen yalan çıktı! [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/m1a.mp4@0@944]][[ov:m1q]]Bir: Siren çalınca arabalar kenara çekiliyor mu? [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/m1b.mp4@0@944]][[ov:m1a]]Gerçek! Önün bomboş kalıyor. [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/m2a.mp4@0@734]][[ov:m2q]]İki: NPC silahını elinden alabilir mi? [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/m2b.mp4@0@734]][[ov:m2a]]Gerçek! [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/m3a.mp4@0@944]][[ov:m3q]]Üç: Durmadan fotoğraf çekersen telefonunu kırıyorlar mı? [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/m3b.mp4@0@944]][[ov:m3a]]Gerçek! [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/m4a.mp4@0@944]][[ov:m4q]]Dört: Çok yersen anında şişmanlar mısın? [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/m4b.mp4@0@944]][[ov:m4a]]Yalan! [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/m5.mp4@0@734]][[ov:m5q]]Beş: Suya atlarsan düşme hasarı almaz mısın? [[ov:m5a]]Yalan! [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/clean/cta.mp4@0@944]][[ov:none]][[cta]]Sen hangisine inanmıştın? Yorumlara yaz!",
+ "voice_file": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mit/v/nil2.mp3",
+ "tag": "GTA 6 MİTLERİ • GERÇEK Mİ?",
+ "hook_lines": [
+  [
+   "GTA 6 MİTLERİ",
+   [
+    255,
+    222,
+    0
+   ]
+  ],
+  [
+   "GERÇEK Mİ YALAN MI?",
+   [
+    255,
+    255,
+    255
+   ]
+  ]
+ ],
+ "hook_until": 3.2,
+ "cta_lines": [
+  "HANGİSİNE",
+  "İNANMIŞTIN?"
+ ],
+ "cta_sub": "YORUMLARA YAZ",
+ "caption_y": 1430,
+ "out": "GTA6_mitler_1.mp4"
+}
