@@ -1,0 +1,91 @@
+{
+ "out": "GTA6_Chapter2_Kacirma_Yatay.mp4",
+ "tag": "GTA 6 • CHAPTER 2 REHBERİ",
+ "card_head": "CHAPTER 2'DE KAÇIRMA",
+ "parts": [
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s0_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s0.mp3",
+   "align": null
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s1_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s1.mp3",
+   "align": null,
+   "card": [
+    1,
+    "MOTELDEKİ EŞYALAR"
+   ]
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s2_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s2.mp3",
+   "align": null,
+   "card": [
+    2,
+    "PARA VE KOLYE"
+   ]
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s3_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s3.mp3",
+   "align": null,
+   "card": [
+    3,
+    "LUCIA'NIN GÖREVLERİ"
+   ]
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s4_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s4.mp3",
+   "align": null,
+   "card": [
+    4,
+    "MOTELİN İNSANLARI"
+   ]
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s5_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s5.mp3",
+   "align": null,
+   "card": [
+    5,
+    "İKİ SOYGUN"
+   ],
+   "t0": 0,
+   "t1": 12.95
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s6_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s6.mp3",
+   "align": null,
+   "card": [
+    6,
+    "EN BÜYÜK TUZAKLAR"
+   ]
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s9_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s9.mp3",
+   "align": null,
+   "card": [
+    7,
+    "AKILLI HAMLELER"
+   ]
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s7_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s7.mp3",
+   "align": null,
+   "card": [
+    null,
+    "BONUS: RED DEAD SÜRPRİZİ"
+   ]
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s8_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y/v/s8.mp3",
+   "align": null
+  }
+ ]
+}
