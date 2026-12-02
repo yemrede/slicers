@@ -2,7 +2,7 @@ import json,subprocess,re,sys
 D='/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ch2y'
 exec(open(D+'/mk.py').read().split("cards=")[0])  # secs
 FH=700
-def sc(lst): return "".join(f"[[s:v:{D}/src/{a}.mp4@{b}@{FH}]]"+c for a,b,c in lst)
+def sc(lst): return "".join(f"[[s:v:{D}/src/{a}.mp4@{b}@{FH}]]"+c.rstrip()+" " for a,b,c in lst)
 hook=[('tacos',72,"[[hook]]{Ci Ti Ey Six'te|GTA 6'da} Starlet Motel'den çıktığın an bazı şeyler sonsuza dek kayboluyor. ")]
 cta=[('jay1',496,"[[ov:none]][[cta]]Sen bunlardan kaçını kaçırdın? Yorumlara yaz!")]
 R=[('r1',['s1'],"MOTELDEKİ EŞYALAR"),('r2',['s2'],"PARA VE KOLYE"),('r3',['s3'],"LUCIA'NIN GÖREVLERİ"),('r4',['s4'],"MOTELİN İNSANLARI"),
