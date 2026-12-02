@@ -30,7 +30,7 @@ secs={
  ('y3X',624,"İki: Kelly County'deki kayıp kişiler davasını {Bölüm İki'de|Bölüm 2'de} bitir. "),('y3X',640,"{Bölüm Üç'ün|Bölüm 3'ün} başında yarım bırakırsan dava kilitlenebiliyor. "),
  ('jay1',388,"Üç: Kyle McKittrick görevlerinden önce ayrı bir kayıt al. "),('y3X',664,"Kyle ölürse ya da uçağı düşerse sonraki görevler bozulabiliyor. "),
  ('biggy',222,"Ve son olarak, Checking Out'u başlatmak için {on beş bin|15.000} dolar lazım. "),('biggy',552,"Başlatmadan önce mutlaka manuel kayıt al.")],
-'s9':[('tacos',298,"Son olarak, işini kolaylaştıracak birkaç akıllı hamle. "),('jay1',140,"Girl's Trip görevinden sonra Vicki seni Moses'la tanıştırıyor. "),
+'s9':[('tacos',303.5,"Son olarak, işini kolaylaştıracak birkaç akıllı hamle. "),('jay1',122,"Girl's Trip görevinden sonra Vicki seni Moses'la tanıştırıyor. "),
  ('jay1',130,"Moses çalıntı arabaları kayda geçiriyor ve ilk kayıt bedava, sonrakiler para istiyor. "),('biggy',173,"Bu bedava hakkı sıradan bir arabaya harcama; nitrolu ya da gerçekten sevdiğin bir arabaya sakla. "),
  ('tacos',240,"Soygunda dolu çantayı partnerine verdiysen arabanın bagajına bak, paranın bir kısmı orada kalmış olabiliyor. "),
  ('biggy',346,"Kingpin bowling soygununda kuzeydoğu köşedeki bilardo masasının üstünde özel bir pompalı tüfek var; üç değerli eşyayı alıp kaçarsan bir de kupa kazanıyorsun. "),
