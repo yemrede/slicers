@@ -1,0 +1,31 @@
+{
+ "script": "[[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/a_hook.mp4@0@0]][[hook]]Lucia suç işlediği yere geri dönerse ne olur? [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/b_cafe.mp4@0@0]][[ov:lg1]]{Ci Ti Ey Six'in|GTA 6'nın} açılışında Lucia soygundan hemen önce bu kafede oturuyordu. [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/c_cafe2.mp4@0@0]][[ov:lg2]]Şimdi geri dönünce o günkü garson ortadan kaybolmuş, yerinde iki yeni kız çalışıyor. [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/d_stairs.mp4@0@0]][[ov:none]]Merdivenlerden [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/e_roof.mp4@0@0]]çatıya çık… [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/f_vent.mp4@0@0]][[ov:lg3]]Lucia'nın yakalanmadan önce havalandırmanın dibine sakladığı tabanca hâlâ orada! [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/g_wheel.mp4@0@608]]Oyunda tek olan Low Point Nipper. [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/f_vent.mp4@0@0]]Alıp kaydedersen sonsuza dek senin. [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/h_rob.mp4@0@0]][[ov:lg4]]Üstelik soyduğu dükkânı [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/i_rob2.mp4@0@0]]bir kez daha soyabiliyorsun. [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/clean/j_cta.mp4@0@0]][[ov:none]][[cta]]Sen Lucia olsan ilk neyi yapardın? Yorumlara yaz!",
+ "voice_file": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/lucia_geri/v/nil.mp3",
+ "tag": "GTA 6 • LUCIA GERİ DÖNDÜ",
+ "hook_lines": [
+  [
+   "LUCIA SUÇ YERİNE",
+   [
+    255,
+    222,
+    0
+   ]
+  ],
+  [
+   "GERİ DÖNERSE?",
+   [
+    255,
+    255,
+    255
+   ]
+  ]
+ ],
+ "hook_until": 3.0,
+ "cta_lines": [
+  "SEN OLSAN",
+  "NE YAPARDIN?"
+ ],
+ "cta_sub": "YORUMLARA YAZ",
+ "caption_y": 1430,
+ "out": "GTA6_Lucia_Geri_Donus.mp4"
+}

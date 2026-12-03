@@ -883,3 +883,11 @@ OVERLAYS.update({
  "m4q": _mq(4, "ÇOK YE = ANINDA ŞİŞMANLA?"), "m4a": _ma(4, "ÇOK YE = ANINDA ŞİŞMANLA?", False, "ANINDA DEĞİL, ZAMANLA"),
  "m5q": _mq(5, "SU = DÜŞME HASARI YOK?"), "m5a": _ma(5, "SU = DÜŞME HASARI YOK?", False, "YÜKSEKTEN = WASTED"),
 })
+
+# --- Lucia geri dönüyor ---
+OVERLAYS.update({
+ "lg1": lambda fr, t, dur, font: _card(fr, "ROSITA'S CUBAN CAFE", "AÇILIŞTAKİ KAFE" if t > dur * 0.3 else None, t, font, (200, 0, 20)),
+ "lg2": lambda fr, t, dur, font: _card(fr, "ESKİ GARSON YOK!", "2 YENİ KIZ ÇALIŞIYOR" if t > dur * 0.3 else None, t, font, (120, 60, 220)),
+ "lg3": lambda fr, t, dur, font: _card(fr, "TABANCA HÂLÂ ORADA!", "LOW POINT NIPPER .38" if t > dur * 0.3 else None, t, font, (40, 150, 90)),
+ "lg4": lambda fr, t, dur, font: _card(fr, "DÜKKÂNI TEKRAR SOY", None, t, font, (230, 140, 0)),
+})
