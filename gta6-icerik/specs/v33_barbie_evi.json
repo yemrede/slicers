@@ -1,0 +1,31 @@
+{
+ "script": "[[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/clean/a_hook.mp4@0@0]][[hook]]{Ci Ti Ey Six'te|GTA 6'da} gerçek bir Barbie evi var! [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/clean/b_house.mp4@0@0]][[ov:bb1]]Flamingo Island'ın hemen kuzeyindeki küçük adada, her yeri pembe bir ev… [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/clean/c_flamingo.mp4@0@0]][[ov:none]]Bahçede pembe flamingolar, [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/clean/d_garage.mp4@0@0]][[ov:bb2]]garajında da pembe {elli dokuz|'59} Devanity! [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/clean/e_guards.mp4@0@0]][[ov:bb3]]Evin önünde korumalar var, o yüzden yan taraftan sessizce gir. [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/clean/g_card.mp4@0@0]][[ov:bb4]]Garajda bir de nadir koleksiyon kartı seni bekliyor. [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/clean/h_car.mp4@0@0]][[ov:none]]Arabayı kaçır, [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/clean/i_drive.mp4@0@0]][[ov:bb5]]yaklaşık {yirmi bin|20.000} dolara kendi adına kaydettir. [[s:v:/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/clean/j_cta.mp4@0@0]][[ov:none]][[cta]]Sence Lucia'ya yakışır mı? Evet ya da hayır, yorumlara yaz!",
+ "voice_file": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/v/nil.mp3",
+ "tag": "GTA 6 • BARBIE EVİ",
+ "hook_lines": [
+  [
+   "GTA 6'DA",
+   [
+    255,
+    222,
+    0
+   ]
+  ],
+  [
+   "BARBIE EVİ!",
+   [
+    255,
+    120,
+    200
+   ]
+  ]
+ ],
+ "hook_until": 3.0,
+ "cta_lines": [
+  "LUCIA'YA",
+  "YAKIŞIR MI?"
+ ],
+ "cta_sub": "EVET / HAYIR YAZ",
+ "caption_y": 1430,
+ "out": "GTA6_Barbie_Evi.mp4"
+}

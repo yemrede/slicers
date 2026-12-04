@@ -891,3 +891,12 @@ OVERLAYS.update({
  "lg3": lambda fr, t, dur, font: _card(fr, "TABANCA HÂLÂ ORADA!", "LOW POINT NIPPER .38" if t > dur * 0.3 else None, t, font, (40, 150, 90)),
  "lg4": lambda fr, t, dur, font: _card(fr, "DÜKKÂNI TEKRAR SOY", None, t, font, (230, 140, 0)),
 })
+
+# --- Barbie evi ---
+OVERLAYS.update({
+ "bb1": lambda fr, t, dur, font: _card(fr, "FLAMINGO ISLAND'IN KUZEYİ", "PEMBE EV" if t > dur * 0.3 else None, t, font, (230, 60, 150)),
+ "bb2": lambda fr, t, dur, font: _card(fr, "PEMBE '59 DEVANITY", "GARAJDA SENİ BEKLİYOR" if t > dur * 0.3 else None, t, font, (230, 60, 150)),
+ "bb3": lambda fr, t, dur, font: _card(fr, "YAN TARAFTAN GİR", "ÖNDE KORUMALAR VAR" if t > dur * 0.3 else None, t, font, (200, 0, 20)),
+ "bb4": lambda fr, t, dur, font: _card(fr, "NADİR KOLEKSİYON KARTI", "SATABİLİRSİN" if t > dur * 0.3 else None, t, font, (120, 60, 220)),
+ "bb5": lambda fr, t, dur, font: _card(fr, "KAYIT ≈ 20.000$", None, t, font, (40, 150, 90)),
+})
