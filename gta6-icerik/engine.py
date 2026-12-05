@@ -177,6 +177,15 @@ def chunk_tokens(tok_times):
     return chunks
 
 _readers = {}
+_LOGO = None
+def _logo():
+    global _LOGO
+    if _LOGO is None:
+        lg = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "artozlab_logo.png")).convert("RGBA")
+        w = 210 if CARD else 150
+        _LOGO = lg.resize((w, round(lg.height * w / lg.width)), Image.LANCZOS)
+    return _LOGO
+
 CARD = None  # template "card": {"x","y","w","h","r"}
 _card_mask = {}
 def _card_compose(fg):
@@ -338,6 +347,9 @@ def render(spec_path):
                 oe = ovs[oi + 1][0] if oi + 1 < len(ovs) else total
                 ui_anims.overlay(ovs[oi][1], frame, t - ovs[oi][0], oe - ovs[oi][0],
                                  lambda size, bold=False: font(FONT_BOLD if bold else FONT_BLACK, size))
+        # channel logo (artozlab) — every video
+        if spec.get("logo", True):
+            frame.alpha_composite(_logo(), (62, 48) if CARD else (W - _logo().width - 34, 28))
         # top tag + progress
         gradient_bar(frame, 0, 0, int(W * min(1, t / total)), 12)
         tag = spec.get("tag", "")
