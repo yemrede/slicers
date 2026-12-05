@@ -177,13 +177,33 @@ def chunk_tokens(tok_times):
     return chunks
 
 _readers = {}
+CARD = None  # template "card": {"x","y","w","h","r"}
+_card_mask = {}
+def _card_compose(fg):
+    from PIL import ImageFilter
+    c = CARD
+    small = fg.resize((c["w"] // 8, c["h"] // 8))
+    bw = max(1, int(H * small.width / small.height))
+    bg = small.resize((bw, H // 8)).crop(((bw - W // 8) // 2, 0, (bw - W // 8) // 2 + W // 8, H // 8)).filter(ImageFilter.GaussianBlur(3)).resize((W, H))
+    bg = Image.blend(bg, Image.new("RGB", (W, H), (28, 14, 40)), 0.62)
+    k = (c["w"], c["h"])
+    if k not in _card_mask:
+        m = Image.new("L", k, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, k[0] - 1, k[1] - 1], c["r"], fill=255); _card_mask[k] = m
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
+    sd.rounded_rectangle([c["x"] - 6, c["y"] + 10, c["x"] + c["w"] + 6, c["y"] + c["h"] + 22], c["r"] + 6, fill=(0, 0, 0, 120))
+    bg = Image.alpha_composite(bg.convert("RGBA"), sh).convert("RGB")
+    bg.paste(fg, (c["x"], c["y"]), _card_mask[k])
+    ImageDraw.Draw(bg).rounded_rectangle([c["x"], c["y"], c["x"] + c["w"] - 1, c["y"] + c["h"] - 1], c["r"], outline=(255, 255, 255), width=2)
+    return bg
+
 def video_frame(si, key):
     """key = v:<path>@<start>[@<fg_height>] -> letterboxed 16:9 over blurred bg, read sequentially."""
     if si not in _readers:
         parts = key[2:].split("@")
         path, start = parts[0], float(parts[1]) if len(parts) > 1 else 0.0
         fh = int(parts[2]) if len(parts) > 2 else 820
-        vf = (f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},format=rgb24") if fh == 0 else (f"fps={FPS},split[a][b];"
+        OW, OH = (CARD["w"], CARD["h"]) if CARD else (W, H)
+        vf = (f"fps={FPS},scale={OW}:{OH}:force_original_aspect_ratio=increase,crop={OW}:{OH},format=rgb24") if CARD else (f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},format=rgb24") if fh == 0 else (f"fps={FPS},split[a][b];"
               f"[a]scale=-2:{H},crop={W}:{H},boxblur=24:2,eq=brightness=-0.12[bg];"
               f"[b]scale=-2:{fh},crop=min(iw\\,{W}):{fh}[fg];"
               f"[bg][fg]overlay=(W-w)/2:(H-h)/2-40,format=rgb24")
@@ -192,17 +212,23 @@ def video_frame(si, key):
                                         stdout=subprocess.PIPE)
         _readers[si]._last = None
     r = _readers[si]
-    buf = r.stdout.read(W * H * 3)
-    if len(buf) < W * H * 3:
+    OW, OH = (CARD["w"], CARD["h"]) if CARD else (W, H)
+    buf = r.stdout.read(OW * OH * 3)
+    if len(buf) < OW * OH * 3:
         if r._last is None:
             return Image.new("RGB", (W, H))
         return r._last
-    im = Image.frombytes("RGB", (W, H), buf)
+    im = Image.frombytes("RGB", (OW, OH), buf)
+    if CARD:
+        im = _card_compose(im)
     r._last = im
     return im
 
 def render(spec_path):
     spec = json.load(open(spec_path))
+    global CARD
+    if spec.get("template") == "card":
+        CARD = {"x": 40, "y": 700, "w": 1000, "h": 730, "r": 38}
     out_dir = os.path.dirname(os.path.abspath(spec_path))
     spoken, spoken_words, tokens, events = parse(spec["script"])
     audio = os.path.join(out_dir, "voice.mp3")

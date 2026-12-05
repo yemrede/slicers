@@ -4,7 +4,7 @@ Screenshots (1170x1992, iPhone 13 Pro) live in ctx['ui_dir'].
 Codes shown are placeholders (XXXX), never real.
 """
 import os, math, random
-from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
+from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageFont
 
 W, H = 1080, 1920
 KICK = (83, 252, 24)
@@ -899,4 +899,80 @@ OVERLAYS.update({
  "bb3": lambda fr, t, dur, font: _card(fr, "YAN TARAFTAN GİR", "ÖNDE KORUMALAR VAR" if t > dur * 0.3 else None, t, font, (200, 0, 20)),
  "bb4": lambda fr, t, dur, font: _card(fr, "NADİR KOLEKSİYON KARTI", "SATABİLİRSİN" if t > dur * 0.3 else None, t, font, (120, 60, 220)),
  "bb5": lambda fr, t, dur, font: _card(fr, "KAYIT ≈ 20.000$", None, t, font, (40, 150, 90)),
+})
+
+# ================= CARD TEMPLATE (carleniotv tarzı) =================
+_ANTON = "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/fonts/Anton-Regular.ttf"
+_MONT = "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/fonts/Montserrat[wght].ttf"
+TPL_GOLD = (245, 176, 74)
+CARD_BOX = (40, 700, 1040, 1430)
+
+def _af(size):
+    return ImageFont.truetype(_ANTON, size)
+
+def _mf(size):
+    try:
+        f = ImageFont.truetype(_MONT, size); f.set_variation_by_axes([800]); return f
+    except Exception:
+        return ImageFont.truetype(_MONT, size)
+
+def _fit(d, txt, f_fn, size, maxw):
+    f = f_fn(size)
+    while d.textbbox((0, 0), txt, font=f)[2] > maxw and size > 40:
+        size -= 4; f = f_fn(size)
+    return f
+
+def tpl_title(fr, t, line1, line2, pill=None, color=TPL_GOLD):
+    d = ImageDraw.Draw(fr, "RGBA"); x = 62
+    k = ease(min(1, t / 0.25))
+    off = int((1 - k) * 40)
+    f1 = _fit(d, line1, _af, 124, W - 120)
+    d.text((x, 245 + off), line1, font=f1, fill=(240, 240, 245, int(255 * k)))
+    b1 = d.textbbox((x, 245 + off), line1, font=f1)
+    y2 = b1[3] + 14
+    f2 = _fit(d, line2, _af, 136, W - 120)
+    d.text((x, y2 + off), line2, font=f2, fill=color + (int(255 * k),))
+    b2 = d.textbbox((x, y2 + off), line2, font=f2)
+    if pill and t > 0.25:
+        fp = _mf(34); pw = d.textbbox((0, 0), pill, font=fp)[2]
+        py = b2[3] + 26
+        d.rounded_rectangle([x, py, x + pw + 48, py + 62], 31, outline=color, width=3, fill=(40, 22, 20, 200))
+        d.text((x + 24, py + 11), pill, font=fp, fill=WHITE)
+
+def tpl_badge(fr, label, n, total):
+    d = ImageDraw.Draw(fr, "RGBA")
+    x1, y0 = CARD_BOX[2] - 30, CARD_BOX[1] + 26
+    w, h = 140, 112; x0 = x1 - w
+    d.rounded_rectangle([x0, y0, x1, y0 + h], 14, fill=(12, 12, 20, 225), outline=WHITE, width=3)
+    fl = _mf(18); lw = d.textbbox((0, 0), label, font=fl)[2]
+    d.text((x0 + (w - lw) // 2, y0 + 10), label, font=fl, fill=(220, 220, 230))
+    fn = _af(64); fs = _af(40)
+    nw = d.textbbox((0, 0), str(n), font=fn)[2]; sw = d.textbbox((0, 0), f"/{total}", font=fs)[2]
+    sx = x0 + (w - nw - sw) // 2
+    d.text((sx, y0 + 30), str(n), font=fn, fill=WHITE)
+    d.text((sx + nw + 2, y0 + 50), f"/{total}", font=fs, fill=(220, 220, 230))
+
+def tpl_buttons(fr, t, font, ps, xb=None):
+    # tek ya da iki satır; kartın altına bindirilmiş koyu panel
+    y_ps = CARD_BOX[3] - 90 if xb is None else CARD_BOX[3] - 200
+    if xb is None:
+        _ps5_row(fr, t, font, ps, y=y_ps)
+    else:
+        _btn_panel(fr, t, font, ps, xb, y0=y_ps - 60)
+
+def tpl(line1, line2, pill=None, badge=None, ps=None, xb=None, color=TPL_GOLD):
+    def f(fr, t, dur, font):
+        tpl_title(fr, t, line1, line2, pill, color)
+        if badge: tpl_badge(fr, *badge)
+        if ps: tpl_buttons(fr, t, font, ps, xb)
+    return f
+
+# --- demo: Gizli Tuşlar dövüş, kart şablonu ---
+OVERLAYS.update({
+ "ct1": tpl("1. HAREKET", "KONTRA AT", "SALDIRIDAN HEMEN ÖNCE BAS", ("HAREKET", 1, 5), [("ps","x"),("t","→"),("ps","sq")], [("xb","A"),("t","→"),("xb","X")]),
+ "ct2": tpl("2. HAREKET", "YAKALA + VUR", "BASILI TUT, SONRA VUR", ("HAREKET", 2, 5), [("trig","R2"),("t","basılı"),("t","+"),("ps","sq")], [("trig","RT"),("t","basılı"),("t","+"),("xb","X")]),
+ "ct3": tpl("3. HAREKET", "SESSİZ YAKALA", "ÖNCE ÇÖMEL, ARKADAN SIZ", ("HAREKET", 3, 5), [("ps","o"),("t","→"),("trig","R2")], [("xb","B"),("t","→"),("trig","RT")]),
+ "ct4": tpl("4. HAREKET", "OMUZ DEĞİŞTİR", "NİŞAN ALIRKEN", ("HAREKET", 4, 5), [("trig","L2"),("t","+"),("dpad","L")], [("trig","LT"),("t","+"),("dpad","L")]),
+ "ct5": tpl("5. HAREKET", "ISLIKLA ÇEK", "SAKLANIRKEN DÜŞMANA BAK", ("HAREKET", 5, 5), [("trig","L2"),("t","basılı"),("t","+ bak")], [("trig","LT"),("t","basılı"),("t","+ bak")]),
+ "cth": tpl("GTA 6", "GİZLİ TUŞLAR", "DÖVÜŞ • PS5 & XBOX"),
 })

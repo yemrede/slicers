@@ -9,6 +9,7 @@
 - İçerik alanı: video oyunları, 3D modeller, lifestyle
 
 ## Kararlar (kullanıcı onaylı)
+- **ŞABLON (5 Ara’dan itibaren ZORUNLU):** Tüm dikey videolar "kart" şablonunda: spec’e `"template":"card"`; üstte Anton fontla büyük başlık (beyaz 1. satır + altın 2. satır) ve hap etiket, ortada köşeleri yuvarlatılmış video kartı (1000x730, y=700), arka plan aynı videonun bulanık + mor-koyu tonlu hali, kartın sağ üstünde sayaç rozeti ("HAREKET 1/6"), tuş paneli kartın altına bindirilmiş, altyazı kartın altında (caption_y 1600). Overlay: `ui_anims.tpl(satır1, satır2, hap, rozet, ps, xb)`. Referans: sablon/referans.png, örnek: sablon/ornek_spec.json. Görüntü kaynağı yatay (16:9) olmalı.
 - **Format:** Dikey (Shorts/Reels/TikTok) + kullanıcı isteyince yatay 5 dk YouTube (yatay/ klasörü: build.py + overlay.py).
 - **Dil:** Sadece Türkçe seslendirme.
 - **Telaffuz (19 Kas güncel):** Seslendirmede "GTA 6" her zaman **"Ci Ti Ey Six"** diye okunur (örn. `{Ci Ti Ey Six'te|GTA 6'da}`; ekranda/altyazıda GTA 6 kalır). Eski "Ge Te A altı" kuralı İPTAL.
