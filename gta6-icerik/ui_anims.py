@@ -969,6 +969,11 @@ def tpl(line1, line2, pill=None, badge=None, ps=None, xb=None, color=TPL_GOLD):
 
 # --- demo: Gizli Tuşlar dövüş, kart şablonu ---
 OVERLAYS.update({
+ "gh": tpl("GTA 6", "GİZLİ GÖNDERMELER", "4 EFSANE OYUNA SELAM"),
+ "g1": tpl("1. GÖNDERME", "SUPER MARIO", "KÂĞIT FABRİKASI • LUMMOX", ("GÖNDERME", 1, 4)),
+ "g2": tpl("2. GÖNDERME", "THE LAST OF US", "GAME HORDE • PORT GELLHORN", ("GÖNDERME", 2, 4)),
+ "g3": tpl("3. GÖNDERME", "SILENT HILL", "MARBELLE HOTEL • CROSSTOWN", ("GÖNDERME", 3, 4)),
+ "g4": tpl("4. GÖNDERME", "DOOM", "GECE 00:00-04:00 • PORT GELLHORN", ("GÖNDERME", 4, 4)),
  "ct1": tpl("1. HAREKET", "KONTRA AT", "SALDIRIDAN HEMEN ÖNCE BAS", ("HAREKET", 1, 5), [("ps","x"),("t","→"),("ps","sq")], [("xb","A"),("t","→"),("xb","X")]),
  "ct2": tpl("2. HAREKET", "YAKALA + VUR", "BASILI TUT, SONRA VUR", ("HAREKET", 2, 5), [("trig","R2"),("t","basılı"),("t","+"),("ps","sq")], [("trig","RT"),("t","basılı"),("t","+"),("xb","X")]),
  "ct3": tpl("3. HAREKET", "SESSİZ YAKALA", "ÖNCE ÇÖMEL, ARKADAN SIZ", ("HAREKET", 3, 5), [("ps","o"),("t","→"),("trig","R2")], [("xb","B"),("t","→"),("trig","RT")]),
