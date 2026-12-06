@@ -19,6 +19,7 @@
   - **Tempo:** Her cümlede sahne değişimi, ölü an yok; 35-45 sn ideal, 60 sn üst sınır. Gereksiz giriş/özet cümlesi yok.
   - **Döngü bitiş:** Son soru ("… Yorumlara yaz!") mümkünse başa bağlanır ki video tekrar izlensin.
   - **Kapak:** Tek odak nesne büyük ve net + 2-4 kelimelik merak metni (cevabı VERMEYEN: "BUNU KİMSE FARK ETMEDİ", "SONUNCUSU ÇOK KORKUNÇ"), yüksek kontrast, kırmızı/sarı vurgu, ok/daire ile işaret, logo. Kapak metni başlığı tekrar etmez, tamamlar. Gerçek kişi fotoğrafı yok.
+  - **Paylaşım metni (IG/TT açıklaması, YT açıklaması):** KISA — en fazla 1-2 satır + hashtag'ler. Videonun cevabını VERMEZ, izleyiciyi videoyu sonuna kadar izlemeye iter ("4. göndermeyi gece 00:00'dan sonra gör 👀", "Sonuncuyu kimse fark etmedi… sona kadar izle"). Madde listesi, uzun özet, açıklama YOK. Bir merak cümlesi + (isteğe bağlı) kısa soru + viral hashtag'ler.
   - **Başlık:** Somut nesne + merak boşluğu, ≤60 karakter (örn. "GTA 6'da Silah HÂLÂ Orada Duruyor!"). Başlık, kapak ve ilk cümle aynı vaadi verir.
 - **Format:** Dikey (Shorts/Reels/TikTok) + kullanıcı isteyince yatay 5 dk YouTube (yatay/ klasörü: build.py + overlay.py).
 - **Dil:** Sadece Türkçe seslendirme.
