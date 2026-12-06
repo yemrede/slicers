@@ -11,6 +11,15 @@
 ## Kararlar (kullanıcı onaylı)
 - **ŞABLON (5 Ara’dan itibaren ZORUNLU):** Tüm dikey videolar "kart" şablonunda: spec’e `"template":"card"`; üstte Anton fontla büyük başlık (beyaz 1. satır + altın 2. satır) ve hap etiket, ortada köşeleri yuvarlatılmış video kartı (1000x730, y=700), arka plan aynı videonun bulanık + mor-koyu tonlu hali, kartın sağ üstünde sayaç rozeti ("HAREKET 1/6"), tuş paneli kartın altına bindirilmiş, altyazı kartın altında (caption_y 1600). Overlay: `ui_anims.tpl(satır1, satır2, hap, rozet, ps, xb)`. Referans: sablon/referans.png, örnek: sablon/ornek_spec.json. Görüntü kaynağı yatay (16:9) olmalı.
 - **LOGO (5 Ara’dan itibaren ZORUNLU):** Tüm videolarda artozlab logosu (`artozlab_logo.png`, temiz şeffaf PNG; engine.py ile aynı klasörde) otomatik basılır: kart şablonunda sol üstte (62,48), 210px genişlik, başlığın üstünde; diğer şablonlarda sağ üstte 150px. Kapatmak için spec’e `"logo": false`. Yatay videolarda da sağ üst köşeye küçük logo eklenecek.
+- **MERAK + İZLENME SÜRESİ KURALI (6 Ara’dan itibaren ZORUNLU, her video):** Senaryo ve kapak, izleyiciyi sonuna kadar tutacak şekilde yazılır. Senaryo onaya sunulurken hangi tekniklerin kullanıldığı kısaca belirtilir. Kontrol listesi:
+  - **Somut nesne:** Konu tek bir görülebilir şeye bağlanır (karakter, araba, yer, bug, gönderme). Soyut tavsiye başlıkları ("Akıllı hamleler", "Tuzaklar") YASAK — 6 Ara analizi: bunlar 250-500 izlenmede kaldı, somut olanlar 2K-21K.
+  - **Kanca (0-1,5 sn):** İlk cümle ya şok bir iddia ya da açık bir soru/çelişki ("Bu araba oyunda olmamalıydı."). Selamlama, "bugün size..." YASAK. İlk karede en çarpıcı görüntü + ekranda 3-5 kelimelik başlık.
+  - **Açık döngü:** Cevap/en iyi madde sona saklanır ve başta vaat edilir ("Sonuncusu çok korkunç", "3. sırada olan herkesi şaşırtıyor"). Liste videolarında en güçlü madde EN SONDA.
+  - **Yeniden kanca:** Her 5-7 sn'de bir mini merak cümlesi ("Ama asıl ilginç olan bu değil…", "Ve burada iş garipleşiyor"). Sayaç rozeti (1/4, 2/4…) izleyiciye kalan yolu gösterir.
+  - **Tempo:** Her cümlede sahne değişimi, ölü an yok; 35-45 sn ideal, 60 sn üst sınır. Gereksiz giriş/özet cümlesi yok.
+  - **Döngü bitiş:** Son soru ("… Yorumlara yaz!") mümkünse başa bağlanır ki video tekrar izlensin.
+  - **Kapak:** Tek odak nesne büyük ve net + 2-4 kelimelik merak metni (cevabı VERMEYEN: "BUNU KİMSE FARK ETMEDİ", "SONUNCUSU ÇOK KORKUNÇ"), yüksek kontrast, kırmızı/sarı vurgu, ok/daire ile işaret, logo. Kapak metni başlığı tekrar etmez, tamamlar. Gerçek kişi fotoğrafı yok.
+  - **Başlık:** Somut nesne + merak boşluğu, ≤60 karakter (örn. "GTA 6'da Silah HÂLÂ Orada Duruyor!"). Başlık, kapak ve ilk cümle aynı vaadi verir.
 - **Format:** Dikey (Shorts/Reels/TikTok) + kullanıcı isteyince yatay 5 dk YouTube (yatay/ klasörü: build.py + overlay.py).
 - **Dil:** Sadece Türkçe seslendirme.
 - **Telaffuz (19 Kas güncel):** Seslendirmede "GTA 6" her zaman **"Ci Ti Ey Six"** diye okunur (örn. `{Ci Ti Ey Six'te|GTA 6'da}`; ekranda/altyazıda GTA 6 kalır). Eski "Ge Te A altı" kuralı İPTAL.
