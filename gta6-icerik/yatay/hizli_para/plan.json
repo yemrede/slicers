@@ -1,0 +1,73 @@
+{
+ "out": "GTA6_Hizli_Para_5_Yol_Yatay.mp4",
+ "tag": "GTA 6 • HIZLI PARA REHBERİ",
+ "card_head": "HIZLI PARA KAZAN",
+ "parts": [
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay3/extra_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay3/extra.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay3/extra_align.json",
+   "t0": 0,
+   "t1": 19.3
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/waink/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/waink/voice.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/waink/align.json",
+   "card": [
+    1,
+    "ARABANIN DEĞERİNİ GÖR"
+   ],
+   "cut_cta": true,
+   "t1": 42.1
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/araba2/v/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/araba2/v/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/araba2/v/align.json",
+   "card": [
+    2,
+    "GİZLİ SÜPER ARABALAR"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/depo/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/depo/voice.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/depo/align.json",
+   "card": [
+    3,
+    "1 DAKİKADA 12.000$"
+   ],
+   "cut_cta": true,
+   "t1": 37.75
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/para2/v/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/para2/v/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/para2/v/align.json",
+   "card": [
+    4,
+    "PARANI KAYBETME"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/bug1/v/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/bug1/v/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/bug1/v/align.json",
+   "card": [
+    5,
+    "ÇANTAYI İKİYE KATLA"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay3/extra_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay3/extra.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay3/extra_align.json",
+   "t0": 19.3,
+   "t1": null
+  }
+ ]
+}
