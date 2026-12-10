@@ -137,53 +137,85 @@ def baslik_kutu(d, y, text, size=96, bg=(255, 220, 0), fg=(20, 20, 20)):
 
 # ---------------------------------------------------------------- zaman çizelgesi
 # Ses klipleri: (dosya, kaynak_bas, kaynak_bit, hedef_bas)  – kelime zaman damgalarından
-KLIPLER = [
-    ("necdet.mp3", 0.05, 4.20, 0.70),
-    ("sabri.mp3", 0.12, 3.05, 5.25),
-    ("necdet.mp3", 4.68, 7.90, 9.30),
-    ("sabri.mp3", 3.22, 5.98, 12.70),
-    ("vizir.mp3", 0.12, 5.10, 16.40),
-    ("saniye.mp3", 0.12, 3.40, 21.90),
-    ("necdet.mp3", 8.04, 12.07, 25.80),
-    ("sabri.mp3", 6.50, 9.80, 30.30),
-    ("necdet.mp3", 12.14, 13.50, 34.10),
-]
-ALTYAZI = [
-    (0.70, 4.9, "İyi akşamlar. Yarın İstanbul'da... hafif yağmur bekleniyor."),
-    (5.25, 8.3, "NECDET BEY! Burada durum hiç hafif değil!"),
-    (9.30, 12.6, "Sabri, damla büyüklüğü hakkında bilgi verebilir misin?"),
-    (12.70, 15.6, "Benden büyük Necdet Bey! BENDEN BÜYÜK!"),
-    (16.40, 21.5, "Nem yüzde doksan kardeşim. Hayatımın en güzel günü."),
-    (21.90, 25.4, "Ben iki gün önce dizimden anlamıştım evladım."),
-    (25.80, 29.9, "Gördüğünüz gibi hava gayet güzel. Şemsiyenizi almayı unutmayın."),
-    (30.30, 33.7, "Necdet Bey... ben ne zaman stüdyoya döneceğim?"),
-    (34.10, 35.6, "Yarın kar var Sabri."),
-]
-PATLAMALAR = [7.9, 13.4, 15.0]   # damla düşüşü: sarsıntı + ses
-TOPLAM = 40.0
+SURUM = os.environ.get("SURUM", "sinirli")   # "sinirli" ya da "sakin"
+
+if SURUM == "sakin":
+    # Sahne sınırları: 1|2|3|4A|4B|5|6|kar|yüz|kart|son
+    B = [0, 5.0, 9.0, 16.0, 21.5, 25.5, 30.0, 34.0, 35.8, 37.2, 40.0]
+    HAFIF_YAZI, DAMLA_YAZI = 3.0, 13.3
+    KLIPLER = [
+        ("necdet.mp3", 0.05, 4.20, 0.70), ("sabri.mp3", 0.12, 3.05, 5.25),
+        ("necdet.mp3", 4.68, 7.90, 9.30), ("sabri.mp3", 3.22, 5.98, 12.70),
+        ("vizir.mp3", 0.12, 5.10, 16.40), ("saniye.mp3", 0.12, 3.40, 21.90),
+        ("necdet.mp3", 8.04, 12.07, 25.80), ("sabri.mp3", 6.50, 9.80, 30.30),
+        ("necdet.mp3", 12.14, 13.50, 34.10),
+    ]
+    ALTYAZI = [
+        (0.70, 4.9, "İyi akşamlar. Yarın İstanbul'da... hafif yağmur bekleniyor."),
+        (5.25, 8.3, "NECDET BEY! Burada durum hiç hafif değil!"),
+        (9.30, 12.6, "Sabri, damla büyüklüğü hakkında bilgi verebilir misin?"),
+        (12.70, 15.6, "Benden büyük Necdet Bey! BENDEN BÜYÜK!"),
+        (16.40, 21.5, "Nem yüzde doksan kardeşim. Hayatımın en güzel günü."),
+        (21.90, 25.4, "Ben iki gün önce dizimden anlamıştım evladım."),
+        (25.80, 29.9, "Gördüğünüz gibi hava gayet güzel. Şemsiyenizi almayı unutmayın."),
+        (30.30, 33.7, "Necdet Bey... ben ne zaman stüdyoya döneceğim?"),
+        (34.10, 35.6, "Yarın kar var Sabri."),
+    ]
+    PATLAMALAR = [7.9, 13.4, 15.0]
+    ETIKET = {"vizir": "Sivrisinek · Nem sever", "saniye": "Dizleri meteorolojiden doğru",
+              "necdet5": "Hava gayet güzel"}
+else:
+    B = [0, 5.0, 9.8, 19.0, 25.4, 31.0, 35.8, 40.4, 42.7, 44.2, 47.0]
+    HAFIF_YAZI, DAMLA_YAZI = 3.0, 15.0
+    KLIPLER = [
+        ("necdet_sinirli.mp3", 0.06, 4.12, 0.70),
+        ("sabri_sinirli.mp3", 0.14, 4.16, 5.20),
+        ("necdet_sinirli.mp3", 4.22, 8.58, 10.00),
+        ("sabri_sinirli.mp3", 4.37, 8.38, 14.60),
+        ("vizir_sinirli.mp3", 0.14, 6.22, 19.20),
+        ("saniye_sinirli.mp3", 0.14, 5.26, 25.60),
+        ("necdet_sinirli.mp3", 8.78, 13.15, 31.20),
+        ("sabri_sinirli.mp3", 8.60, 12.86, 35.95),
+        ("necdet_sinirli.mp3", 13.17, 15.20, 40.55),
+    ]
+    ALTYAZI = [
+        (0.70, 4.9, "İyi akşamlar. Yarın İstanbul'da... hafif yağmur bekleniyor."),
+        (5.20, 9.4, "NECDET BEY! Ne hafifi?! Burada kıyamet kopuyor, kıyamet!"),
+        (10.00, 14.4, "Sabri! Damla büyüklüğü diyorum, damla büyüklüğü! Bağırma, net konuş!"),
+        (14.60, 18.8, "Benden büyük Necdet Bey, BENDEN BÜYÜK! Sen orada çayını içiyorsun!"),
+        (19.20, 25.3, "Ne yağmuru kardeşim, ne yağmuru?! Nem yüzde doksan, bana yetmez! Ben yüzde yüz isterim!"),
+        (25.60, 30.9, "Ben iki gün önce söyledim! Dizim sızlıyordu! Kimse dinlemiyor ki beni!"),
+        (31.20, 35.7, "Gördüğünüz gibi hava gayet güzel. Şemsiyenizi alın, beni de bir daha aramayın!"),
+        (35.95, 40.3, "Necdet Bey... ben ne zaman stüdyoya döneceğim ya?! On yıldır sahadayım!"),
+        (40.55, 42.7, "Yarın kar var Sabri. KAR!"),
+    ]
+    PATLAMALAR = [8.9, 15.6, 17.3]
+    ETIKET = {"vizir": "Sivrisinek · Nem yetmiyor", "saniye": "Kimse dinlemiyor",
+              "necdet5": "Sabrı tükendi"}
+TOPLAM = B[-1]
 
 
 def kare(t, n):
     d = None
-    if t < 5.0:                                   # SAHNE 1 – stüdyo
-        fr = kenburns(studyo, t, 5.0, box916(570, 330, 470, studyo), box916(570, 300, 380, studyo))
+    if t < B[1]:                                  # SAHNE 1 – stüdyo
+        fr = kenburns(studyo, t, B[1], box916(570, 330, 470, studyo), box916(570, 300, 380, studyo))
         d = ImageDraw.Draw(fr)
         logo(d)
         alt_bant(d, "NECDET KABUK", "Spiker")
-        if t > 3.0:
+        if t > HAFIF_YAZI:
             baslik_kutu(d, 330, '"HAFİF" YAĞMUR')
-    elif t < 9.0:                                 # SAHNE 2 – saha
-        lt = t - 5.0
-        fr = kenburns(saha, lt, 4.0, box916(430, 380, 400, saha), box916(470, 330, 340, saha))
+    elif t < B[2]:                                # SAHNE 2 – saha
+        lt = t - B[1]
+        fr = kenburns(saha, lt, B[2] - B[1], box916(430, 380, 400, saha), box916(470, 330, 340, saha))
         fr = yagmur(fr, n, 1.3)
         fr = sarsinti(fr, sars_guc(t), n)
         d = ImageDraw.Draw(fr)
         logo(d)
         alt_bant(d, "KADIKÖY", "Muhabir: Sabri Altıbacak", canli=True)
-    elif t < 16.0:                                # SAHNE 3 – bölünmüş ekran
-        lt = t - 9.0
+    elif t < B[3]:                                # SAHNE 3 – bölünmüş ekran
+        lt = t - B[2]
         ust = studyo.crop((175, 20, 175 + 790, 20 + 702)).resize((W, 960), Image.BILINEAR)
-        k = lt / 7.0
+        k = lt / (B[3] - B[2])
         sx = 120 + 60 * k
         alt = saha.crop((sx, 40, sx + 790, 40 + 702)).resize((W, 960), Image.BILINEAR)
         alt = yagmur(alt.resize((W, H)), n, 1.2).resize((W, 960))
@@ -194,39 +226,39 @@ def kare(t, n):
         d = ImageDraw.Draw(fr)
         d.rectangle((0, 952, W, 968), fill=(200, 20, 30))
         logo(d)
-        if t > 13.3:
+        if t > DAMLA_YAZI:
             baslik_kutu(d, 1560, "DAMLA ÇAPI: 1 SABRİ", size=78, bg=(200, 20, 30), fg=(255, 255, 255))
-    elif t < 21.5:                                # SAHNE 4A – Vızır
-        lt = t - 16.0
-        fr = kenburns(vizir_src, lt, 5.5, (0, 0, 380, 676), (40, 40, 340, 573))
+    elif t < B[4]:                                # SAHNE 4A – Vızır
+        lt = t - B[3]
+        fr = kenburns(vizir_src, lt, B[4] - B[3], (0, 0, 380, 676), (40, 40, 340, 573))
         fr = yagmur(fr, n, 0.6, (190, 205, 230, 110))
         d = ImageDraw.Draw(fr)
         logo(d)
-        alt_bant(d, "VIZIR", "Sivrisinek · Nem sever")
-    elif t < 25.5:                                # SAHNE 4B – Saniye Teyze
-        lt = t - 21.5
-        fr = kenburns(saniye_src, lt, 4.0, (0, 0, 377, 670), (60, 20, 340, 518))
+        alt_bant(d, "VIZIR", ETIKET["vizir"])
+    elif t < B[5]:                                # SAHNE 4B – Saniye Teyze
+        lt = t - B[4]
+        fr = kenburns(saniye_src, lt, B[5] - B[4], (0, 0, 377, 670), (60, 20, 340, 518))
         fr = yagmur(fr, n, 0.5, (190, 205, 230, 110))
         d = ImageDraw.Draw(fr)
         logo(d)
-        alt_bant(d, "SANİYE TEYZE", "Dizleri meteorolojiden doğru")
-    elif t < 30.0:                                # SAHNE 5 – stüdyo kapanış
-        lt = t - 25.5
-        fr = kenburns(studyo, lt, 4.5, box916(570, 310, 400, studyo), box916(570, 300, 330, studyo))
+        alt_bant(d, "SANİYE TEYZE", ETIKET["saniye"])
+    elif t < B[6]:                                # SAHNE 5 – stüdyo kapanış
+        lt = t - B[5]
+        fr = kenburns(studyo, lt, B[6] - B[5], box916(570, 310, 400, studyo), box916(570, 300, 330, studyo))
         d = ImageDraw.Draw(fr)
         logo(d)
-        alt_bant(d, "NECDET KABUK", "Hava gayet güzel")
-    elif t < 34.0:                                # SAHNE 6 – Sabri hüzünlü
-        lt = t - 30.0
-        fr = kenburns(sabri_src, lt, 4.0, (0, 0, 270, 480), (30, 10, 240, 383))
+        alt_bant(d, "NECDET KABUK", ETIKET["necdet5"])
+    elif t < B[7]:                                # SAHNE 6 – Sabri hüzünlü
+        lt = t - B[6]
+        fr = kenburns(sabri_src, lt, B[7] - B[6], (0, 0, 270, 480), (30, 10, 240, 383))
         fr = yagmur(fr, n, 0.5, (170, 190, 220, 100))
         d = ImageDraw.Draw(fr)
-    elif t < 35.8:                                # stüdyo – "Yarın kar var Sabri."
+    elif t < B[8]:                                # stüdyo – "Yarın kar var Sabri."
         fr = crop_fill(studyo, box916(565, 250, 260, studyo), (W, H))
         d = ImageDraw.Draw(fr)
-    elif t < 37.2:                                # Sabri'nin yüzü – sessizlik
-        lt = t - 35.8
-        fr = kenburns(sabri_src, lt, 1.4, (50, 20, 220, 322), (70, 40, 200, 271))
+    elif t < B[9]:                                # Sabri'nin yüzü – sessizlik
+        lt = t - B[8]
+        fr = kenburns(sabri_src, lt, B[9] - B[8], (50, 20, 220, 322), (70, 40, 200, 271))
         d = ImageDraw.Draw(fr)
     else:                                         # kapanış kartı
         fr = Image.new("RGB", (W, H), (8, 10, 18))
@@ -286,7 +318,7 @@ def ses_uret():
     kalin = np.convolve(beyaz, np.ones(6) / 6, mode="same")
     yag = (kalin - np.convolve(kalin, np.ones(60) / 60, mode="same")) * 0.9
     seviye = np.zeros(N, np.float32)
-    for a, b, g in [(5.0, 9.0, 0.55), (9.0, 16.0, 0.35), (16.0, 25.5, 0.15), (30.0, 34.0, 0.12)]:
+    for a, b, g in [(B[1], B[2], 0.55), (B[2], B[3], 0.35), (B[3], B[5], 0.15), (B[6], B[7], 0.12)]:
         seviye[int(a * SR):int(b * SR)] = g
     seviye = np.convolve(seviye, np.ones(4410) / 4410, mode="same")
     mix += yag * seviye
@@ -300,8 +332,8 @@ def ses_uret():
         env = np.exp(-np.linspace(0, 4, n)) * np.minimum(1, np.linspace(0, 12, n))
         return br * env * guc
 
-    ekle(gok(3.0, 0.8), 5.0)
-    ekle(gok(2.5, 0.5), 11.0)
+    ekle(gok(3.0, 0.8), B[1])
+    ekle(gok(2.5, 0.5), B[2] + 2.0)
 
     # damla patlaması: düşen tonlu "bloop" + gürültü sıçraması
     def damla():
@@ -318,7 +350,7 @@ def ses_uret():
     # dramatik alt ton: Sabri'nin hüzünlü anında düşük pad
     tt = np.arange(int(4.0 * SR)) / SR
     pad = sum(np.sin(2 * np.pi * fr * tt) for fr in (110, 130.8, 164.8)) / 3
-    ekle((pad * zarf(len(tt), 0.8, 1.2) * 0.12).astype(np.float32), 30.0)
+    ekle((pad * zarf(len(tt), 0.8, 1.2) * 0.12).astype(np.float32), B[6])
 
     # konuşmalar
     for dosya, a, b, t0 in KLIPLER:
@@ -339,7 +371,7 @@ def ses_uret():
 # ---------------------------------------------------------------- çıktı
 def main():
     wav = ses_uret()
-    out = os.path.join(CIKTI, "bocek_haber_b1_taslak.mp4")
+    out = os.path.join(CIKTI, f"bocek_haber_b1_{SURUM}.mp4")
     p = subprocess.Popen(
         ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
          "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
