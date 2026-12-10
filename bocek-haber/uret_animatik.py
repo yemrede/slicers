@@ -38,11 +38,9 @@ def crop_fill(img, box, size):
 
 
 # Karakter sayfasından kırpmalar (9:16)
-vizir_src = sheet.crop((560, 20, 940, 696))
-saniye_src = sheet.crop((900, 50, 1280, 720))
-sabri_src = sheet.crop((335, 30, 605, 510))
-sabri_src = ImageEnhance.Color(sabri_src).enhance(0.55)
-sabri_src = Image.blend(sabri_src, Image.new("RGB", sabri_src.size, (40, 70, 120)), 0.25)
+VIZIR_KUTU = (560, 20, 940, 696)
+SANIYE_KUTU = (900, 50, 1280, 720)
+SABRI_KUTU = (335, 30, 605, 510)
 
 
 def kenburns(src, t, dur, box0, box1):
@@ -51,6 +49,92 @@ def kenburns(src, t, dur, box0, box1):
     k = k * k * (3 - 2 * k)
     b = [a + (c - a) * k for a, c in zip(box0, box1)]
     return src.crop(tuple(b)).resize((W, H), Image.BILINEAR)
+
+
+# ---------------------------------------------------------------- ağız animasyonu
+# Kaynak görsel koordinatlarında ağız ayarları (1280x720 görseller).
+#   ac   : kapalı ağız; çene ses şiddetine göre aşağı iner, açıklık koyu çizilir
+#   kapa : zaten açık bağıran ağız; sessizken alt çene yukarı kalkıp ağzı daraltır
+AGIZ = {
+    "necdet": dict(mod="ac", cx=565, cy=268, hw=26, dmax=12, hj=30),
+    "sabri_saha": dict(mod="kapa", x0=390, x1=515, cx=452, ymid=248, yb=300, hj=14, cmax=20),
+    "vizir": dict(mod="ac", cx=757, cy=172, hw=24, dmax=10, hj=12),
+    "saniye": dict(mod="ac", cx=1080, cy=275, hw=16, dmax=8, hj=14),
+    "sabri": dict(mod="ac", cx=489, cy=254, hw=19, dmax=10, hj=16),
+}
+
+
+def _dikey_kaydir(arr, x0, x1, y0, y1, D):
+    """arr[y0:y1, x0:x1] bölgesinde her pikseli kaynak y - D'den (bilineer) al."""
+    ys = np.arange(y0, y1, dtype=np.float32)[:, None]
+    xs = np.arange(x0, x1)[None, :]
+    src = np.clip(ys - D, 0, arr.shape[0] - 1)
+    a = np.floor(src).astype(int)
+    b = np.minimum(a + 1, arr.shape[0] - 1)
+    w = (src - a)[..., None]
+    xs_b = np.broadcast_to(xs, a.shape)
+    return arr[a, xs_b] * (1 - w) + arr[b, xs_b] * w
+
+
+def agiz(img, ad, o):
+    """img'nin kopyasında karakterin ağzını o (0..1) kadar açar."""
+    if o <= 0.02 and AGIZ[ad]["mod"] == "ac":
+        return img
+    c = AGIZ[ad]
+    arr = np.asarray(img).astype(np.float32)
+    out = arr.copy()
+    if c["mod"] == "ac":
+        d = c["dmax"] * o
+        cx, cy, hw, hj = c["cx"], c["cy"], c["hw"], c["hj"]
+        x0, x1 = int(cx - 1.3 * hw), int(cx + 1.3 * hw) + 1
+        y0, y1 = int(cy), int(cy + d + hj + 2)
+        xs = np.arange(x0, x1, dtype=np.float32)[None, :]
+        ys = np.arange(y0, y1, dtype=np.float32)[:, None]
+        fx = np.clip(1 - ((xs - cx) / (1.3 * hw)) ** 2, 0, 1) ** 1.8
+        gap = d * fx                                   # her sütunda açıklık yüksekliği
+        g = np.clip(1 - (ys - cy - gap) / hj, 0, 1)
+        D = gap * g
+        src = np.maximum(cy, ys - D)                   # ağız çizgisinin üstü asla kopyalanmaz
+        ai = np.floor(src).astype(int)
+        bi = np.minimum(ai + 1, arr.shape[0] - 1)
+        w = (src - ai)[..., None]
+        xb = np.broadcast_to(np.arange(x0, x1)[None, :], ai.shape)
+        bolge = arr[ai, xb] * (1 - w) + arr[bi, xb] * w
+        # ağız içi: üstte koyu, altta dil rengi; alt kenar yumuşatılmış
+        icy = (ys - cy) / np.maximum(gap, 1e-3)
+        ic = np.stack([22 + 95 * icy ** 2, 6 + 32 * icy ** 2, 9 + 34 * icy ** 2], -1)
+        kapsama = np.clip(cy + gap - ys, 0, 1) * (gap > 0.6)
+        kapsama = kapsama * np.clip(fx * 2.5, 0, 1)
+        bolge = bolge * (1 - kapsama[..., None]) + ic * kapsama[..., None]
+        out[y0:y1, x0:x1] = bolge
+        return Image.fromarray(out.clip(0, 255).astype(np.uint8))
+    # mod == "kapa"
+    cmax = c["cmax"] * (1 - o)
+    x0, x1, cx = c["x0"], c["x1"], c["cx"]
+    ymid, yb, hj = c["ymid"], c["yb"], c["hj"]
+    y0, y1 = ymid, int(yb + hj + cmax + 2)
+    xs = np.arange(x0, x1, dtype=np.float32)[None, :]
+    ys = np.arange(y0, y1, dtype=np.float32)[:, None]
+    fx = np.cos(np.clip((xs - cx) / ((x1 - x0) / 2), -1, 1) * np.pi / 2) ** 2
+    g = np.clip((ys - ymid) / 4, 0, 1) * np.clip(1 - (ys - yb) / hj, 0, 1)
+    out[y0:y1, x0:x1] = _dikey_kaydir(arr, x0, x1, y0, y1, -cmax * fx * g)
+    return Image.fromarray(out.clip(0, 255).astype(np.uint8))
+
+
+ZARF = {}   # karakter -> kare başına ağız açıklığı (0..1)
+
+
+def acik(ad, t):
+    z = ZARF.get(ad)
+    if z is None:
+        return 0.0
+    i = int(t * FPS)
+    return float(z[i]) if 0 <= i < len(z) else 0.0
+
+
+def sabri_tint(img):
+    img = ImageEnhance.Color(img).enhance(0.55)
+    return Image.blend(img, Image.new("RGB", img.size, (40, 70, 120)), 0.25)
 
 
 def box916(cx, cy, w, img):
@@ -198,7 +282,8 @@ TOPLAM = B[-1]
 def kare(t, n):
     d = None
     if t < B[1]:                                  # SAHNE 1 – stüdyo
-        fr = kenburns(studyo, t, B[1], box916(570, 330, 470, studyo), box916(570, 300, 380, studyo))
+        st = agiz(studyo, "necdet", acik("necdet", t))
+        fr = kenburns(st, t, B[1], box916(570, 320, 420, studyo), box916(566, 285, 270, studyo))
         d = ImageDraw.Draw(fr)
         logo(d)
         alt_bant(d, "NECDET KABUK", "Spiker")
@@ -206,7 +291,8 @@ def kare(t, n):
             baslik_kutu(d, 330, '"HAFİF" YAĞMUR')
     elif t < B[2]:                                # SAHNE 2 – saha
         lt = t - B[1]
-        fr = kenburns(saha, lt, B[2] - B[1], box916(430, 380, 400, saha), box916(470, 330, 340, saha))
+        sh = agiz(saha, "sabri_saha", acik("sabri", t))
+        fr = kenburns(sh, lt, B[2] - B[1], box916(430, 380, 400, saha), box916(470, 330, 340, saha))
         fr = yagmur(fr, n, 1.3)
         fr = sarsinti(fr, sars_guc(t), n)
         d = ImageDraw.Draw(fr)
@@ -214,10 +300,10 @@ def kare(t, n):
         alt_bant(d, "KADIKÖY", "Muhabir: Sabri Altıbacak", canli=True)
     elif t < B[3]:                                # SAHNE 3 – bölünmüş ekran
         lt = t - B[2]
-        ust = studyo.crop((175, 20, 175 + 790, 20 + 702)).resize((W, 960), Image.BILINEAR)
+        ust = agiz(studyo, "necdet", acik("necdet", t)).crop((335, 70, 795, 479)).resize((W, 960), Image.BILINEAR)
         k = lt / (B[3] - B[2])
         sx = 120 + 60 * k
-        alt = saha.crop((sx, 40, sx + 790, 40 + 702)).resize((W, 960), Image.BILINEAR)
+        alt = agiz(saha, "sabri_saha", acik("sabri", t)).crop((sx, 40, sx + 790, 40 + 702)).resize((W, 960), Image.BILINEAR)
         alt = yagmur(alt.resize((W, H)), n, 1.2).resize((W, 960))
         alt = sarsinti(alt.resize((W, H)), sars_guc(t), n).resize((W, 960))
         fr = Image.new("RGB", (W, H))
@@ -230,35 +316,39 @@ def kare(t, n):
             baslik_kutu(d, 1560, "DAMLA ÇAPI: 1 SABRİ", size=78, bg=(200, 20, 30), fg=(255, 255, 255))
     elif t < B[4]:                                # SAHNE 4A – Vızır
         lt = t - B[3]
-        fr = kenburns(vizir_src, lt, B[4] - B[3], (0, 0, 380, 676), (40, 40, 340, 573))
+        src = agiz(sheet, "vizir", acik("vizir", t)).crop(VIZIR_KUTU)
+        fr = kenburns(src, lt, B[4] - B[3], (20, 10, 360, 614), (80, 50, 280, 406))
         fr = yagmur(fr, n, 0.6, (190, 205, 230, 110))
         d = ImageDraw.Draw(fr)
         logo(d)
         alt_bant(d, "VIZIR", ETIKET["vizir"])
     elif t < B[5]:                                # SAHNE 4B – Saniye Teyze
         lt = t - B[4]
-        fr = kenburns(saniye_src, lt, B[5] - B[4], (0, 0, 377, 670), (60, 20, 340, 518))
+        src = agiz(sheet, "saniye", acik("saniye", t)).crop(SANIYE_KUTU)
+        fr = kenburns(src, lt, B[5] - B[4], (20, 0, 357, 599), (65, 60, 285, 451))
         fr = yagmur(fr, n, 0.5, (190, 205, 230, 110))
         d = ImageDraw.Draw(fr)
         logo(d)
         alt_bant(d, "SANİYE TEYZE", ETIKET["saniye"])
     elif t < B[6]:                                # SAHNE 5 – stüdyo kapanış
         lt = t - B[5]
-        fr = kenburns(studyo, lt, B[6] - B[5], box916(570, 310, 400, studyo), box916(570, 300, 330, studyo))
+        st = agiz(studyo, "necdet", acik("necdet", t))
+        fr = kenburns(st, lt, B[6] - B[5], box916(568, 300, 330, studyo), box916(566, 280, 240, studyo))
         d = ImageDraw.Draw(fr)
         logo(d)
         alt_bant(d, "NECDET KABUK", ETIKET["necdet5"])
     elif t < B[7]:                                # SAHNE 6 – Sabri hüzünlü
         lt = t - B[6]
-        fr = kenburns(sabri_src, lt, B[7] - B[6], (0, 0, 270, 480), (30, 10, 240, 383))
+        src = sabri_tint(agiz(sheet, "sabri", acik("sabri", t)).crop(SABRI_KUTU))
+        fr = kenburns(src, lt, B[7] - B[6], (10, 0, 260, 444), (50, 60, 220, 362))
         fr = yagmur(fr, n, 0.5, (170, 190, 220, 100))
         d = ImageDraw.Draw(fr)
     elif t < B[8]:                                # stüdyo – "Yarın kar var Sabri."
-        fr = crop_fill(studyo, box916(565, 250, 260, studyo), (W, H))
+        fr = crop_fill(agiz(studyo, "necdet", acik("necdet", t)), box916(565, 250, 260, studyo), (W, H))
         d = ImageDraw.Draw(fr)
     elif t < B[9]:                                # Sabri'nin yüzü – sessizlik
         lt = t - B[8]
-        fr = kenburns(sabri_src, lt, B[9] - B[8], (50, 20, 220, 322), (70, 40, 200, 271))
+        fr = kenburns(sabri_tint(sheet.crop(SABRI_KUTU)), lt, B[9] - B[8], (50, 20, 220, 322), (70, 40, 200, 271))
         d = ImageDraw.Draw(fr)
     else:                                         # kapanış kartı
         fr = Image.new("RGB", (W, H), (8, 10, 18))
@@ -369,7 +459,30 @@ def ses_uret():
 
 
 # ---------------------------------------------------------------- çıktı
+def zarf_hesapla():
+    """Her karakterin konuşmasından kare başına ağız açıklığı çıkarır."""
+    N = int(TOPLAM * SR)
+    izler = {}
+    for dosya, a, b, t0 in KLIPLER:
+        ad = dosya.split("_")[0].split(".")[0]
+        iz = izler.setdefault(ad, np.zeros(N, np.float32))
+        x = mp3_oku(S(dosya))[int(a * SR):int(b * SR)]
+        i = int(t0 * SR)
+        iz[i:i + len(x)] += x[: N - i]
+    adim = SR // FPS
+    for ad, iz in izler.items():
+        n = len(iz) // adim
+        rms = np.sqrt((iz[: n * adim].reshape(n, adim) ** 2).mean(1) + 1e-10)
+        db = 20 * np.log10(rms)
+        o = np.clip((db + 42) / 22, 0, 1) ** 0.8
+        z = np.zeros_like(o)
+        for k in range(n):
+            z[k] = max(o[k], (z[k - 1] if k else 0) * 0.5)
+        ZARF[ad] = z
+
+
 def main():
+    zarf_hesapla()
     wav = ses_uret()
     out = os.path.join(CIKTI, f"bocek_haber_b1_{SURUM}.mp4")
     p = subprocess.Popen(
