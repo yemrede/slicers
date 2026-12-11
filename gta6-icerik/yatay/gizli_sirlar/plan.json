@@ -1,0 +1,101 @@
+{
+ "out": "GTA6_13_Gizli_Sir_Yatay.mp4",
+ "tag": "GTA 6 • GİZLİ SIRLAR",
+ "card_head": "GİZLİ SIRLAR",
+ "parts": [
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay4/extra_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay4/extra.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay4/extra_align.json",
+   "t0": 0,
+   "t1": 18.6
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/specs/v13_turkce_npc.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/gta6/v13_turkce_npc/voice_full.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/gta6/v13_turkce_npc/align.json",
+   "card": [
+    1,
+    "TÜRKÇE KONUŞAN NPC"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/specs/v33_barbie_evi.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/v/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/barbie/v/align.json",
+   "card": [
+    2,
+    "GERÇEK BARBIE EVİ"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/specs/v14_paulwalker.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/gta6/v14_paulwalker/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/gta6/v14_paulwalker/align.json",
+   "card": [
+    3,
+    "PAUL WALKER'IN ARABASI"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/specs/v16_geri_donenler.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/donen/v/nil2.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/donen/v/align.json",
+   "card": [
+    4,
+    "GERİ DÖNEN 3 KARAKTER"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/specs/v22_vercetti_malikane.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/vercetti/v/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/vercetti/v/align.json",
+   "card": [
+    5,
+    "TOMMY VERCETTİ'NİN MALİKANESİ"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/specs/v12_easter.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/gta6/v12_easter/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/gta6/v12_easter/align.json",
+   "card": [
+    6,
+    "4 GİZLİ EASTER EGG"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/npc/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/npc/voice.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/npc/align.json",
+   "card": [
+    7,
+    "OYUNDA OLDUĞUNU BİLEN NPC"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/specs/v23_vicecity_portal.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/portal/v/nil.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/portal/v/align.json",
+   "card": [
+    8,
+    "ESKİ VICE CITY'YE PORTAL"
+   ],
+   "cut_cta": true
+  },
+  {
+   "spec": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay4/extra_spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay4/extra.mp3",
+   "align": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yatay4/extra_align.json",
+   "t0": 18.6,
+   "t1": null
+  }
+ ]
+}
