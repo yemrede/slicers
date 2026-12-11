@@ -7,7 +7,7 @@ O=lambda p: Image.open(p).convert('RGB')
 def pop(im,b=1.08,c=1.25,s=1.35,sh=1.8):
     im=ImageEnhance.Brightness(im).enhance(b); im=ImageEnhance.Contrast(im).enhance(c)
     im=ImageEnhance.Color(im).enhance(s); return ImageEnhance.Sharpness(im).enhance(sh)
-src=O('kapak/s180.5.png'); CX,CY,CW,CH=120,40,1000,600   # crop (removes minimap/HUD)
+src=O('kapak/g57.6.png'); CX,CY,CW,CH=200,0,1000,580   # crop (removes minimap/HUD)
 cr=src.crop((CX,CY,CX+CW,CY+CH))
 bg=ImageOps.fit(cr,(W,H)).filter(ImageFilter.GaussianBlur(35)); bg=Image.blend(bg,Image.new('RGB',(W,H),(25,8,10)),0.65)
 mh=int(CH*W/CW); main=pop(cr).resize((W,mh),Image.LANCZOS); MY=640
@@ -26,7 +26,7 @@ b=Image.new('RGBA',(w+90,180),(0,0,0,0)); bd=ImageDraw.Draw(b)
 bd.rounded_rectangle([0,12,w+89,170],24,fill=(230,25,35),outline=(255,255,255),width=8); bd.text((45,8),s,font=f,fill=(255,255,255),stroke_width=5,stroke_fill=(90,0,0))
 b=b.rotate(-4,expand=True,resample=Image.BICUBIC); bg.alpha_composite(b,((W-b.width)//2,455))
 # circle around clerk with hands up (src ~ x 250..360, y 140..245)
-sc=W/CW; ex=[(545-CX)*sc-20,(285-CY)*sc+MY-20,(700-CX)*sc+20,(500-CY)*sc+MY+10]
+sc=W/CW; ex=[(555-CX)*sc-30,(215-CY)*sc+MY-30,(680-CX)*sc+30,(285-CY)*sc+MY+30]
 d=ImageDraw.Draw(bg)
 for wd,col in [(20,(255,255,255)),(12,(235,25,35))]: d.ellipse(ex,outline=col,width=wd)
 # toast inset
@@ -44,8 +44,8 @@ def arrow(p0,p1,wd=22,col=(255,30,40)):
     for c2,ww in [((255,255,255),wd+12),(col,wd)]: d.line([p0,(hx,hy)],fill=c2,width=ww)
     P=lambda k:[p1,(hx+k*math.cos(ang+1.57),hy+k*math.sin(ang+1.57)),(hx+k*math.cos(ang-1.57),hy+k*math.sin(ang-1.57))]
     d.polygon(P(58),fill=(255,255,255)); d.polygon([(p1[0]-8*math.cos(ang),p1[1]-8*math.sin(ang))]+P(44)[1:],fill=col)
-arrow((200,1420),((560-CX)*sc,(500-CY)*sc+MY+10))
-f=A(80); s="ARABAYA KOŞMA!"; w=tw(s,f); yb=1755
+arrow((150,1380),((560-CX)*sc-10,(285-CY)*sc+MY+40))
+f=A(80); s="SPOR SALONU HİLESİ"; w=tw(s,f); yb=1755
 d.rounded_rectangle([(W-w)//2-45,yb,(W+w)//2+45,yb+124],34,fill=(255,215,30),outline=(0,0,0),width=6); d.text(((W-w)//2,yb+10),s,font=f,fill=(15,5,5))
 lg=Image.open(S+'gta6/artozlab_logo.png'); lg=lg.resize((185,round(lg.height*185/lg.width)),Image.LANCZOS); bg.alpha_composite(lg,((W-185)//2,20))
 bg.convert('RGB').save('kapak/kapak.jpg',quality=93)
