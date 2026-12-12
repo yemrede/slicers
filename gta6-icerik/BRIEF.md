@@ -116,3 +116,6 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Kıyafet Hilesi | GTA 6'da Polisten 1 Saniyede Kurtulmanın Kıyafet Hilesi! | YAYINDA 11 Ara 22:00 YT mQc4OCoteAY + TT 7718124025729387783 + IG Dg0fkIWoW-M (AI etiketli) |
 | Aşk Kırılımları | GTA 6'da Lucia'yı İhmal Edersen Bu Oluyor! 💔 (kapakta oyundaki Running on Empty kırık kalp ikonu) | YAYINDA 12 Ara ~13:45 (öne alındı) YT mhSnsMNVpBE (Studio'dan herkese açılmalı) + TT 7718363383375973652 + IG Dg2GIP6Oyyz (AI etiketli) |
 | Tüm Sonlar | GTA 6'nın En Kötü Sonu Bir Timsahla Bitiyor! (Tüm Sonlar) | PLANLANDI 12 Ara 22:00 YT (nJDl1P6VMr8) + TT; IG 22:00 hatırlatıcıyla (AI etiketli) |
+| Boyalı Para | GTA 6'da Çaldığın Para Elinde Patlayabilir! 💥 (ipucu_paketi/dye) | PLANLANDI 12 Ara 17:00 YT (o2OQvXm3lSg) + TT; IG 17:00 hatırlatıcıyla (AI etiketli) |
+| ATM Soygunu | GTA 6'da Bankaya Girmeden Banka Soydum! 🏧 (ipucu_paketi/atm) | PLANLANDI 13 Ara 13:00 TT; YT 13 Ara 11:05'te yüklenecek (kota); IG 13:00 hatırlatıcıyla (AI etiketli) |
+| Bagaj/Silah | GTA 6'da Herkes Bagaja Koşuyor, Gerek Yok! 🔫 (ipucu_paketi/bag) | PLANLANDI 13 Ara 18:00 TT; YT 13 Ara 11:05'te yüklenecek (kota); IG 18:00 hatırlatıcıyla (AI etiketli) |
