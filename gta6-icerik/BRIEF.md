@@ -118,6 +118,6 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Tüm Sonlar | GTA 6'nın En Kötü Sonu Bir Timsahla Bitiyor! (Tüm Sonlar) | YAYINDA 12 Ara 22:00 YT nJDl1P6VMr8 + TT 7718495210782870804 + IG Dg3A-GTAABz (AI etiketli) |
 | Boyalı Para | GTA 6'da Çaldığın Para Elinde Patlayabilir! 💥 (ipucu_paketi/dye) | YAYINDA 12 Ara 17:00 YT o2OQvXm3lSg + TT 7718417932258249992 + IG Dg2m0u0Bj5x (AI etiketli) |
 | ATM Soygunu | GTA 6'da Bankaya Girmeden Banka Soydum! 🏧 (ipucu_paketi/atm) | YAYINDA 13 Ara 13:00 YT tIpNOgF4L_I + TT 7718726548399934772 + IG Dg4ngafs2WS (AI etiketli) |
-| Bagaj/Silah | GTA 6'da Herkes Bagaja Koşuyor, Gerek Yok! 🔫 (ipucu_paketi/bag) | PLANLANDI 13 Ara 18:00 TT; YT uH6PyCjS4lk (yüklendi, 18:00'de açılır); IG 18:00 hatırlatıcıyla (AI etiketli) |
+| Bagaj/Silah | GTA 6'da Herkes Bagaja Koşuyor, Gerek Yok! 🔫 (ipucu_paketi/bag) | YAYINDA 13 Ara 18:00 YT uH6PyCjS4lk + TT 7718804567093153025 + IG Dg5KFVGNMqj (AI etiketli) |
 | Uykusuz Lucia | GTA 6'da Uyumazsan Lucia Çöküyor! 😵 (referans_paketi/uyku) | PLANLANDI 13 Ara 22:00 TT + IG (AI etiketli); YT 14 Ara 11:05 yüklenip 13:00'te açılacak (kota) |
 | Görünmezlik Hatası | GTA 6'da Polis Sana Silah Doğrultamıyor! 👻 (referans_paketi/gorunmez) | YAYINDA 13 Ara 17:00 YT -VvFVm2SWdY + TT 7718789233741270279 + IG Dg5DV2Up1wU (AI etiketli) |
