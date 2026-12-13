@@ -117,5 +117,5 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Aşk Kırılımları | GTA 6'da Lucia'yı İhmal Edersen Bu Oluyor! 💔 (kapakta oyundaki Running on Empty kırık kalp ikonu) | YAYINDA 12 Ara ~13:45 (öne alındı) YT mhSnsMNVpBE (Studio'dan herkese açılmalı) + TT 7718363383375973652 + IG Dg2GIP6Oyyz (AI etiketli) |
 | Tüm Sonlar | GTA 6'nın En Kötü Sonu Bir Timsahla Bitiyor! (Tüm Sonlar) | YAYINDA 12 Ara 22:00 YT nJDl1P6VMr8 + TT 7718495210782870804 + IG Dg3A-GTAABz (AI etiketli) |
 | Boyalı Para | GTA 6'da Çaldığın Para Elinde Patlayabilir! 💥 (ipucu_paketi/dye) | YAYINDA 12 Ara 17:00 YT o2OQvXm3lSg + TT 7718417932258249992 + IG Dg2m0u0Bj5x (AI etiketli) |
-| ATM Soygunu | GTA 6'da Bankaya Girmeden Banka Soydum! 🏧 (ipucu_paketi/atm) | PLANLANDI 13 Ara 13:00 TT; YT tIpNOgF4L_I (yüklendi, 13:00'te açılır); IG 13:00 hatırlatıcıyla (AI etiketli) |
+| ATM Soygunu | GTA 6'da Bankaya Girmeden Banka Soydum! 🏧 (ipucu_paketi/atm) | YAYINDA 13 Ara 13:00 YT tIpNOgF4L_I + TT 7718726548399934772 + IG Dg4ngafs2WS (AI etiketli) |
 | Bagaj/Silah | GTA 6'da Herkes Bagaja Koşuyor, Gerek Yok! 🔫 (ipucu_paketi/bag) | PLANLANDI 13 Ara 18:00 TT; YT uH6PyCjS4lk (yüklendi, 18:00'de açılır); IG 18:00 hatırlatıcıyla (AI etiketli) |
