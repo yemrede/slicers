@@ -126,3 +126,4 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Sound4Sound Stüdyosu | GTA 6'da Tek Binayı Soy, 26.000$ Kazan! 💰 (referans_paketi/sound4sound) | PLANLANDI TT 14 Ara 21:00 (zamanlandı) + IG 21:00 (AI etiketli, hatırlatıcı); YT 15 Ara 13:00 (kota nedeniyle yarın 11:10'da yüklenecek) |
 | Falcı (Rita + Scarlet Sun) | GTA 6'da SENİ Gören Falcı! 😱 (referans_paketi/falci) | PLANLANDI 15 Ara 16:00 TR: TT zamanlandı; YT 15 Ara 11:12'de yüklenecek; IG 16:00 (AI etiketli, hatırlatıcı) |
 | Şimşek McQueen | GTA 6'da Şimşek McQueen Yap! ⚡ (referans_paketi/mcqueen) | PLANLANDI 15 Ara 19:00 TR: TT zamanlandı; YT 15 Ara 11:12'de yüklenecek; IG 19:00 (AI etiketli, hatırlatıcı) |
+| Tofaş Doğan modu (sızdırılan PC sürümü, AutoBlox Games görüntüsü) | GTA 6'ya TOFAŞ Geldi! 🇹🇷 (referans_paketi/tofas) | HAZIR, paylaşım saati bekleniyor |
