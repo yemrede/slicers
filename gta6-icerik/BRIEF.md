@@ -124,5 +124,5 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Coil Hırsızlık | GTA 6'da Bu Arabayı Sakın Çalma! 🚔 (referans_paketi/coil) | PLANLANDI 14 Ara 13:00 TT + IG (AI etiketli); YT w4Vnav3yKDQ yüklendi, 13:00'te açılacak |
 | Stranger Things Mağara | GTA 6'da Gizli Stranger Things Mağarası! 😱 (referans_paketi/stranger) | PLANLANDI 14 Ara 18:00 TT + IG (AI etiketli); YT qAN0G4k3vwc yüklendi, 18:00'de açılacak |
 | Sound4Sound Stüdyosu | GTA 6'da Tek Binayı Soy, 26.000$ Kazan! 💰 (referans_paketi/sound4sound) | PLANLANDI TT 14 Ara 21:00 (zamanlandı) + IG 21:00 (AI etiketli, hatırlatıcı); YT 15 Ara 13:00 (kota nedeniyle yarın 11:10'da yüklenecek) |
-| Falcı (Rita + Scarlet Sun) | GTA 6'da SENİ Gören Falcı! 😱 (referans_paketi/falci) | HAZIR, paylaşım saati bekleniyor |
-| Şimşek McQueen | GTA 6'da Şimşek McQueen Yap! ⚡ (referans_paketi/mcqueen) | HAZIR, paylaşım saati bekleniyor |
+| Falcı (Rita + Scarlet Sun) | GTA 6'da SENİ Gören Falcı! 😱 (referans_paketi/falci) | PLANLANDI 15 Ara 16:00 TR: TT zamanlandı; YT 15 Ara 11:12'de yüklenecek; IG 16:00 (AI etiketli, hatırlatıcı) |
+| Şimşek McQueen | GTA 6'da Şimşek McQueen Yap! ⚡ (referans_paketi/mcqueen) | PLANLANDI 15 Ara 19:00 TR: TT zamanlandı; YT 15 Ara 11:12'de yüklenecek; IG 19:00 (AI etiketli, hatırlatıcı) |
