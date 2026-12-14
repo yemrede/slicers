@@ -122,7 +122,7 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Uykusuz Lucia | GTA 6'da Uyumazsan Lucia Çöküyor! 😵 (referans_paketi/uyku) | YAYINDA 13 Ara 22:00 TT 7718866252269112583 + IG Dg5l9NXBP_s (AI etiketli); YT edOx8fp-3Sw (14 Ara sabah kullanıcı herkese açtı) |
 | Görünmezlik Hatası | GTA 6'da Polis Sana Silah Doğrultamıyor! 👻 (referans_paketi/gorunmez) | YAYINDA 13 Ara 17:00 YT -VvFVm2SWdY + TT 7718789233741270279 + IG Dg5DV2Up1wU (AI etiketli) |
 | Coil Hırsızlık | GTA 6'da Bu Arabayı Sakın Çalma! 🚔 (referans_paketi/coil) | YAYINDA 14 Ara 13:00: YT w4Vnav3yKDQ (herkese açık) · TT 7719097728793349383 · IG Dg7P81dKN7Q (AI etiketli) |
-| Stranger Things Mağara | GTA 6'da Gizli Stranger Things Mağarası! 😱 (referans_paketi/stranger) | PLANLANDI 14 Ara 18:00 TT + IG (AI etiketli); YT qAN0G4k3vwc yüklendi, 18:00'de açılacak |
+| Stranger Things Mağara | GTA 6'da Gizli Stranger Things Mağarası! 😱 (referans_paketi/stranger) | YAYINDA 14 Ara 18:00: YT qAN0G4k3vwc (herkese açık) · TT 7719175792814476552 · IG Dg7xY7sIIen (AI etiketli) |
 | Sound4Sound Stüdyosu | GTA 6'da Tek Binayı Soy, 26.000$ Kazan! 💰 (referans_paketi/sound4sound) | PLANLANDI TT 14 Ara 21:00 (zamanlandı) + IG 21:00 (AI etiketli, hatırlatıcı); YT 15 Ara 13:00 (kota nedeniyle yarın 11:10'da yüklenecek) |
 | Falcı (Rita + Scarlet Sun) | GTA 6'da SENİ Gören Falcı! 😱 (referans_paketi/falci) | PLANLANDI 15 Ara 16:00 TR: TT zamanlandı; YT 15 Ara 11:12'de yüklenecek; IG 16:00 (AI etiketli, hatırlatıcı) |
 | Şimşek McQueen | GTA 6'da Şimşek McQueen Yap! ⚡ (referans_paketi/mcqueen) | PLANLANDI 15 Ara 19:00 TR: TT zamanlandı; YT 15 Ara 11:12'de yüklenecek; IG 19:00 (AI etiketli, hatırlatıcı) |
