@@ -127,4 +127,4 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Falcı (Rita + Scarlet Sun) | GTA 6'da SENİ Gören Falcı! 😱 (referans_paketi/falci) | PLANLANDI 15 Ara 16:00 TR: TT zamanlandı; YT 15 Ara 11:12'de yüklenecek; IG 16:00 (AI etiketli, hatırlatıcı) |
 | Şimşek McQueen | GTA 6'da Şimşek McQueen Yap! ⚡ (referans_paketi/mcqueen) | PLANLANDI 15 Ara 19:00 TR: TT zamanlandı; YT 15 Ara 11:12'de yüklenecek; IG 19:00 (AI etiketli, hatırlatıcı) |
 | Tofaş Doğan modu (sızdırılan PC sürümü, AutoBlox Games görüntüsü) | GTA 6'ya TOFAŞ Geldi! 🇹🇷 (referans_paketi/tofas) | HAZIR, paylaşım saati bekleniyor |
-| Lucia ↔ Jason dövme (gizli sahne, Hot Together) | GTA 6'da Lucia, Jason'a DÖVME Yaptı! 💉 (referans_paketi/dovme) | HAZIR, paylaşım saati bekleniyor |
+| Lucia ↔ Jason dövme (gizli sahne, Hot Together) | GTA 6'da Lucia, Jason'a DÖVME Yaptı! 💉 (referans_paketi/dovme) | PLANLANDI 15 Ara 20:00 TR: TT zamanlandı; IG 20:00 (AI etiketli, hatırlatıcı); YT 11:14'te yüklenecek (günlük kota dolarsa 16 Ara) |
