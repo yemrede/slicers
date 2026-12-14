@@ -119,7 +119,7 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Boyalı Para | GTA 6'da Çaldığın Para Elinde Patlayabilir! 💥 (ipucu_paketi/dye) | YAYINDA 12 Ara 17:00 YT o2OQvXm3lSg + TT 7718417932258249992 + IG Dg2m0u0Bj5x (AI etiketli) |
 | ATM Soygunu | GTA 6'da Bankaya Girmeden Banka Soydum! 🏧 (ipucu_paketi/atm) | YAYINDA 13 Ara 13:00 YT tIpNOgF4L_I + TT 7718726548399934772 + IG Dg4ngafs2WS (AI etiketli) |
 | Bagaj/Silah | GTA 6'da Herkes Bagaja Koşuyor, Gerek Yok! 🔫 (ipucu_paketi/bag) | YAYINDA 13 Ara 18:00 YT uH6PyCjS4lk + TT 7718804567093153025 + IG Dg5KFVGNMqj (AI etiketli) |
-| Uykusuz Lucia | GTA 6'da Uyumazsan Lucia Çöküyor! 😵 (referans_paketi/uyku) | YAYINDA 13 Ara 22:00 TT 7718866252269112583 + IG Dg5l9NXBP_s (AI etiketli); YT 14 Ara 13:00 (kota) |
+| Uykusuz Lucia | GTA 6'da Uyumazsan Lucia Çöküyor! 😵 (referans_paketi/uyku) | YAYINDA 13 Ara 22:00 TT 7718866252269112583 + IG Dg5l9NXBP_s (AI etiketli); YT edOx8fp-3Sw (14 Ara 13:00'te açılacak) |
 | Görünmezlik Hatası | GTA 6'da Polis Sana Silah Doğrultamıyor! 👻 (referans_paketi/gorunmez) | YAYINDA 13 Ara 17:00 YT -VvFVm2SWdY + TT 7718789233741270279 + IG Dg5DV2Up1wU (AI etiketli) |
 | Coil Hırsızlık | GTA 6'da Bu Arabayı Sakın Çalma! 🚔 (referans_paketi/coil) | PLANLANDI 14 Ara 13:00 TT + YT + IG (AI etiketli) |
 | Stranger Things Mağara | GTA 6'da Gizli Stranger Things Mağarası! 😱 (referans_paketi/stranger) | PLANLANDI 14 Ara 18:00 TT + YT + IG (AI etiketli) |
