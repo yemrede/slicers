@@ -123,3 +123,4 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Görünmezlik Hatası | GTA 6'da Polis Sana Silah Doğrultamıyor! 👻 (referans_paketi/gorunmez) | YAYINDA 13 Ara 17:00 YT -VvFVm2SWdY + TT 7718789233741270279 + IG Dg5DV2Up1wU (AI etiketli) |
 | Coil Hırsızlık | GTA 6'da Bu Arabayı Sakın Çalma! 🚔 (referans_paketi/coil) | PLANLANDI 14 Ara 13:00 TT + YT + IG (AI etiketli) |
 | Stranger Things Mağara | GTA 6'da Gizli Stranger Things Mağarası! 😱 (referans_paketi/stranger) | PLANLANDI 14 Ara 18:00 TT + YT + IG (AI etiketli) |
+| Sound4Sound Stüdyosu | GTA 6'da Tek Binayı Soy, 26.000$ Kazan! 💰 (referans_paketi/sound4sound) | HAZIR, paylaşım saati bekleniyor |
