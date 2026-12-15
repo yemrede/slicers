@@ -124,7 +124,7 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Coil Hırsızlık | GTA 6'da Bu Arabayı Sakın Çalma! 🚔 (referans_paketi/coil) | YAYINDA 14 Ara 13:00: YT w4Vnav3yKDQ (herkese açık) · TT 7719097728793349383 · IG Dg7P81dKN7Q (AI etiketli) |
 | Stranger Things Mağara | GTA 6'da Gizli Stranger Things Mağarası! 😱 (referans_paketi/stranger) | YAYINDA 14 Ara 18:00: YT qAN0G4k3vwc (herkese açık) · TT 7719175792814476552 · IG Dg7xY7sIIen (AI etiketli) |
 | Sound4Sound Stüdyosu | GTA 6'da Tek Binayı Soy, 26.000$ Kazan! 💰 (referans_paketi/sound4sound) | IG YAYINDA 14 Ara 21:00 Dg8DO5qAz00 (AI etiketli); TT YAYINDA 7719222730503081217; YT G2nFBHqszkg yüklendi, 15 Ara 13:00'te herkese açılacak |
-| Falcı (Rita + Scarlet Sun) | GTA 6'da SENİ Gören Falcı! 😱 (referans_paketi/falci) | PLANLANDI 15 Ara 16:00 TR: TT zamanlandı; YT QeJ1AwrwiWI yüklendi (16:00'da açılır); IG 16:00 (AI etiketli, hatırlatıcı) |
+| Falcı (Rita + Scarlet Sun) | GTA 6'da SENİ Gören Falcı! 😱 (referans_paketi/falci) | YAYINDA 15 Ara 16:00: YT QeJ1AwrwiWI · TT gönderildi · IG Dg-Fp6cMe0O (AI etiketli) |
 | Şimşek McQueen | GTA 6'da Şimşek McQueen Yap! ⚡ (referans_paketi/mcqueen) | PLANLANDI 15 Ara 19:00 TR: TT zamanlandı; YT iu-Ekgu1rmY yüklendi (19:00'da açılır); IG 19:00 (AI etiketli, hatırlatıcı) |
 | Tofaş Doğan modu (sızdırılan PC sürümü, AutoBlox Games görüntüsü) | GTA 6'ya TOFAŞ Geldi! 🇹🇷 (referans_paketi/tofas) | YAYINDA 15 Ara 13:00: TT 7719468666760203528 · IG Dg9xDjBhxEG (AI etiketli); YT 16 Ara 13:00 (11:16'da yüklenecek) |
 | Lucia ↔ Jason dövme (gizli sahne, Hot Together) | GTA 6'da Lucia, Jason'a DÖVME Yaptı! 💉 (referans_paketi/dovme) | PLANLANDI 15 Ara 20:00 TR: TT zamanlandı; IG 20:00 (AI etiketli, hatırlatıcı); YT kota doldu → 16 Ara 11:15 TR'de yüklenip hemen yayınlanacak |
