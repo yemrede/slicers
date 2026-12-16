@@ -1,0 +1,22 @@
+C(){ ffmpeg -v error -ss $2 -i src/$1.mp4 -t $3 -an -vf "${4}scale=1920:1080,setsar=1,fps=30,tpad=stop_mode=clone:stop_duration=2" -c:v libx264 -preset veryfast -crf 18 clean/$5.mp4 -y; }
+C d 18 3.0 "" c01
+C d 21 2.5 "" c02
+C d 24 2.6 "" c03
+C d 10 2.4 "" c04
+C d 26 1.6 "" c05
+C d 32 1.6 "" c06
+C d 64 1.5 "" c07
+C d 119 1.4 "" c08
+C d 124 2.0 "" c09
+C d 133 1.6 "" c10
+C d 144 1.5 "" c11
+C d 148 1.8 "" c12
+C d 200 2.0 "" c13
+C d 156 1.8 "" c15
+C d 44 1.5 "" c16
+C d 54 1.6 "" c17
+C d 210 2.0 "" c18
+C d 224 3.0 "" c19
+C s 61 3.2 "" c14
+C s 73 2.5 "" c14b
+C s 79 3.0 "" c20

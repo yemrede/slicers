@@ -128,3 +128,4 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Şimşek McQueen | GTA 6'da Şimşek McQueen Yap! ⚡ (referans_paketi/mcqueen) | YAYINDA 15 Ara 19:00: YT iu-Ekgu1rmY · TT 7719561976258628885 · IG Dg-bntxy_qm (AI etiketli) |
 | Tofaş Doğan modu (sızdırılan PC sürümü, AutoBlox Games görüntüsü) | GTA 6'ya TOFAŞ Geldi! 🇹🇷 (referans_paketi/tofas) | YAYINDA 15 Ara 13:00: TT 7719468666760203528 · IG Dg9xDjBhxEG (AI etiketli); YT 16 Ara 13:00 (11:16'da yüklenecek) |
 | Lucia ↔ Jason dövme (gizli sahne, Hot Together) | GTA 6'da Lucia, Jason'a DÖVME Yaptı! 💉 (referans_paketi/dovme) | PLANLANDI 16 Ara 14:00 TR (kullanıcı erteledi): TT zamanlandı (pub c420599d); IG 14:00 (AI etiketli, hatırlatıcı); YT 11:15'te yüklenip 14:00'te açılacak |
+| Yağmur hatası → Marbelle Otel (Silent Hill sisi) | GTA 6'da Yağmur Yağmıyorsa Bu Otele Gir! 🌧️ (referans_paketi/yagmur) | HAZIR (38,9 sn) – paylaşım saati bekleniyor; YT kotası: 16 Ara'da Dövme+Tofaş sonrası 1 hak kaldı |
