@@ -1,0 +1,126 @@
+{
+ "out": "GTA6_10_Gizli_Sir_Yatay.mp4",
+ "tag": "GTA 6 • 10 GİZLİ SIR",
+ "card_head": "GTA 6 • GİZLİ SIRLAR",
+ "parts": [
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/stranger/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/st/v.mp3",
+   "align": null,
+   "t0": 0,
+   "t1": 3.73,
+   "tag": "GTA 6 • 10 GİZLİ SIR"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/uyku/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/uyku/voice.mp3",
+   "align": null,
+   "card": [
+    10,
+    "UYUMAZSAN NE OLUR?"
+   ],
+   "cut_cta": true,
+   "tag": "SIR #10 / 10"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/ipucu_paketi/dye/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/ipucu/dye/voice.mp3",
+   "align": null,
+   "card": [
+    9,
+    "ÇALDIĞIN PARA PATLAYABİLİR"
+   ],
+   "cut_cta": true,
+   "tag": "SIR #9 / 10"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/gorunmez/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/gorunmez/voice.mp3",
+   "align": null,
+   "card": [
+    8,
+    "POLİS SANA ATEŞ EDEMİYOR"
+   ],
+   "cut_cta": true,
+   "tag": "SIR #8 / 10"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/sound4sound/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/p4/v.mp3",
+   "align": null,
+   "card": [
+    7,
+    "26.000$ BEDAVA PARA"
+   ],
+   "cut_cta": true,
+   "tag": "SIR #7 / 10"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/mcqueen/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/mcq/v.mp3",
+   "align": null,
+   "card": [
+    6,
+    "GİZLİ ŞİMŞEK McQUEEN"
+   ],
+   "cut_cta": true,
+   "tag": "SIR #6 / 10"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/coil/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/coil/v.mp3",
+   "align": null,
+   "card": [
+    5,
+    "SENİ POLİSE GÖTÜREN ARABA"
+   ],
+   "cut_cta": true,
+   "tag": "SIR #5 / 10"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/dovme/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/dovme/v.mp3",
+   "align": null,
+   "card": [
+    4,
+    "LUCIA VE JASON'IN DÖVMESİ"
+   ],
+   "cut_cta": true,
+   "tag": "SIR #4 / 10"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/falci/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/fal/v2.mp3",
+   "align": null,
+   "card": [
+    3,
+    "SENİ GÖREN FALCI"
+   ],
+   "cut_cta": true,
+   "tag": "SIR #3 / 10"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/yagmur/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/yagmur/ses.mp3",
+   "align": null,
+   "card": [
+    2,
+    "SILENT HILL OTELİ"
+   ],
+   "cut_cta": true,
+   "tag": "SIR #2 / 10"
+  },
+  {
+   "spec": "/home/user/slicers/gta6-icerik/referans_paketi/stranger/spec.json",
+   "voice": "/tmp/claude-0/-home-user-slicers/1fb4aaf9-12b8-5cf7-8738-c907c6a2a6f6/scratchpad/st/v.mp3",
+   "align": null,
+   "card": [
+    1,
+    "GİZLİ STRANGER THINGS MAĞARASI"
+   ],
+   "cut_cta": false,
+   "tag": "SIR #1 / 10",
+   "t0": 3.73
+  }
+ ]
+}
