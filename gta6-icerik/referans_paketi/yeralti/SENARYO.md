@@ -6,19 +6,19 @@ Fark: tek gizli yer değil, 5 yer altı noktası; en güçlüsü (Cehennem) sond
 ## Senaryo (Nil, {Ci Ti Ey Six|GTA 6})
 [[hook]] {Ci Ti Ey Six'ın|GTA 6'nın} haritasının altında ikinci bir dünya var. İşte beş gizli yer; sonuncusu çok karanlık.
 1/5 Gece Millport yakınındaki yağmur kanalına in: parlayan yeşil sıvı, pizza kutuları, bir fare ve dört bebek kaplumbağa. Ninja Kaplumbağaların doğduğu yer.
-2/5 Emerald Springs'teki Selkie Hole'a dal. Sarı ipi takip et; sonunda efsanevi Kâşif Bıçağı ve satabileceğin meteor parçaları var.
-3/5 Hapishanenin kuzeyindeki kulübede bir yer kapağı var. Bir mahkûmun kazdığı tünelin sonunda cesedi ve gizli bir garajın şifresi seni bekliyor.
+2/5 Emerald Springs'teki Selkie Hole'a dal. Oyuna göre bu mağarada her yıl üç yüzden fazla turist ölüyor. Sarı ipi takip et; sonunda efsanevi Kâşif Bıçağı ve meteor parçaları var.
+3/5 Hapishanenin kuzeyindeki kulübede bir yer kapağı var. Tünelin sonunda kaçak mahkûmun cesedi ve gizli bir garajın şifresi var.
 4/5 South Point Havaalanı'nın altında gizli bir uzaylı laboratuvarı var. Uzaylıyı kurtarırsan canın, dayanıklılığın ve odağın kalıcı olarak artıyor.
 5/5 Ve en karanlığı: Port Gellhorn'da sadece gece açılan bir garaj. Metalcilerin müziğini öv; seni cehenneme ışınlıyorlar. Şeytan'ı yenersen cehennem pompalısı ve kalıcı can senin.
 [[cta]] Sen bunlardan hangisini buldun? Yorumlara yaz!
 
-(~118 kelime, ~44 sn)
+(~124 kelime, ~45 sn)
 
 ## Teknikler
 - 0–1,5 sn hook: "haritanın altında ikinci bir dünya" + harita → yer altı geçişi; "YER ALTI 1/5" sayaç rozeti.
 - Açık döngü: "sonuncusu çok karanlık" → Cehennem en sona.
 - Her maddede somut ödül (bıçak, meteor, araba şifresi, kalıcı stat, pompalı) = kaydetme sebebi.
-- Overlay: "KANALİZASYON · MILLPORT", "SELKIE HOLE · EMERALD SPRINGS", "HAPİSHANE TÜNELİ", "UZAYLI LABORATUVARI", "CEHENNEM · PORT GELLHORN".
+- Overlay: "KANALİZASYON · MILLPORT", "SELKIE HOLE · EMERALD SPRINGS", "HER YIL 300+ TURİST ÖLÜYOR", "HAPİSHANE TÜNELİ", "UZAYLI LABORATUVARI", "CEHENNEM · PORT GELLHORN".
 - Kapak: "HARİTANIN ALTINDA" (sarı) + "İKİNCİ DÜNYA" (kırmızı), cehennem/şeytan karesine kırmızı daire + ok, logo.
 
 ## Görüntü adayları (gerçek oynanış, logo/yazı/yüz kamerası temizlenecek)
@@ -30,7 +30,7 @@ Fark: tek gizli yer değil, 5 yer altı noktası; en güçlüsü (Cehennem) sond
 
 ## Kaynaklar ve doğruluk
 - Ninja Kaplumbağa: Vice, Gfinity, Dexerto, Insider Gaming, Complex, games.gg. 4 bebek kaplumbağa, yeşil sıvı (WAiNK "Intriguing Substance"), pizza kutuları, fare (Splinter). Gece. ⚠️ Kesin konum kaynaklarda Millport'un kuzeyi/güneyi diye değişiyor → metinde "Millport yakını" denildi.
-- Selkie Hole: GameSpot, Gfinity, mmoso, xboxplay. Emerald Springs (Kelly County), dalış ekipmanı girişte, sarı ip → Explorer's Knife, meteor parçaları rehinciye satılır. "300 turist öldü" iddiası doğrulanmadı → kullanılmadı.
+- Selkie Hole: GameSpot, Gfinity, mmoso, xboxplay. Emerald Springs (Kelly County), dalış ekipmanı girişte, sarı ip → Explorer's Knife, meteor parçaları rehinciye satılır. "Her yıl 300'den fazla turist ölüyor" bilgisi oyun içi hikâye/uyarı tabelası (digitalnexus, gtascoop, gtafieldguide); gerçek Florida mağara tabelalarına gönderme (Washington Post, Eagle's Nest). Metinde "oyuna göre" denildi.
 - Hapishane tüneli: Gfinity, gamingdeputy, Inven + çok sayıda YT rehberi. Hapishanenin kuzeyindeki kulübe, yer kapağı, tünel sonunda mahkûm cesedi, kartvizitteki kod 120113 → gizli garaj/araba. Kod metinde söylenmedi.
 - Uzaylı laboratuvarı: allthings.how, Red Bull, Dexerto + YT rehberleri. UFO → rüyada kapı kodu → South Point Airfield altındaki laboratuvar; ödül kalıcı can/dayanıklılık/odak artışı. ⚠️ Dexerto konumu farklı veriyor (Mariana County).
 - Cehennem: Dexerto "Satan easter egg", GameLeap, finalboss.io "Circles of Hell". Port Gellhorn kuzeyi, Bölüm 2'den itibaren, gece; metalcilerin müziğini öv → Cehennem; Şeytan'ı yen → Hellspawn pompalı + kalıcı maks. can + dövme. ⚠️ Saat aralığı kaynaklarda değişiyor → "sadece gece" denildi.
