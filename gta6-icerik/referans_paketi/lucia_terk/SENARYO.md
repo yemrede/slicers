@@ -39,3 +39,13 @@ Not: Hazırdaki "Lucia'nın gönlü" videosunun tersi; arka arkaya paylaşılır
 - Başlık: GTA 6'da Lucia'yı Hapisten Almazsan Ne Olur? 😳
 - TT: + #gta6 #shorts #gta6türkiye #gtavi #gta6gameplay #gaming #oyun #keşfet #fyp #lucia #gta6lucia #jasonlucia #gta6sırları #gta6nedeolur
 - IG: aynı, #fyp yerine #reels; YZ etiketi açık.
+
+---
+## YAPILAN VERSİYON (18 Ara) — SESLENDİRMESİZ
+ElevenLabs kredisi yetersiz (~35) olduğu için yazı + sayaç + müzik + SFX formatında yapıldı (35,4 sn).
+- Hook: "OYUNCULAR LUCIA'YI HAPİSTEN ALMIYOR / PEKİ OYUN NE YAPIYOR?"
+- ADIM 1/4 Saat 14:20 Lucia arıyor → 2/4 tekrar arıyor → 3/4 mesajlar, cevap veremiyorsun, son mesaj "İyi hayatlar, Jay." (oyun içi mesaj ekranı) → 4/4 GÖREV BAŞARISIZ (oyunun FAILED ekranı) → Bölüm 2 onsuz açılmıyor → CTA "Sen ne yaptın? Hemen aldın mı? Yorumlara yaz!"
+- ÇIKARILANLAR: "uyuyarak kaçamazsın / 14.19" (görüntüde uyuyunca sabaha atladığı görülüyor), "ayrılamıyorlar" (yayınlanmış "İhmal Edersen" videosundaki "ayrılabiliyor" iddiasıyla çelişiyor).
+- Müzik: vidIQ müzik üretimi (melankolik lo-fi R&B). SFX: numpy sentez (zil, bildirim, başarısız vuruşu). -13.6 LUFS.
+- Kaynak: YT 23J_r4BJwq4 (a), QLsFggrEBeA (c) — içerik üreticisi etiketleri kırpılarak çıkarıldı.
+- Dosyalar: build.py, mix.py, cover.py, kapak.jpg, GTA6_Lucia_Terk.mp4
