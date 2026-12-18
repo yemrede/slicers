@@ -1,0 +1,31 @@
+# GTA 6'da Jason Striptizci Oldu! 😳 — SENARYO (onay bekliyor)
+
+Görev: Chapter 2 "Afternoon Delight" (ana görev #42, Vicki). Süre hedefi ~40 sn. Format: seslendirmesiz (yazı + sayaç + müzik) — Nil sesi Ocak'ta; istenirse vidIQ sesi.
+
+| Zaman | Ekran üstü yazı | Alt yazı / seslendirme metni | Görüntü |
+|---|---|---|---|
+| 0–2 sn HOOK | GTA 6'DA JASON / STRİPTİZCİ OLDU | Ve bu tamamen SENİN seçimin 😳 | Jason sahnede (en güçlü kare, kısa flaş) |
+| 2–7 | VICKI'NİN PLANI | Patronunun striptiz kulübü Delights'ı soyacaksınız | Vicki / kulüp dışı |
+| 7–12 ADIM 1/4 | AMA BU GECE KADINLAR GECESİ | Jason kapıdan alınmıyor, çitten tırmanıyor | Çit tırmanma |
+| 12–17 ADIM 2/4 | ERKEK DANSÇILARIN ODASI | Mario: "Bir kişi eksik, sahneye sen çık!" | Soyunma odası |
+| 17–24 ADIM 3/4 | YARDIM ETMEZSEN | Sahneye patron Frankie çıkıyor, kadınlar istemiyor. Jason tavana ateş ediyor, bütün güvenlik peşinde | Frankie + ateş |
+| 24–33 ADIM 4/4 (en güçlü) | YARDIM EDERSEN | Jason, Mario ve Lucky ile sahnede dans ediyor; Lucia o sırada kasaya sızıyor. Sonra Jason'a kıyafet almak zorundasın 😂 | Dans + giyim mağazası |
+| 33–37 TWIST | ÖDÜL? | İki yolda da aynı: 10.000$. Yani dans tamamen keyfine kalmış | Para/BuckMe |
+| 37–41 CTA | SEN NE YAPARDIN? | Sahneye çıkar mıydın? Yorumlara yaz! | Jason sahnede / kulüp ışıkları |
+
+## Teknikler
+- 1,5 sn içinde hook + "senin seçimin" merakı; açık döngü: "yardım edersen" kısmı en sona saklandı.
+- ADIM n/4 sayacı, her kesimde flaş, kısa cümleler.
+- Twist (ödül aynı) → izleyiciyi yoruma iten tartışma sorusu.
+- Kapak: "JASON / STRİPTİZCİ OLDU" sarı-kırmızı, Jason'a daire + ok, logo.
+
+## Bilinçli olarak koyulmayanlar
+- Kostüm detayı (Kotaku "seksi polis kıyafeti", PowerPyx "çıplak" diyor — çelişkili) → sadece "kıyafet almak zorundasın".
+- Dansçının "neden eksik" olduğu (kaynaklar farklı) → "bir kişi eksik".
+- Lucia'nın kucak dansı sahnesi → platform kısıtlaması riski, gösterilmeyecek.
+- Görüntüler: sahne görüntüsü kırpılarak, çıplaklık/yakın plan yok (YT/IG/TT topluluk kuralları).
+
+## Kaynaklar
+- PowerPyx – Afternoon Delight walkthrough (görev #42, 10.000$ ödül, Mario/Lucky, Frankie, kasa kodu 2008, kıyafet görevi)
+- Kotaku – GTA 6's Sexiest Mission Is All About Male Strippers (Kadınlar gecesi, Jason'ın sahne şovu)
+- GTABase, a90skid, PakGamersHub, PC Gamer (seçim var/yok, iki dal)
