@@ -36,3 +36,15 @@ Görev: Chapter 2 "Afternoon Delight" (ana görev #42, Vicki). Süre hedefi ~40 
 - Değişiklik: "Lucia kasaya sızıyor" çıkarıldı (kaynaklar çelişkili); yerine "polis kostümüyle sahnede ... ve soyunuyor" + "sonra da kıyafet alman gerekiyor". Lucia kucak dansı kullanılmadı.
 - Müzik: vidIQ (80'ler Miami synth-funk). SFX: seçim bildirimi, silah sesi, kasa. -14.6 LUFS.
 - Dosyalar: build.py, mix.py, cover.py, kapak.jpg, GTA6_Jason_Striptiz.mp4
+
+---
+## SESLİ VERSİYON — Nil (ElevenLabs) metni (kredi yenilenince seslendirilecek, onay bekliyor)
+Ses: Nil N0wraTTB0pquzsz3DLG8, eleven_v4, flow l1RDiwjh3ZsjNLbVg4Qe. Okunuş/ekran: {Ci Ti Ey Six'ta|GTA 6'da}. ~100 kelime, ~610 karakter. Görüntü kesimleri sese göre yeniden zamanlanacak (build.py süreleri), müzik kısılacak (ducking).
+1. {Ci Ti Ey Six'ta|GTA 6'da} Jason striptizci oldu... ve bu tamamen senin seçimin!
+2. Vicki, patronunun striptiz kulübü Delights'ı soymak istiyor. Kasa şifresi onda.
+3. Ama bu gece kadınlar gecesi. Jason kapıdan alınmıyor, çitten tırmanıyor.
+4. Erkek dansçıların odasında Mario diyor ki: "Biri eksik, sahneye sen çık!"
+5. Yardım etmezsen sahneye patron Frankie çıkıyor, Jason da silahı çekiyor: "Bu bir soygun!"
+6. Ama yardım edersen, Jason polis kostümüyle sahneye çıkıyor... ve soyunuyor! Sonra da ona kıyafet almak zorunda kalıyorsun.
+7. Peki ödül? İki yolda da aynı: on bin dolar.
+8. Sen olsan sahneye çıkar mıydın? Yorumlara yaz!
