@@ -13,6 +13,32 @@ def im(name, box, size, bright=1.0):
     i = Image.open(f"{F}/{name}.png").convert("RGB").crop(box).resize(size, Image.LANCZOS)
     i = ImageEnhance.Color(i).enhance(1.15)
     return ImageEnhance.Brightness(i).enhance(bright) if bright != 1 else i
+import math
+def palm(L, bx, by, h, lean, col):
+    dd = ImageDraw.Draw(L); pts = []
+    for i in range(41):
+        t = i / 40; pts.append((bx + lean * h * t * t, by - h * t))
+    for i in range(40):
+        w = 34 - 20 * i / 40; dd.line([pts[i], pts[i + 1]], fill=col, width=int(w))
+    tx, ty = pts[-1]
+    for ang in range(-170, 10, 22):
+        a = math.radians(ang); fl = h * 0.42; poly = []; back = []
+        for j in range(25):
+            t = j / 24; r = fl * t; droop = fl * 0.55 * t * t
+            x = tx + r * math.cos(a); y = ty + r * math.sin(a) + droop
+            wid = 26 * math.sin(math.pi * t) + 2
+            nx, ny = -math.sin(a), math.cos(a)
+            poly.append((x + nx * wid, y + ny * wid)); back.append((x - nx * wid * 0.3, y - ny * wid * 0.3))
+        dd.polygon(poly + back[::-1], fill=col)
+    dd.ellipse([tx - 22, ty - 22, tx + 22, ty + 22], fill=col)
+L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gl = ImageDraw.Draw(L)
+for r in range(420, 0, -6):
+    gl.ellipse([900 - r, 1240 - r, 900 + r, 1240 + r], fill=(255, 90, 120, int(30 * (1 - r / 420))))
+palm(L, 980, 1420, 820, 0.18, (205, 50, 140, 95))
+palm(L, 830, 1420, 560, -0.25, (160, 40, 150, 80))
+palm(L, 90, 1420, 640, -0.12, (150, 40, 140, 70))
+L = L.filter(ImageFilter.GaussianBlur(1.5))
+c = Image.alpha_composite(c.convert("RGBA"), L).convert("RGB"); d = ImageDraw.Draw(c)
 # hero
 hero = im("f39.5", (330, 150, 1630, 897), (W, 560))
 fade = Image.new("L", (W, 560), 255); fd = ImageDraw.Draw(fade)
@@ -41,15 +67,13 @@ steps = [
  ("03", "POLİS PEŞİNDEYKEN", "Aranırken şehirdeki başka bir konteynerden \"Buraya!\" diye seslenir."),
  ("04", "İÇERİ GİR VE BEKLE", "Konteynerin içindeki \"ofiste\" yıldızlar sönene kadar bekle. 6 yıldızda bile çalışıyor!"),
 ]
-th1 = im("f38.5", (300, 60, 1820, 915), (380, 214)); th2 = im("f60", (0, 0, 1920, 1080), (380, 214), 1.6)
+th1 = im("f38.5", (300, 60, 1820, 915), (410, 231)); th2 = im("f60", (0, 0, 1920, 1080), (410, 231), 1.6)
 for row, th in enumerate([th1, th2]):
-    y0 = 815 + row * 228
-    c.paste(th, (40, y0)); d.rectangle([40, y0, 420, y0 + 214], outline=(255, 255, 255), width=2)
+    y0 = 828 + row * 256
+    c.paste(th, (40, y0)); d.rectangle([40, y0, 450, y0 + 231], outline=(255, 255, 255), width=2)
     for k in range(2):
-        n, head, body = steps[row * 2 + k]; yy = y0 + k * 112 - 4
-        d.text((445, yy), n, font=e.font(e.FONT_BLACK, 34), fill=RED)
-        d.text((505, yy), head, font=e.font(e.FONT_BLACK, 34), fill=WT)
-        wrap(505, yy + 40, body, 22, GR, W - 540, 26)
-d.rectangle([0, H - 82, W, H], fill=(225, 30, 45))
-T(0, H - 66, "SEN ONU BULDUN MU? YORUMLARA YAZ!", 44, WT, center=True)
+        n, head, body = steps[row * 2 + k]; yy = y0 + k * 122 - 2
+        d.text((475, yy), n, font=e.font(e.FONT_BLACK, 34), fill=RED)
+        d.text((535, yy), head, font=e.font(e.FONT_BLACK, 34), fill=WT)
+        wrap(535, yy + 42, body, 23, GR, W - 570, 28)
 c.save(sys.argv[2], quality=94)
