@@ -38,7 +38,7 @@ Görev: Chapter 2 "Afternoon Delight" (ana görev #42, Vicki). Süre hedefi ~40 
 - Dosyalar: build.py, mix.py, cover.py, kapak.jpg, GTA6_Jason_Striptiz.mp4
 
 ---
-## SESLİ VERSİYON — Nil (ElevenLabs) metni (kredi yenilenince seslendirilecek, onay bekliyor)
+## SESLİ VERSİYON — Nil (ElevenLabs) metni (kredi yenilenince seslendirilecek — METİN ONAYLANDI 18 Ara)
 Ses: Nil N0wraTTB0pquzsz3DLG8, eleven_v4, flow l1RDiwjh3ZsjNLbVg4Qe. Okunuş/ekran: {Ci Ti Ey Six'ta|GTA 6'da}. ~100 kelime, ~610 karakter. Görüntü kesimleri sese göre yeniden zamanlanacak (build.py süreleri), müzik kısılacak (ducking).
 1. {Ci Ti Ey Six'ta|GTA 6'da} Jason striptizci oldu... ve bu tamamen senin seçimin!
 2. Vicki, patronunun striptiz kulübü Delights'ı soymak istiyor. Kasa şifresi onda.
