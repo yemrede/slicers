@@ -29,3 +29,10 @@ Görev: Chapter 2 "Afternoon Delight" (ana görev #42, Vicki). Süre hedefi ~40 
 - PowerPyx – Afternoon Delight walkthrough (görev #42, 10.000$ ödül, Mario/Lucky, Frankie, kasa kodu 2008, kıyafet görevi)
 - Kotaku – GTA 6's Sexiest Mission Is All About Male Strippers (Kadınlar gecesi, Jason'ın sahne şovu)
 - GTABase, a90skid, PakGamersHub, PC Gamer (seçim var/yok, iki dal)
+
+---
+## YAPILAN VERSİYON (18 Ara) — SESLENDİRMESİZ, 43,2 sn
+- Kaynaklar: Neon Six 2ITogPke_tU (720p, yorumsuz; yardım etmeme yolu) + Willzyyy cQlwpiO6534 (360p; yardım etme yolu — polis kostümü, mağaza). Willzyyy logosu kırpıldı. Trophy Tom kullanılmadı (üst banner + logo).
+- Değişiklik: "Lucia kasaya sızıyor" çıkarıldı (kaynaklar çelişkili); yerine "polis kostümüyle sahnede ... ve soyunuyor" + "sonra da kıyafet alman gerekiyor". Lucia kucak dansı kullanılmadı.
+- Müzik: vidIQ (80'ler Miami synth-funk). SFX: seçim bildirimi, silah sesi, kasa. -14.6 LUFS.
+- Dosyalar: build.py, mix.py, cover.py, kapak.jpg, GTA6_Jason_Striptiz.mp4
