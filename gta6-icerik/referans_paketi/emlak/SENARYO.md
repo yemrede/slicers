@@ -1,4 +1,4 @@
-# GTA 6'da Artık EV ALINIYOR! 🏠 (short, hedef ~40 sn) — ONAY BEKLİYOR
+# GTA 6'da Artık EV ALINIYOR! 🏠 (short, hedef ~40 sn) — ONAYLANDI 19 Ara, YAPILDI
 
 Referans: IG DhDxN88tg7U (@barisijen, 49 sn, Türkçe; Homestead modu: 13 ev, dekorasyon, köpek). Görüntüsü KULLANILMAYACAK.
 Fark: referansta olmayanlar → evi SATMA (para geri dönüyor), Belville evinin görevlerdeki Andy'nin evi olması, resmi oyunda sadece 8 garaj satılması, sahte "GTA 6 PC" kurulum dosyası uyarısı. Open loop: "ama bir şartı var" en sona.
@@ -36,3 +36,8 @@ Fark: referansta olmayanlar → evi SATMA (para geri dönüyor), Belville evinin
 - Başlık: GTA 6'da Artık EV ALINIYOR! 🏠
 - TT: + #gta6 #shorts #gta6türkiye #gtavi #gta6gameplay #gaming #oyun #keşfet #fyp #gta6mod #gta6pc #gta6ev #homestead #gta6haber
 - IG: aynı, #fyp yerine #reels; YZ etiketi açık.
+
+## YAPILAN VERSİYON (19 Ara)
+Ses: yemre (ElevenLabs e2OHBUydoqXxyqQtfrK2, eleven_v4, 417 kredi), "Ci Ti Ey Six'te" ekiyle; 53 sn → atempo 1.15 → 46,3 sn (ses_yemre.mp3; ham: ses_yemre_raw.mp3).
+Görüntü: a = YT MKl4KynIn30, b = YT FfONMH4IV4g (Homestead mod oynanışı, logo/yüz kamerası yok). 16 çekim, kelime zamanlarına göre (build.py), müzik sidechain ile kısık + kasa sesi/uyarı bip (mix.py; müzik striptiz ile aynı synth-funk).
+Çıktı: GTA6_Ev_Aliniyor.mp4 (46,7 sn, -14,3 LUFS). Kapak: kapak.jpg ("GTA 6'DA EV / ALINIYOR! / AMA BİR ŞARTI VAR...", FOR SALE tabelasına daire+ok).

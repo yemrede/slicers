@@ -26,7 +26,7 @@
   - **Başlık:** Somut nesne + merak boşluğu, ≤60 karakter (örn. "GTA 6'da Silah HÂLÂ Orada Duruyor!"). Başlık, kapak ve ilk cümle aynı vaadi verir.
 - **Format:** Dikey (Shorts/Reels/TikTok) + kullanıcı isteyince yatay 5 dk YouTube (yatay/ klasörü: build.py + overlay.py).
 - **Dil:** Sadece Türkçe seslendirme.
-- **Telaffuz (19 Kas güncel):** Seslendirmede "GTA 6" her zaman **"Ci Ti Ey Six"** diye okunur (örn. `{Ci Ti Ey Six'te|GTA 6'da}`; ekranda/altyazıda GTA 6 kalır). Eski "Ge Te A altı" kuralı İPTAL.
+- **Telaffuz (19 Ara güncel):** Seslendirmede "GTA 6" her zaman **"Ci Ti Ey Six"** diye okunur; ekler Türkçe okunuşa ("siks") uyar: **Six'te, Six'ten, Six'i** (ASLA Six'ta). Örn. `{Ci Ti Ey Six'te|GTA 6'da}`; ekranda/altyazıda GTA 6 kalır.
 - **Ses:** ElevenLabs **"Nil - Dynamic, Playful and Clear"** — voice_id `N0wraTTB0pquzsz3DLG8`, model `eleven_v4`, her zaman **tek take** (generations_count=1).
 - **Senaryo yapısı:** 35-45 sn; ilk 1,5 sn kanca; her cümlede sahne değişimi; **son cümle "çünkü..." gibi yarıda kalmaz → izleyiciyi harekete geçiren bir SORU ile biter** ("... Yorumlara yaz!").
 - **Akış:** Senaryo → (gerekirse ses örneği onayı) → seslendirme → montaj → paylaşım metni → **kullanıcının SON ONAYI** → paylaşım. Onaysız asla paylaşılmaz. Paylaşım saatini kullanıcı söyler.
