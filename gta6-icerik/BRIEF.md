@@ -133,3 +133,4 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Lucia terk | GTA 6'da Lucia'yı Hapisten Almazsan Ne Olur? 😳 — SESLENDİRMESİZ (yazı+sayaç+müzik), referans_paketi/lucia_terk | PLANLANDI 18 Ara 21:00: YT -bC2_8EFSUw (21:00a kadar gizli) + TT + IG (e34f201f, AI etiketli) |
 | Avukat infografik | Çöp Konteyneri Avukatı — Türkçe statik bilgi görseli (1080x1350), referans_paketi/avukat | YAYINDA 19 Ara IG DhIDvd4FrrH (AI etiketli) + TT foto 7720975888631762197 (otomatik müzik) |
 | Jason striptiz | GTA 6'da Jason Striptizci Oldu! 😳 — yemre sesiyle, referans_paketi/striptiz | PLANLANDI 19 Ara 15:00: YT ChzMZ6PgGIM (AI beyanı işaretli) + TT + IG (a16ffce1, AI etiketli) |
+| Ev alma modu | GTA 6'da Artık EV ALINIYOR! 🏠 — yemre sesiyle (Six'te), referans_paketi/emlak | PLANLANDI 19 Ara 21:00: YT tFOuQ1vbGNo (AI beyanı işaretli) + TT + IG (b330a6f2, AI etiketli) |
