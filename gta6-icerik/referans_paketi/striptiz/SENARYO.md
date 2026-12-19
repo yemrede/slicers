@@ -48,3 +48,8 @@ Ses: Nil N0wraTTB0pquzsz3DLG8, eleven_v4, flow l1RDiwjh3ZsjNLbVg4Qe. Okunuş/ekr
 6. Ama yardım edersen, Jason polis kostümüyle sahneye çıkıyor... ve soyunuyor! Sonra da ona kıyafet almak zorunda kalıyorsun.
 7. Peki ödül? İki yolda da aynı: on bin dolar.
 8. Sen olsan sahneye çıkar mıydın? Yorumlara yaz!
+
+## SESLİ VERSİYON — YAPILDI (19 Ara)
+Ses: kullanıcının kendi klon sesi "yemre" (ElevenLabs e2OHBUydoqXxyqQtfrK2, eleven_v4, 300 kredi) → ses_yemre.mp3 (39,7 sn).
+Çekimler kelime zamanlarına göre yeniden zamanlandı (build.py ... sesli), müzik sidechain ile kısıldı, silah sesi "soygun!"a, kasa sesi "on bin dolar"a oturtuldu (mix_sesli.py).
+Çıktı: GTA6_Jason_Striptiz_Sesli.mp4 (40,6 sn, -14,2 LUFS). Kapak: kapak.jpg (aynı).

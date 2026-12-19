@@ -27,6 +27,12 @@ shots = [
  dict(s="n", t=690.0, d=3.6, c=CN, top="PEKİ ÖDÜL?", bot="İKİ YOLDA DA AYNI: 10.000$", bc=Y),
  dict(s="w", t=784.0, d=4.6, c=CW, top="SEN NE YAPARDIN?", bot="SAHNEYE ÇIKAR MIYDIN?|YORUMLARA YAZ!", bc=Y),
 ]
+# Sesli versiyon (3. argüman "sesli"): çekim sınırları ses_yemre.mp3 kelime zamanlarına göre
+if len(sys.argv) > 3 and sys.argv[3] == "sesli":
+    B = [0, 5.4, 9.3, 10.8, 14.36, 15.84, 20.36, 21.84, 23.44, 26.05, 29.76, 30.96, 33.52, 37.04, 40.6]
+    shots[5]["t"] = 249.7
+    for i, sh in enumerate(shots):
+        sh["d"] = round(B[i + 1] * FPS) / FPS - round(B[i] * FPS) / FPS
 fT = e.font(e.FONT_BLACK, 104)
 def draw_text(d, y, s, f, fill, maxw=W - 70):
     ff = f; w = e.text_w(d, s, ff)
