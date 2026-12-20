@@ -1,0 +1,233 @@
+{
+"voice": "/home/user/slicers/gta6-icerik/referans_paketi/influencer/ses_nil_raw.mp3",
+"words": "/home/user/slicers/gta6-icerik/referans_paketi/influencer/words.json",
+"tempo": 1.0,
+"music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+"music_vol": 0.3,
+"src": {
+"a": "/tmp/claude-0/s/794347308147/scratchpad/inf/seg/a.mp4"
+},
+"out": "/tmp/claude-0/s/794347308147/scratchpad/inf/out/GTA6_Influencer_Ashely.mp4",
+"tail": 0.5,
+"shots": [
+{
+"s": "a",
+"t": 99,
+"crop": [
+300,
+0,
+640
+],
+"end": 2.2
+},
+{
+"s": "a",
+"t": 23,
+"crop": [
+300,
+0,
+640
+],
+"end": 5.4
+},
+{
+"s": "a",
+"t": 108,
+"crop": [
+300,
+0,
+640
+],
+"end": 9.2
+},
+{
+"s": "a",
+"t": 57,
+"crop": [
+200,
+0,
+640
+],
+"end": 12.1
+},
+{
+"s": "a",
+"t": 47,
+"crop": [
+200,
+0,
+640
+],
+"end": 16.4
+},
+{
+"s": "a",
+"t": 41.5,
+"crop": [
+300,
+0,
+640
+],
+"end": 19.4
+},
+{
+"s": "a",
+"t": 86,
+"crop": [
+300,
+0,
+640
+],
+"end": 22.4
+},
+{
+"s": "a",
+"t": 11,
+"crop": [
+300,
+0,
+640
+],
+"end": 26.1
+},
+{
+"s": "a",
+"t": 110,
+"crop": [
+300,
+0,
+640
+],
+"end": 28.5
+},
+{
+"s": "a",
+"t": 116.5,
+"crop": [
+300,
+0,
+640
+],
+"end": 30.4
+},
+{
+"s": "a",
+"t": 135.5,
+"crop": [
+300,
+0,
+640
+],
+"end": 32.6
+},
+{
+"s": "a",
+"t": 140.5,
+"crop": [
+300,
+0,
+640
+],
+"end": 34.3
+},
+{
+"s": "a",
+"t": 146.5,
+"crop": [
+300,
+0,
+640
+],
+"end": 37.15
+}
+],
+"heads": [
+{
+"from": 0,
+"l1": "PLAJDAKİ INFLUENCER",
+"l2": "SAKIN KAÇMA!",
+"pill": "GTA 6",
+"red": true
+},
+{
+"from": 5.52,
+"l1": "ADI ASHELY",
+"l2": "TEK İSTEĞİ: FOTOĞRAF",
+"pill": "SNAPMATIC"
+},
+{
+"from": 9.28,
+"l1": "AMA ÖNCE",
+"l2": "GÜNEŞ KREMİ",
+"pill": "SIRTINA SÜR"
+},
+{
+"from": 14.16,
+"l1": "KREMİN İÇİNDE",
+"l2": "BALİNA YAĞI?!",
+"pill": "HAMİLE BALİNA",
+"red": true
+},
+{
+"from": 16.64,
+"l1": "JASON'IN TEPKİSİ",
+"l2": "BU NE KOKU!",
+"pill": "İĞRENÇ"
+},
+{
+"from": 19.52,
+"l1": "ASHELY'NİN KURALI",
+"l2": "ALEV + ŞEFTALİ",
+"pill": "PATLICAN YASAK",
+"red": true
+},
+{
+"from": 26.32,
+"l1": "EN İYİ KARE",
+"l2": "TAM ŞİMDİ...",
+"pill": "ÇEK!"
+},
+{
+"from": 28.88,
+"l1": "BİR MARTI",
+"l2": "KADRAJA DALDI!",
+"pill": "KAOS",
+"red": true
+},
+{
+"from": 30.56,
+"l1": "ASHELY ÇILDIRDI",
+"l2": "KÜFÜR YAĞMURU",
+"pill": "MARTIYA"
+},
+{
+"from": 34.28,
+"l1": "YERLİLERİN ÖZETİ",
+"l2": "TURİSTLER KALDIRAMIYOR",
+"pill": "VICE CITY",
+"red": true
+}
+],
+"sfx": [
+{
+"t": 8.3,
+"type": "ding",
+"g": 0.25
+},
+{
+"t": 14.16,
+"type": "beep",
+"g": 0.2
+},
+{
+"t": 27.4,
+"type": "ding",
+"g": 0.25
+},
+{
+"t": 28.88,
+"type": "boom",
+"g": 0.3
+}
+]
+}
