@@ -51,3 +51,8 @@ Ses: Nil (N0wraTTB0pquzsz3DLG8), eleven_v4, tek take. Ek kuralı: Ci Ti Ey Six'i
 - Başlık: GTA 6'yı Bitirdin mi? Sakın Silme! 💰
 - TT: + #gta6 #shorts #gta6türkiye #gtavi #gta6gameplay #gaming #oyun #keşfet #fyp #gta6hile #gta6para #gta6final #gta6sırları #bankasoygunu
 - IG: aynı, #fyp yerine #reels; YZ etiketi açık.
+
+## VİDEO YAPILDI (20 Ara) — sablon_kart.py, Nil sesi atempo 1.2 → 45,4 sn, -13,8 LUFS
+- Kaynaklar (vidIQ import, gerçek oynanış): hileler cKhxtfyBnjI (yüz kamerası ve sol üst yazı kutuları kırpıldı), banka kasası z5tsv71B-gQ (CALEO filigranı kırpıldı), Evergreen kulübesi shorts IL0VRHpfoeY (logo ve altyazılar kırpıldı), harita 0-NtFmK_-Ew (kanal etiketi kırpıldı), çete sığınağı xwonjVt7Nbo (temiz). 2/5 için final görüntüsü yok (spoiler) → açık dünya yürüyüşü.
+- 5/5 "7304" sahnesinde başka bir kasanın tuş takımı görüntüsü kullanıldı (kulübe kapısı görüntüsü yazılı).
+- Kurgu: spec.json, kapak: kapak.json ("200.000$ KASA", çantalar daireli).
