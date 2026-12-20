@@ -138,4 +138,5 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Haritanın altında ikinci dünya (yeraltı) | YAYINDA 20 Ara ~12:05 — YT 0KH_vN1VF3U, TT 7721310001473621269, IG DhKiwG8pcAl (AI etiketli) |
 | GTA 6'yı Bitirdin mi? Sakın Silme! (Nil, yeni şablon) | PLANLANDI 20 Ara 20:00 — YT DHxZVEqnumU (Studio'dan zamanlama kontrol), TT post 88636010, IG post d7b11fd9 (AI etiketli) |
 | TERCİH #1 – Mattia'yı Vuracak mısın? (Nil) | PLANLANDI 21 Ara 13:00 — YT CRIXpenjX2Y (Studio'dan zamanlama kontrol), TT post 01aa6dcd, IG post 5c18a256 (AI etiketli) |
+| Chapter 4 Bitmeden Bunları Al! (Nil) | PLANLANDI 21 Ara 17:00 — TT post 7eaeab31, IG post bd454f47 (AI etiketli); YT 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
 | tercih1_mattia | PLANLANDI 21 Ara 13:00 — YT CRIXpenjX2Y, TT post 01aa6dcd, IG post 5c18a256 |
