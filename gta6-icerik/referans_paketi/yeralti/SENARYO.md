@@ -3,16 +3,16 @@
 Tetikleyen trend: IG @gltch.3d "GTA 6 HAS A SECOND MAP AND IT'S UNDERGROUND" (1,1 Mn, kanal ortalamasının 720 katı, 15 Ara). Türkçe: DNZY "Kanalizasyondaki gizemli yeşil sıvı" (16 Ara). Bu videoların görüntüleri KULLANILMAYACAK.
 Fark: tek gizli yer değil, 5 yer altı noktası; en güçlüsü (Cehennem) sonda. Daha önce yaptıklarımızı (Stranger mağarası, Vice City portalı) tekrar etmiyor.
 
-## Senaryo (Nil, {Ci Ti Ey Six|GTA 6})
-[[hook]] {Ci Ti Ey Six'ın|GTA 6'nın} haritasının altında ikinci bir dünya var. İşte beş gizli yer; sonuncusu çok karanlık.
-1/5 Gece Millport yakınındaki yağmur kanalına in: parlayan yeşil sıvı, pizza kutuları, bir fare ve dört bebek kaplumbağa. Ninja Kaplumbağaların doğduğu yer.
-2/5 Emerald Springs'teki Selkie Hole'a dal. Oyuna göre bu mağarada her yıl üç yüzden fazla turist ölüyor. Sarı ipi takip et; sonunda efsanevi Kâşif Bıçağı ve meteor parçaları var.
-3/5 Hapishanenin kuzeyindeki kulübede bir yer kapağı var. Tünelin sonunda kaçak mahkûmun cesedi ve gizli bir garajın şifresi var.
-4/5 South Point Havaalanı'nın altında gizli bir uzaylı laboratuvarı var. Uzaylıyı kurtarırsan canın, dayanıklılığın ve odağın kalıcı olarak artıyor.
-5/5 Ve en karanlığı: Port Gellhorn'da sadece gece açılan bir garaj. Metalcilerin müziğini öv; seni cehenneme ışınlıyorlar. Şeytan'ı yenersen cehennem pompalısı ve kalıcı can senin.
+## Senaryo (yemre sesi, {Ci Ti Ey Six'in|GTA 6'nın}) — 20 Ara kısaltılmış sürüm (~110 kelime, ~45 sn)
+[[hook]] {Ci Ti Ey Six'in|GTA 6'nın} haritasının altında ikinci bir dünya var. İşte beş gizli yer; sonuncusu çok karanlık.
+1/5 Gece Millport yakınındaki yağmur kanalına in: parlayan yeşil sıvı, pizza kutuları ve dört bebek kaplumbağa.
+2/5 Emerald Springs'teki Selkie Hole'a dal. Oyuna göre burada her yıl üç yüzden fazla turist ölüyor. Mağaranın sonunda efsanevi bir bıçak var.
+3/5 Hapishanenin kuzeyindeki kulübede bir yer kapağı var. Tünelin sonunda kaçak mahkûmun cesedi ve gizli bir garajın şifresi.
+4/5 South Point Havaalanı'nın altında bir uzaylı laboratuvarı var. Uzaylıyı kurtarırsan canın kalıcı olarak artıyor.
+5/5 Ve en karanlığı: Port Gellhorn'da sadece gece açılan bir garaj. Metalcilerin müziğini öv, seni cehenneme ışınlıyorlar. Şeytan'ı yenersen pompalısı senin.
 [[cta]] Sen bunlardan hangisini buldun? Yorumlara yaz!
 
-(~124 kelime, ~45 sn)
+(Önceki uzun sürüm ~124 kelime / Nil sesi içindi; yemre temposunda ~53 sn sürerdi, kısaltıldı: fare, sarı ip, meteor, dayanıklılık/odak, kalıcı can detayları çıkarıldı.)
 
 ## Teknikler
 - 0–1,5 sn hook: "haritanın altında ikinci bir dünya" + harita → yer altı geçişi; "YER ALTI 1/5" sayaç rozeti.
