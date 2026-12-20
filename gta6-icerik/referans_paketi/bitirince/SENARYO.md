@@ -3,7 +3,19 @@
 Tetikleyen trend: "O VAZIO de GTA 6 depois de zerar" (TIUKIU, 1,3 Mn, 14 Ara), "Voltar no GTA 5 é um choque", Red Bull / gtadojo "hikâyeden sonra ne yapılır" rehberleri. Oyun 3 haftada ~60 Mn sattı (analist tahmini); çoğu oyuncu hikâyeyi bitirmek üzere.
 Fark: Türkçede bu açıyı yapan yok. Para odaklı somut maddeler, en değerlisi sonda. Önceki "Hızlı para" yatayını tekrar etmiyor.
 
-## Senaryo (Nil, {Ci Ti Ey Six|GTA 6})
+## GÜNCEL SENARYO v2 (20 Ara) — Nil sesi, kapanış cümlesi YOK, yeni kart şablonu — ONAY BEKLİYOR
+Ses: Nil (N0wraTTB0pquzsz3DLG8), eleven_v4, tek take. Ek kuralı: Ci Ti Ey Six'i (ASLA Six'ı/Six'ta).
+
+[hook] Ci Ti Ey Six'i bitirdin mi? Sakın silme. Hikâyeden sonra seni bekleyen beş şey var; sonuncusu altmış yedi bin dolar.
+[1/5] Hikâye bitince hileler açılıyor. Telefonda yukarı, sağ, aşağı, sol, yukarı, sol, aşağı, sağ: anında iki yüz elli bin dolar. Ama hile açıkken kayıt kapanıyor.
+[2/5] Finaldeki son tek son değil. Final öncesi kaydını yükle, diğer sonu izle.
+[3/5] Otuz dokuz çete sığınağının hepsi hikâyeden sonra da açık. Haritada Soygunlar, Yasa Dışı Operasyonlar'ı seç; hepsini gör.
+[4/5] Sekiz banka kasası seni bekliyor. Yasmani'nin yan görevini bitir, zırhlı aracı bankaya kadar takip et. Her kasadan iki yüz bin dolara kadar para çıkıyor.
+[5/5] Ve en iyisi: Tallaloko Gölü'ndeki Evergreen Kulübesi. Kilitli kapıya yedi üç sıfır dört yaz. İçeride efsanevi bir bıçak ve altmış yedi bin dolarlık mücevher var.
+
+(~115 kelime, ~44–47 sn; gerekirse atempo ile 44 sn'ye çekilir. Tahmini ElevenLabs maliyeti ~360 kredi.)
+
+## ESKİ senaryo v1 (Nil, {Ci Ti Ey Six|GTA 6})
 [[hook]] {Ci Ti Ey Six'ı|GTA 6'yı} bitirdin mi? Sakın silme. Hikâyeden sonra seni bekleyen beş şey var; sonuncusu altmış yedi bin dolar.
 1/5 Hikâye bitince hileler açılıyor. Telefonda yukarı, sağ, aşağı, sol, yukarı, sol, aşağı, sağ: anında iki yüz elli bin dolar. Ama hile açıkken kayıt ve kupalar kapanıyor.
 2/5 Finaldeki son tek son değil. Final seçiminden önceki kaydını yükle, diğer sonu izle.
