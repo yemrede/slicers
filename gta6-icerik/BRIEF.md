@@ -27,6 +27,7 @@
 - **Format:** Dikey (Shorts/Reels/TikTok) + kullanıcı isteyince yatay 5 dk YouTube (yatay/ klasörü: build.py + overlay.py).
 - **Dil:** Sadece Türkçe seslendirme.
 - **Telaffuz (19 Ara güncel):** Seslendirmede "GTA 6" her zaman **"Ci Ti Ey Six"** diye okunur; ekler Türkçe okunuşa ("siks") uyar: **Six'te, Six'ten, Six'i** (ASLA Six'ta). Örn. `{Ci Ti Ey Six'te|GTA 6'da}`; ekranda/altyazıda GTA 6 kalır.
+- **ŞABLON KARARI (20 Ara, kullanıcı):** (1) Videolarda KAPANIŞ CÜMLESİ YOK (soru + "Yorumlara yaz!" kullanılmaz; video en güçlü maddeyle biter). (2) Video şablonu = McQUEEN şablonu → `sablon_kart.py` (üst solda Anton başlık beyaz+turuncu, turuncu çerçeveli hap, ortada beyaz çerçeveli 4:3 video kartı, altında karaoke altyazı). (3) Logo videoda ALT ORTADA (sol üstte değil). (4) Kapak = profildeki McQueen/Falcı/Tofaş tarzı → `kapak_v2.py` (Anton beyaz+sarı başlık, eğik kırmızı kutu, daire+ok, alt sarı hap, logo üst orta). Font: fonts/Anton-Regular.ttf (OFL).
 - **Ses:** ElevenLabs **"Nil - Dynamic, Playful and Clear"** — voice_id `N0wraTTB0pquzsz3DLG8`, model `eleven_v4`, her zaman **tek take** (generations_count=1).
 - **Senaryo yapısı:** 35-45 sn; ilk 1,5 sn kanca; her cümlede sahne değişimi; **son cümle "çünkü..." gibi yarıda kalmaz → izleyiciyi harekete geçiren bir SORU ile biter** ("... Yorumlara yaz!").
 - **Akış:** Senaryo → (gerekirse ses örneği onayı) → seslendirme → montaj → paylaşım metni → **kullanıcının SON ONAYI** → paylaşım. Onaysız asla paylaşılmaz. Paylaşım saatini kullanıcı söyler.

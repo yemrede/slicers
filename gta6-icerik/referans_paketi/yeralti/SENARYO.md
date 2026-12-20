@@ -3,14 +3,13 @@
 Tetikleyen trend: IG @gltch.3d "GTA 6 HAS A SECOND MAP AND IT'S UNDERGROUND" (1,1 Mn, kanal ortalamasının 720 katı, 15 Ara). Türkçe: DNZY "Kanalizasyondaki gizemli yeşil sıvı" (16 Ara). Bu videoların görüntüleri KULLANILMAYACAK.
 Fark: tek gizli yer değil, 5 yer altı noktası; en güçlüsü (Cehennem) sonda. Daha önce yaptıklarımızı (Stranger mağarası, Vice City portalı) tekrar etmiyor.
 
-## Senaryo (yemre sesi, {Ci Ti Ey Six'in|GTA 6'nın}) — 20 Ara kısaltılmış sürüm (~110 kelime, ~45 sn)
+## Senaryo (yemre sesi, {Ci Ti Ey Six'in|GTA 6'nın}) — 20 Ara kısaltılmış sürüm (~105 kelime, ~43 sn; kapanış cümlesi YOK, Cehennem ile biter)
 [[hook]] {Ci Ti Ey Six'in|GTA 6'nın} haritasının altında ikinci bir dünya var. İşte beş gizli yer; sonuncusu çok karanlık.
 1/5 Gece Millport yakınındaki yağmur kanalına in: parlayan yeşil sıvı, pizza kutuları ve dört bebek kaplumbağa.
 2/5 Emerald Springs'teki Selkie Hole'a dal. Oyuna göre burada her yıl üç yüzden fazla turist ölüyor. Mağaranın sonunda efsanevi bir bıçak var.
 3/5 Hapishanenin kuzeyindeki kulübede bir yer kapağı var. Tünelin sonunda kaçak mahkûmun cesedi ve gizli bir garajın şifresi.
 4/5 South Point Havaalanı'nın altında bir uzaylı laboratuvarı var. Uzaylıyı kurtarırsan canın kalıcı olarak artıyor.
 5/5 Ve en karanlığı: Port Gellhorn'da sadece gece açılan bir garaj. Metalcilerin müziğini öv, seni cehenneme ışınlıyorlar. Şeytan'ı yenersen pompalısı senin.
-[[cta]] Sen bunlardan hangisini buldun? Yorumlara yaz!
 
 (Önceki uzun sürüm ~124 kelime / Nil sesi içindi; yemre temposunda ~53 sn sürerdi, kısaltıldı: fare, sarı ip, meteor, dayanıklılık/odak, kalıcı can detayları çıkarıldı.)
 
