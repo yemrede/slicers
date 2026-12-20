@@ -1,0 +1,299 @@
+{
+"voice": "/home/user/slicers/gta6-icerik/referans_paketi/ch4_kacirma/ses_nil_raw.mp3",
+"words": "/home/user/slicers/gta6-icerik/referans_paketi/ch4_kacirma/words.json",
+"tempo": 1.0,
+"music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+"music_vol": 0.3,
+"src": {
+"f": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/f.mp4",
+"s": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/s.mp4",
+"l": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/l.mp4",
+"p": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/p.mp4",
+"d": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/d.mp4"
+},
+"out": "/tmp/claude-0/s/794347308147/scratchpad/c4/out/GTA6_Ch4_Kacirma.mp4",
+"tail": 0.5,
+"shots": [
+{
+"s": "p",
+"t": 33,
+"crop": [
+0,
+380,
+1080
+],
+"end": 2.0
+},
+{
+"s": "l",
+"t": 5,
+"crop": [
+0,
+380,
+1080
+],
+"end": 4.0
+},
+{
+"s": "s",
+"t": 108,
+"crop": [
+400,
+0,
+1200
+],
+"end": 6.1
+},
+{
+"s": "d",
+"t": 292.3,
+"crop": [
+360,
+130,
+900
+],
+"end": 8.3
+},
+{
+"s": "d",
+"t": 304.3,
+"crop": [
+360,
+130,
+900
+],
+"end": 10.4
+},
+{
+"s": "l",
+"t": 20,
+"crop": [
+0,
+380,
+1080
+],
+"end": 12.5
+},
+{
+"s": "l",
+"t": 22.3,
+"crop": [
+0,
+380,
+1080
+],
+"end": 14.6
+},
+{
+"s": "l",
+"t": 6.8,
+"crop": [
+0,
+380,
+1080
+],
+"end": 16.2
+},
+{
+"s": "l",
+"t": 32,
+"crop": [
+0,
+380,
+1080
+],
+"end": 18.0
+},
+{
+"s": "p",
+"t": 15,
+"crop": [
+0,
+380,
+1080
+],
+"end": 19.6
+},
+{
+"s": "p",
+"t": 18,
+"crop": [
+0,
+380,
+1080
+],
+"end": 21.1
+},
+{
+"s": "p",
+"t": 21,
+"crop": [
+0,
+380,
+1080
+],
+"end": 22.6
+},
+{
+"s": "p",
+"t": 24,
+"crop": [
+0,
+380,
+1080
+],
+"end": 23.9
+},
+{
+"s": "p",
+"t": 27,
+"crop": [
+0,
+380,
+1080
+],
+"end": 25.65
+},
+{
+"s": "s",
+"t": 108,
+"crop": [
+400,
+0,
+1200
+],
+"end": 27.6
+},
+{
+"s": "s",
+"t": 120,
+"crop": [
+400,
+0,
+1200
+],
+"end": 29.4
+},
+{
+"s": "s",
+"t": 228,
+"crop": [
+400,
+0,
+1200
+],
+"end": 31.65
+},
+{
+"s": "f",
+"t": 18,
+"crop": [
+240,
+0,
+1440
+],
+"end": 33.6
+},
+{
+"s": "f",
+"t": 106,
+"crop": [
+240,
+0,
+1440
+],
+"end": 35.4
+},
+{
+"s": "f",
+"t": 108,
+"crop": [
+240,
+0,
+1440
+],
+"end": 37.2
+},
+{
+"s": "f",
+"t": 110.5,
+"crop": [
+240,
+0,
+1440
+],
+"end": 38.72
+}
+],
+"heads": [
+{
+"from": 0,
+"l1": "CHAPTER 4 BİTMEDEN",
+"l2": "BUNLARI AL!",
+"pill": "SUNSET'TEN ÖNCE",
+"red": true
+},
+{
+"from": 6.16,
+"l1": "1/5 · DRAQUON'UN MOTORU",
+"l2": "BEDAVA",
+"pill": "LA PERLE"
+},
+{
+"from": 10.48,
+"l1": "2/5 · FRANCISCO'NUN LMG'Sİ",
+"l2": "TEK ŞANS",
+"pill": "VCIA SOYGUNU"
+},
+{
+"from": 15.84,
+"l1": "2/5 · FRANCISCO'NUN LMG'Sİ",
+"l2": "MİNİBÜSE BİNME!",
+"pill": "VCIA SOYGUNU",
+"red": true
+},
+{
+"from": 18.08,
+"l1": "3/5 · PILOT PETE'İN HANGARI",
+"l2": "KZ-59 + KASA",
+"pill": "KIRMIZI KAPI"
+},
+{
+"from": 22.64,
+"l1": "3/5 · PILOT PETE'İN HANGARI",
+"l2": "ŞİFRE: 3718",
+"pill": "PASSING THE TORCH"
+},
+{
+"from": 25.68,
+"l1": "4/5 · SHAYNA'NIN ÇAĞRISI",
+"l2": "SÜRELİ GÖREV",
+"pill": "SADECE LUCIA"
+},
+{
+"from": 31.68,
+"l1": "5/5 · FELIPE'Yİ BUL",
+"l2": "20.000$ MI?",
+"pill": "BAD DRIVER!"
+},
+{
+"from": 35.39,
+"l1": "5/5 · FELIPE'Yİ BUL",
+"l2": "ARABA MI?",
+"pill": "İKİSİ BİRDEN YOK",
+"red": true
+}
+],
+"sfx": [
+{
+"t": 24.0,
+"type": "beep",
+"g": 0.2
+},
+{
+"t": 34.84,
+"type": "kaching",
+"g": 0.3
+}
+]
+}

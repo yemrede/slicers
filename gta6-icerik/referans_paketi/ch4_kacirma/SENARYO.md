@@ -1,7 +1,7 @@
 # Chapter 4 Bitmeden Bunları Al! (Kaçırılabilecekler)
 
-Durum: ONAY BEKLİYOR (seslendirme yok)
-Ses: yemre (varsayılan) — istenirse Nil
+Durum: ONAYLANDI · SESLENDİRİLDİ (Nil) · VİDEO YAPILDI
+Ses: Nil, eleven_v4, 1 deneme, tempo 1.0 — 267 kredi, flow W1nCnGLBrbKeoEmlnJ5T
 Hedef: ~38–42 sn | ~560 karakter
 
 ## Metin
@@ -27,3 +27,13 @@ Hedef: ~38–42 sn | ~560 karakter
 - Felipe "Bad Driver!": öldür 20.000$ / bırak Impaler, tek ödül, Power Play öncesi: Beebom, BeatCop, DayOne
 - Dışarıda bırakılan: Yasmani kasaları (kaynaklar kalıcı kayıp konusunda çelişiyor)
 - Linkler: beebom.com/gta-6-chapter-4-missables-items, beatcopgame.com/?p=79607, playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss, videogameschronicle.com/guide/gta-6-chapter-4-mission-list
+
+## VİDEO YAPILDI
+- GTA6_Ch4_Kacirma.mp4 — 39.2 sn, -13.8 LUFS
+- Kaynaklar (yazı/altyazı/logo kırpıldı):
+  - p = HQvCGjaakB8 (GTA 6 Daily, Pete hangarı) crop [0,380,1080]
+  - l = ye1SwIScUKA (Vice Clips, LMG 6; 6.8 sn'de oyun içi "Francisco's LMG 6" uyarısı) crop [0,380,1080]
+  - d = FcBGKXSAoIY (Vice City Archives, 292–306 sn Draquon motoru) crop [360,130,900]
+  - s = cgAE20sAA9s (AMHarbinger, Shayna) crop [400,0,1200]
+  - f = Hi2CcvkRZ4A (Luh Haiti, Felipe + Impaler) crop [240,0,1440]
+- Kapak: kapak.jpg (Pete'in KZ-59'u masada, "BİR DAHA GELMİYOR", "5 ŞEY")
