@@ -136,3 +136,4 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Jason striptiz | GTA 6'da Jason Striptizci Oldu! 😳 — yemre sesiyle, referans_paketi/striptiz | PLANLANDI 19 Ara 15:00: YT ChzMZ6PgGIM (AI beyanı işaretli) + TT + IG (a16ffce1, AI etiketli) |
 | Ev alma modu | GTA 6'da Artık EV ALINIYOR! 🏠 — yemre sesiyle (Six'te), referans_paketi/emlak | PLANLANDI 19 Ara 21:00: YT tFOuQ1vbGNo (AI beyanı işaretli) + TT + IG (b330a6f2, AI etiketli) |
 | Haritanın altında ikinci dünya (yeraltı) | YAYINDA 20 Ara ~12:05 — YT 0KH_vN1VF3U, TT 7721310001473621269, IG DhKiwG8pcAl (AI etiketli) |
+| GTA 6'yı Bitirdin mi? Sakın Silme! (Nil, yeni şablon) | PLANLANDI 20 Ara 20:00 — YT DHxZVEqnumU (Studio'dan zamanlama kontrol), TT post 88636010, IG post d7b11fd9 (AI etiketli) |
