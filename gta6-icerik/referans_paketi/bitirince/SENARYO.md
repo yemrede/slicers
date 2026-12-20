@@ -3,7 +3,8 @@
 Tetikleyen trend: "O VAZIO de GTA 6 depois de zerar" (TIUKIU, 1,3 Mn, 14 Ara), "Voltar no GTA 5 é um choque", Red Bull / gtadojo "hikâyeden sonra ne yapılır" rehberleri. Oyun 3 haftada ~60 Mn sattı (analist tahmini); çoğu oyuncu hikâyeyi bitirmek üzere.
 Fark: Türkçede bu açıyı yapan yok. Para odaklı somut maddeler, en değerlisi sonda. Önceki "Hızlı para" yatayını tekrar etmiyor.
 
-## GÜNCEL SENARYO v2 (20 Ara) — Nil sesi, kapanış cümlesi YOK, yeni kart şablonu — ONAY BEKLİYOR
+## GÜNCEL SENARYO v2 (20 Ara) — Nil sesi, kapanış cümlesi YOK, yeni kart şablonu — ONAYLANDI 20 Ara, SESLENDİRİLDİ
+Ses dosyası: ses_nil_raw.mp3 (53,9 sn, 393 kredi, flow xjXQi5lU7pjYE79UgXnG) → ses_nil_1.2x.mp3 (atempo 1.2, ~44,9 sn); kelime zamanları words.json (ham zaman).
 Ses: Nil (N0wraTTB0pquzsz3DLG8), eleven_v4, tek take. Ek kuralı: Ci Ti Ey Six'i (ASLA Six'ı/Six'ta).
 
 [hook] Ci Ti Ey Six'i bitirdin mi? Sakın silme. Hikâyeden sonra seni bekleyen beş şey var; sonuncusu altmış yedi bin dolar.
