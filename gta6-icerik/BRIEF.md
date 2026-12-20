@@ -135,3 +135,4 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Avukat infografik | Çöp Konteyneri Avukatı — Türkçe statik bilgi görseli (1080x1350), referans_paketi/avukat | YAYINDA 19 Ara IG DhIDvd4FrrH (AI etiketli) + TT foto 7720975888631762197 (otomatik müzik) |
 | Jason striptiz | GTA 6'da Jason Striptizci Oldu! 😳 — yemre sesiyle, referans_paketi/striptiz | PLANLANDI 19 Ara 15:00: YT ChzMZ6PgGIM (AI beyanı işaretli) + TT + IG (a16ffce1, AI etiketli) |
 | Ev alma modu | GTA 6'da Artık EV ALINIYOR! 🏠 — yemre sesiyle (Six'te), referans_paketi/emlak | PLANLANDI 19 Ara 21:00: YT tFOuQ1vbGNo (AI beyanı işaretli) + TT + IG (b330a6f2, AI etiketli) |
+| Haritanın altında ikinci dünya (yeraltı) | YAYINDA 20 Ara ~12:05 — YT 0KH_vN1VF3U, TT 7721310001473621269, IG DhKiwG8pcAl (AI etiketli) |
