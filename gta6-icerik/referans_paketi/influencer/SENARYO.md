@@ -1,6 +1,6 @@
 # Plajdaki Influencer Ashely
 
-Durum: ONAYLANDI · SESLENDİRİLDİ Nil · VİDEO YAPILDI (seslendirme yok)
+Durum: ONAYLANDI · SESLENDİRİLDİ Nil · VİDEO YAPILDI
 Ses: Nil (son seri ile uyumlu) — istenirse yemre
 Hedef: ~38 sn | ~540 karakter
 Referans: Pintipanda SoSAJCSfjkM, 8:40–11:05 (sahne ve altyazılar buradan doğrulandı)
