@@ -1,0 +1,283 @@
+{
+"voice": "/home/user/slicers/gta6-icerik/yatay/chapter4/b2_nil.mp3",
+"words": "/home/user/slicers/gta6-icerik/yatay/chapter4/b2_words.json",
+"tempo": 1.0,
+"music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+"music_vol": 0.25,
+"lufs": -16,
+"src": {
+"p": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/p.mp4",
+"d": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/d.mp4",
+"l": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/l.mp4",
+"s": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/s.mp4",
+"f": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/f.mp4",
+"m": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/m.mp4"
+},
+"out": "/tmp/claude-0/s/794347308147/scratchpad/c4/out/b2_yatay.mp4",
+"tail": 1.0,
+"card": {
+"until": 3.3,
+"l1": "CHAPTER 4",
+"l2": "KAÇIRILMAMASI GEREKENLER"
+},
+"shots": [
+{
+"s": "p",
+"t": 34,
+"end": 3.84,
+"crop": [
+0,
+420,
+1080
+]
+},
+{
+"s": "d",
+"t": 291,
+"end": 5.9,
+"crop": [
+300,
+130,
+1200
+]
+},
+{
+"s": "d",
+"t": 303.5,
+"end": 7.84,
+"crop": [
+300,
+130,
+1200
+]
+},
+{
+"s": "l",
+"t": 5.5,
+"end": 11.9,
+"crop": [
+0,
+420,
+1080
+]
+},
+{
+"s": "l",
+"t": 22,
+"end": 16.16,
+"crop": [
+0,
+420,
+1080
+]
+},
+{
+"s": "p",
+"t": 12,
+"end": 20.2,
+"crop": [
+0,
+420,
+1080
+]
+},
+{
+"s": "p",
+"t": 20.5,
+"end": 22.0,
+"crop": [
+0,
+420,
+1080
+]
+},
+{
+"s": "p",
+"t": 28.5,
+"end": 24.28,
+"crop": [
+0,
+420,
+1080
+]
+},
+{
+"s": "p",
+"t": 36,
+"end": 27.56,
+"crop": [
+0,
+690,
+1080
+]
+},
+{
+"s": "s",
+"t": 98,
+"end": 31.6
+},
+{
+"s": "s",
+"t": 107,
+"end": 36.6
+},
+{
+"s": "s",
+"t": 119,
+"end": 42.16
+},
+{
+"s": "f",
+"t": 108,
+"end": 46.0
+},
+{
+"s": "f",
+"t": 103,
+"end": 49.48
+},
+{
+"s": "m",
+"t": 22,
+"end": 52.9
+},
+{
+"s": "m",
+"t": 6,
+"end": 55.0
+},
+{
+"s": "m",
+"t": 212,
+"end": 58.0
+},
+{
+"s": "m",
+"t": 236,
+"end": 59.84
+}
+],
+"heads": [
+{
+"from": 0,
+"l1": "CHAPTER 4",
+"l2": "KAÇIRILMAMASI GEREKENLER",
+"pill": "BİR DAHA GELMİYOR"
+},
+{
+"from": 3.84,
+"l1": "DRAQUON'UN MOTORU",
+"l2": "BEDAVA",
+"pill": "LA PERLE",
+"badge": "1/6"
+},
+{
+"from": 7.84,
+"l1": "FRANCISCO'NUN LMG-6'SI",
+"l2": "MİNİBÜSE BİNMEDEN AL!",
+"pill": "VCIA SOYGUNU",
+"badge": "2/6",
+"red": true
+},
+{
+"from": 16.16,
+"l1": "PILOT PETE'İN HANGARI",
+"l2": "KIRMIZI KAPI + SİLAH",
+"pill": "PASSING THE TORCH",
+"badge": "3/6"
+},
+{
+"from": 20.76,
+"l1": "PILOT PETE'İN HANGARI",
+"l2": "KASA ŞİFRESİ: 3718",
+"pill": "PASSING THE TORCH",
+"badge": "3/6"
+},
+{
+"from": 24.28,
+"l1": "PETE'İN TESLİMATLARI",
+"l2": "SUNSET'TEN ÖNCE BİTİR",
+"pill": "UÇAK İŞLERİ",
+"badge": "3/6"
+},
+{
+"from": 27.56,
+"l1": "SHAYNA'NIN ÇAĞRISI",
+"l2": "SÜRELİ GÖREV",
+"pill": "SADECE LUCIA",
+"badge": "4/6"
+},
+{
+"from": 35.92,
+"l1": "SHAYNA'NIN ÇAĞRISI",
+"l2": "6.500$'A KADAR",
+"pill": "SÜRE DOLARSA GİDER",
+"badge": "4/6",
+"red": true
+},
+{
+"from": 42.16,
+"l1": "FELIPE'NİN HEDİYESİ",
+"l2": "IMPALER'I ALMAYI UNUTMA",
+"pill": "COLLECT FELIPE'S GIFT",
+"badge": "5/6"
+},
+{
+"from": 49.48,
+"l1": "RANDY'NİN MAMBA'SI",
+"l2": "LEAF LINKS MALİKANESİ",
+"pill": "TELEFONLA AL",
+"badge": "6/6"
+},
+{
+"from": 55.04,
+"l1": "THAT'S WHERE THE MONEY IS",
+"l2": "BANKA KASALARI AÇILIR",
+"pill": "SUNSET'TEN ÖNCE",
+"badge": "6/6",
+"red": true
+}
+],
+"sfx": [
+{
+"t": 3.84,
+"type": "ding",
+"g": 0.2
+},
+{
+"t": 7.84,
+"type": "ding",
+"g": 0.2
+},
+{
+"t": 16.16,
+"type": "ding",
+"g": 0.2
+},
+{
+"t": 27.56,
+"type": "ding",
+"g": 0.2
+},
+{
+"t": 42.16,
+"type": "ding",
+"g": 0.2
+},
+{
+"t": 49.48,
+"type": "ding",
+"g": 0.2
+},
+{
+"t": 22.1,
+"type": "beep",
+"g": 0.2
+},
+{
+"t": 37.0,
+"type": "kaching",
+"g": 0.25
+}
+]
+}

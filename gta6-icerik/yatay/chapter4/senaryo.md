@@ -1,4 +1,4 @@
-# GTA 6 — Chapter 4: Bütün Tercihler, Kaçırılmaması Gerekenler ve Detaylar (YATAY 16:9, ~5 dk) — ONAY BEKLİYOR
+# GTA 6 — Chapter 4: Kaçırılmaması Gerekenler, Tercihler ve Detaylar (YATAY 16:9, ~5 dk) — KISMEN ONAYLANDI
 
 Ses: Nil (N0wraTTB0pquzsz3DLG8, eleven_v4, 1 deneme) önerisi · ~4.300 karakter
 Kapanış cümlesi yok — en güçlü madde (Sunset) sonda.
@@ -72,3 +72,10 @@ Ve en önemlisi. Y Hotel resepsiyonundaki notu aldığın an Sunset başlıyor. 
 ## GÖRÜNTÜ
 Eldekiler: c4/src (p Pete hangarı, l LMG-6, d Draquon, s Shayna, f Felipe), tr/src/r.mp4 (Starting From Zero).
 Aranacaklar: Company Cars, Making Gainz, VCIA asansör + Omar, Child's Play, Sunset/Raul, Y Hotel notu.
+
+## DURUM (20 Ara)
+- Kullanıcı isteğiyle SIRA DEĞİŞTİ: "Kaçırılmaması Gerekenler" videonun İLK bölümü.
+- Bölüm (kaçırılmaması gerekenler) SESLENDİRİLDİ (Nil, 438 kredi, flow InHesUFYAP9HE1CRNOd7) ve VİDEO YAPILDI: GTA6_Ch4_Yatay_Bolum1_Kacirma.mp4 (60.8 sn, -16 LUFS).
+- Yeni şablon: gta6-icerik/yatay_kart.py (16:9; başlık+hap üst sol, sayaç rozeti sağ üst, karaoke altyazı, logo alt orta, açılış kartı).
+- Görüntü: c4/src p/l (dikey, 16:9 kesit), d (etiket kırpıldı), s, f, m = Ditech Gaming 4tA6BBrunsE (Randy Mamba).
+- Tercihler, detaylar ve Sunset finali henüz seslendirilmedi.
