@@ -40,8 +40,12 @@ def draw_head(d, h, k):
     f1 = fit_font(d, h["l1"], A, int(150 * sc), W - 80)
     d.text((x, 240), h["l1"], font=f1, fill=WHITE, stroke_width=4, stroke_fill=(0, 0, 0))
     f2 = fit_font(d, h["l2"], A, int(185 * sc), W - 80)
-    b2 = d.textbbox((0, 0), h["l2"], font=f2)
-    y2 = 640 - 26 - (b2[3])  # l2 alt kenarı pill'in üstünde
+    b1 = d.textbbox((x, 240), h["l1"], font=f1)
+    while True:  # l2, l1 ile çakışmasın
+        b2 = d.textbbox((0, 0), h["l2"], font=f2)
+        y2 = 640 - 26 - (b2[3])  # l2 alt kenarı pill'in üstünde
+        if y2 + b2[1] >= b1[3] + 14 or f2.size < 60: break
+        f2 = A(f2.size - 4)
     d.text((x, y2), h["l2"], font=f2, fill=RED if h.get("red") else ORANGE, stroke_width=4, stroke_fill=(0, 0, 0))
     if h.get("pill"):
         fp = e.font(e.FONT_BLACK, 44); pw = d.textbbox((0, 0), h["pill"], font=fp)[2]

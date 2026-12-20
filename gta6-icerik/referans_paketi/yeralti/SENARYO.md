@@ -38,3 +38,9 @@ Fark: tek gizli yer değil, 5 yer altı noktası; en güçlüsü (Cehennem) sond
 - Başlık: GTA 6'nın Haritasının Altında Gizli Bir Dünya Var! 😱
 - TT: + #gta6 #shorts #gta6türkiye #gtavi #gta6gameplay #gaming #oyun #keşfet #fyp #gta6sırları #easteregg #ninjakaplumbağalar #gta6gizli #gta6cehennem
 - IG: aynı, #fyp yerine #reels; YZ etiketi açık.
+
+## YAPILDI (20 Ara) — yeni şablon (sablon_kart.py + kapak_v2.py)
+- Ses: yemre, eleven_v4, 368.5 kredi, atempo 1.1 → 44.5 sn, -14.4 LUFS. Kapanış cümlesi yok.
+- Kaynaklar (vidIQ import, gerçek oynanış): kanal DHpqBx0ZBSc, Selkie dYEn8IYW320, hapishane D-OsAkBHkLw, uzaylı 0EWJL3nm9ak, cehennem jZYMhfi9O68.
+- Müzik: karanlık synth (numpy ile üretildi, music.mp3). Kurgu: spec.json. Kapak: kapak.json.
+- Not: kaplumbağalar ve Selkie bıçağı kaynaklarda net görünmüyor; o cümlelerde yeşil kanal/pizza kutusu ve dalış sahneleri var.
