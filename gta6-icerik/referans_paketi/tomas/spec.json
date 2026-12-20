@@ -1,0 +1,185 @@
+{
+"voice": "/home/user/slicers/gta6-icerik/referans_paketi/tomas/ses_nil_raw.mp3",
+"words": "/home/user/slicers/gta6-icerik/referans_paketi/tomas/words.json",
+"tempo": 1.0,
+"music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+"music_vol": 0.3,
+"src": {
+"x": "/tmp/claude-0/s/794347308147/scratchpad/tomas/src/x.mp4"
+},
+"out": "/tmp/claude-0/s/794347308147/scratchpad/tomas/out/GTA6_Bebek_Tomas.mp4",
+"tail": 1.0,
+"shots": [
+{
+"s": "x",
+"t": 9.3,
+"crop": [
+200,
+30,
+880
+],
+"end": 1.7
+},
+{
+"s": "x",
+"t": 0,
+"crop": [
+200,
+30,
+880
+],
+"end": 4.1
+},
+{
+"s": "x",
+"t": 10,
+"crop": [
+200,
+30,
+880
+],
+"end": 8.3
+},
+{
+"s": "x",
+"t": 49.8,
+"crop": [
+200,
+30,
+880
+],
+"end": 13.0
+},
+{
+"s": "x",
+"t": 12,
+"crop": [
+200,
+30,
+880
+],
+"end": 15.3
+},
+{
+"s": "x",
+"t": 13.5,
+"crop": [
+200,
+30,
+880
+],
+"end": 17.8
+},
+{
+"s": "x",
+"t": 26,
+"crop": [
+200,
+30,
+880
+],
+"end": 22.0
+},
+{
+"s": "x",
+"t": 34,
+"crop": [
+200,
+30,
+880
+],
+"end": 24.2
+},
+{
+"s": "x",
+"t": 41,
+"crop": [
+200,
+30,
+880
+],
+"end": 26.8
+},
+{
+"s": "x",
+"t": 43.8,
+"crop": [
+200,
+30,
+880
+],
+"end": 31.0
+}
+],
+"heads": [
+{
+"from": 0,
+"l1": "BEBEK TOMAS",
+"l2": "OYNANABİLİR!",
+"pill": "MOD",
+"red": true
+},
+{
+"from": 4.16,
+"l1": "JASON + LUCIA'NIN",
+"l2": "OĞLU",
+"pill": "OYUNDA SADECE BEBEK"
+},
+{
+"from": 8.4,
+"l1": "PC'DE ANA KARAKTER",
+"l2": "RESMİ DEĞİL!",
+"pill": "RESMİ OLMAYAN PORT",
+"red": true
+},
+{
+"from": 13.12,
+"l1": "1/4 · FLEECA BANKASI",
+"l2": "KENDİNDEN BÜYÜK TÜFEK",
+"pill": "SOYGUN"
+},
+{
+"from": 17.84,
+"l1": "2/4 · İŞARETLİ PARALAR",
+"l2": "ÇANTA DA BÜYÜK",
+"pill": "MARKED BILLS"
+},
+{
+"from": 22.0,
+"l1": "3/4 · KAÇIŞ ARACI",
+"l2": "POLİS ARABASI",
+"pill": "ÇALINTI"
+},
+{
+"from": 24.24,
+"l1": "4/4 · ARANMA",
+"l2": "5 YILDIZ!",
+"pill": "POLİS PEŞİNDE",
+"red": true
+},
+{
+"from": 27.12,
+"l1": "4/4 · BİR BEBEK",
+"l2": "HELİKOPTERİ İNDİRDİ!",
+"pill": "5 YILDIZ",
+"red": true
+}
+],
+"sfx": [
+{
+"t": 18.4,
+"type": "kaching",
+"g": 0.3
+},
+{
+"t": 24.3,
+"type": "beep",
+"g": 0.2
+},
+{
+"t": 29.0,
+"type": "boom",
+"g": 0.35
+}
+]
+}

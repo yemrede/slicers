@@ -1,5 +1,5 @@
 # Bebek Tomas Banka Soyuyor (mod)
-Durum: ONAY BEKLİYOR (seslendirme yapılmadı)
+Durum: ONAYLANDI · SESLENDİRİLDİ Nil · VİDEO YAPILDI (32 sn)
 
 Kaynak görüntü: X @LaTwitchance, 20 Ara 2026 (106K izlenme), 55 sn — kullanıcı bu videonun kullanılmasını istedi.
 Videodan doğrulananlar (kare kare): Fleeca Bank yazısı · "Duke 556 Assault Rifle" · "Marked Bills" toplama · çanta sırtta · polis arabası · 5 yıldız aranma · polis helikopteri düşüp patlıyor.
