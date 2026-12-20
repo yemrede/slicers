@@ -1,7 +1,7 @@
 # TERCİH #1 — Mattia'yı Vur mu? (Starting From Zero)
 
-Durum: ONAY BEKLİYOR (seslendirme yok)
-Ses: yemre (e2OHBUydoqXxyqQtfrK2), eleven_v4, 1 deneme, tempo 1.2
+Durum: ONAYLANDI · SESLENDİRİLDİ (Nil) · VİDEO YAPILDI
+Ses: Nil (N0wraTTB0pquzsz3DLG8), eleven_v4, 1 deneme, tempo 1.0 — 198 kredi, flow 9nnMksqJSZQsuqBcJObv
 Hedef: ~40 sn | ~380 karakter
 
 ## Metin (seslendirilecek)
@@ -29,3 +29,9 @@ Hedef: ~40 sn | ~380 karakter
 - iHihFXYEvUI (MrRedRivers, 4 seçeneğin hepsi: 01:28 / 02:01 / 02:33 / 03:00)
 - xAetS5jDFQc (Luh Haiti, 3 sonuç)
 - mvd87OXh3CI, vMqWdVWUutc (Dan Allen)
+
+## VİDEO YAPILDI
+- GTA6_Mattia_Tercih.mp4 — 29.7 sn, -14.1 LUFS; "tık"tan sonra 1.2 sn boşluk + oyunun gerçek tetik sesi (ses_nil_edit.mp3)
+- Kaynak: MrRedRivers iHihFXYEvUI, crop [680,0,1240] (sol üst başlık, alt altyazı ve logo dışarıda)
+- Görüntüde doğrulandı: Ruthless (Mattia'yı vur), Restrained (vurma), Giorgio'ya ateşte bildirim yok; Giorgio: "That's so crazy, eh?" + "I need to keep my eye on you, bad boy!"
+- Kapak: kapak.jpg (Mattia eller havada + silah, "TERCİH #1", "3 SONUÇ")

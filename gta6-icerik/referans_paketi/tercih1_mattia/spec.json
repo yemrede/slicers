@@ -1,0 +1,26 @@
+{"voice": "/home/user/slicers/gta6-icerik/referans_paketi/tercih1_mattia/ses_nil_edit.mp3", "words": "/home/user/slicers/gta6-icerik/referans_paketi/tercih1_mattia/words.json", "tempo": 1.0,
+ "music": "/home/user/slicers/gta6-icerik/referans_paketi/yeralti/music.mp3", "music_vol": 0.3,
+ "src": {"r": "/tmp/claude-0/s/794347308147/scratchpad/tr/src/r.mp4"}, "out": "/tmp/claude-0/s/794347308147/scratchpad/tr/out/GTA6_Mattia_Tercih.mp4", "tail": 0.6,
+ "shots": [
+  {"s":"r","t":76,"crop":[680,0,1240],"end":2.0},
+  {"s":"r","t":43,"crop":[680,0,1240],"end":4.1},
+  {"s":"r","t":84,"crop":[680,0,1240],"end":6.45},
+  {"s":"r","t":122.6,"crop":[680,0,1240],"end":9.0},
+  {"s":"r","t":128,"crop":[680,0,1240],"end":12.6},
+  {"s":"r","t":158.5,"crop":[680,0,1240],"end":15.3},
+  {"s":"r","t":164.5,"crop":[680,0,1240],"end":16.6},
+  {"s":"r","t":167,"crop":[680,0,1240],"end":18.1},
+  {"s":"r","t":92.6,"crop":[680,0,1240],"end":21.15},
+  {"s":"r","t":95.0,"crop":[680,0,1240],"end":25.4},
+  {"s":"r","t":100.5,"crop":[680,0,1240],"end":27.5},
+  {"s":"r","t":104,"crop":[680,0,1240],"end":29.12}
+ ],
+ "heads": [
+  {"from":0,"l1":"GTA 6'DA MATTIA'YI","l2":"VURACAK MISIN?","pill":"TERCİH #1","red":true},
+  {"from":6.5,"l1":"TERCİH #1 · VURMAZSAN","l2":"SOĞUKKANLI","pill":"RESTRAINED PUANI","red":true},
+  {"from":12.7,"l1":"TERCİH #1 · GIORGIO'YA ÇEVİR","l2":"PUAN YOK","pill":"\"BU ÇOK ÇILGINCA!\""},
+  {"from":18.2,"l1":"TERCİH #1 · VURURSAN","l2":"TIK!","pill":"SİLAH BOŞTU"},
+  {"from":22.0,"l1":"TERCİH #1 · VURURSAN","l2":"ACIMASIZ","pill":"RUTHLESS PUANI"},
+  {"from":24.2,"l1":"TERCİH #1 · VURURSAN","l2":"\"GÖZÜM ÜSTÜNDE\"","pill":"GIORGIO"}
+ ],
+ "sfx": [{"t":23.92,"type":"ding","g":0.25}]}
