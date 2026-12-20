@@ -140,4 +140,5 @@ pip3 install yt-dlp faster-whisper edge-tts
 | TERCİH #1 – Mattia'yı Vuracak mısın? (Nil) | YEDEK (kullanıcı isteğiyle bekletiliyor) — YT CRIXpenjX2Y özel (private, zamanlamasız); TT taslak post 01aa6dcd, IG taslak post 5c18a256 (AI etiketli) |
 | Chapter 4 Bitmeden Bunları Al! (Nil) | PLANLANDI 21 Ara 19:00 — TT post 7eaeab31, IG post bd454f47 (AI etiketli); YT 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
 | Plajdaki Influencer Ashely (Nil) | PLANLANDI 21 Ara 14:00 — TT post 06c1b139, IG post bf5d4f9a (AI etiketli); YT 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
+| Ch4 Yatay Bölüm 1 – Bitmeden Bunları Al! (Nil, yatay) | PLANLANDI 21 Ara 20:00 — YT taslak post f23895fc (herkese açık, 17:00Z); 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
 | tercih1_mattia | PLANLANDI 21 Ara 13:00 — YT CRIXpenjX2Y, TT post 01aa6dcd, IG post 5c18a256 |
