@@ -1,0 +1,317 @@
+{
+"voice": "/home/user/slicers/gta6-icerik/referans_paketi/uc_odul/ses_nil_raw.mp3",
+"words": "/home/user/slicers/gta6-icerik/referans_paketi/uc_odul/words.json",
+"tempo": 1.0,
+"music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+"music_vol": 0.3,
+"src": {
+"a": "/tmp/claude-0/s/794347308147/scratchpad/c4/src2/a.mp4",
+"l": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/l.mp4"
+},
+"out": "/tmp/claude-0/s/794347308147/scratchpad/c4/out_u/GTA6_Ch4_3_Odul.mp4",
+"tail": 0.6,
+"shots": [
+{
+"s": "a",
+"t": 476.0,
+"crop": [
+280,
+0,
+720
+],
+"end": 2.6
+},
+{
+"s": "a",
+"t": 70.3,
+"crop": [
+160,
+0,
+960
+],
+"end": 4.4
+},
+{
+"s": "l",
+"t": 20.3,
+"crop": [
+0,
+380,
+1080
+],
+"end": 6.2
+},
+{
+"s": "a",
+"t": 475.2,
+"crop": [
+280,
+0,
+720
+],
+"end": 9.1
+},
+{
+"s": "a",
+"t": 478.1,
+"crop": [
+280,
+0,
+720
+],
+"end": 11.2
+},
+{
+"s": "a",
+"t": 480.2,
+"crop": [
+280,
+0,
+720
+],
+"end": 13.0
+},
+{
+"s": "a",
+"t": 486.3,
+"crop": [
+280,
+0,
+720
+],
+"end": 14.4
+},
+{
+"s": "a",
+"t": 487.7,
+"crop": [
+280,
+0,
+720
+],
+"end": 16.1
+},
+{
+"s": "a",
+"t": 485.0,
+"crop": [
+280,
+0,
+720
+],
+"end": 18.3
+},
+{
+"s": "a",
+"t": 485.3,
+"crop": [
+280,
+0,
+720
+],
+"end": 21.7
+},
+{
+"s": "a",
+"t": 43.3,
+"crop": [
+160,
+0,
+960
+],
+"end": 25.6
+},
+{
+"s": "a",
+"t": 46.3,
+"crop": [
+160,
+0,
+960
+],
+"end": 28.4
+},
+{
+"s": "a",
+"t": 49.3,
+"crop": [
+160,
+0,
+960
+],
+"end": 30.4
+},
+{
+"s": "a",
+"t": 67.3,
+"crop": [
+160,
+0,
+960
+],
+"end": 32.7
+},
+{
+"s": "a",
+"t": 70.3,
+"crop": [
+160,
+0,
+960
+],
+"end": 35.2
+},
+{
+"s": "l",
+"t": 21.8,
+"crop": [
+0,
+380,
+1080
+],
+"end": 37.6
+},
+{
+"s": "l",
+"t": 4.3,
+"crop": [
+0,
+380,
+1080
+],
+"end": 40.8
+},
+{
+"s": "l",
+"t": 6.0,
+"crop": [
+0,
+380,
+1080
+],
+"end": 44.2
+},
+{
+"s": "l",
+"t": 46.0,
+"crop": [
+0,
+380,
+1080
+],
+"end": 47.5
+},
+{
+"s": "l",
+"t": 7.0,
+"crop": [
+0,
+380,
+1080
+],
+"end": 50.4
+},
+{
+"s": "l",
+"t": 22.6,
+"crop": [
+0,
+380,
+1080
+],
+"end": 52.4
+},
+{
+"s": "l",
+"t": 47.0,
+"crop": [
+0,
+380,
+1080
+],
+"end": 54.45
+}
+],
+"heads": [
+{
+"from": 0,
+"l1": "GTA 6 · BÖLÜM 4",
+"l2": "YANLIŞ SEÇME!",
+"pill": "ÖDÜL BİR DAHA GELMEZ",
+"red": true
+},
+{
+"from": 6.24,
+"l1": "1/3 · MAKING GAINZ",
+"l2": "STEROİDİ KABUL ET",
+"pill": "NATE'İN TEKLİFİ"
+},
+{
+"from": 11.28,
+"l1": "1/3 · KABUL EDERSEN",
+"l2": "GÜÇ 5/5",
+"pill": "REDDEDERSEN 4'TE KALIR"
+},
+{
+"from": 18.32,
+"l1": "1/3 · DİKKAT",
+"l2": "CAN ARTMAZ!",
+"pill": "SADECE GÜÇ",
+"red": true
+},
+{
+"from": 21.76,
+"l1": "2/3 · BEDAVA ŞİRKET ARABASI",
+"l2": "5 SEÇENEK",
+"pill": "STATUS AUTO IMPORTS"
+},
+{
+"from": 30.48,
+"l1": "2/3 · HIZ İSTİYORSAN",
+"l2": "COMET S2",
+"pill": "EN HIZLISI"
+},
+{
+"from": 35.2,
+"l1": "3/3 · VCIA SOYGUNU",
+"l2": "OMAR'IN KADERİ",
+"pill": "KAMYON KAZASINDAN SONRA"
+},
+{
+"from": 41.2,
+"l1": "3/3 · İNFAZ EDERSEN",
+"l2": "PROFİL KİRLENİR",
+"pill": "YAPMA!",
+"red": true
+},
+{
+"from": 44.24,
+"l1": "3/3 · BAYILT YA DA BACAĞINDAN VUR",
+"l2": "PROFESYONEL BONUS",
+"pill": "+ TEMİZ SUÇ PROFİLİ"
+},
+{
+"from": 50.4,
+"l1": "REHBERLERİN HEPSİ",
+"l2": "OMAR'I BIRAK!",
+"pill": "EN İYİ SEÇİM"
+}
+],
+"sfx": [
+{
+"t": 13.12,
+"type": "ding",
+"g": 0.3
+},
+{
+"t": 32.8,
+"type": "kaching",
+"g": 0.3
+},
+{
+"t": 41.44,
+"type": "shot",
+"g": 0.25
+}
+]
+}
