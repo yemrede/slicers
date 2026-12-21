@@ -151,3 +151,5 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Bebek Tomas (Nil, mod) | PLANLANDI 22 Ara 16:00 — TT post 594d1f70 (pub 78cada60), IG post fe03d06f (pub 29af4e86, AI) kapaklı; YT taslak 2a5ec200 (kapak 18d3e260) aynı görevle |
 | Bölüm 4: Yanlış Seçersen 3 Ödül (Nil, v2) | PLANLANDI 23 Ara 13:00 — TT post 20d4466f (pub ad91e41b), IG post 7a3f55fe (pub 37764a21, AI) kapaklı; YT taslak ba450a88 (kapak 33933363) aynı görevle |
 | tercih1_mattia | PLANLANDI 21 Ara 13:00 — YT CRIXpenjX2Y, TT post 01aa6dcd, IG post 5c18a256 |
+
+| 21 Ara (şimdi) | Çekiliş: GTA VI Joystick Stant | TikTok foto (post 24a3eb4d, pub f6c748af) — YAYINDA: https://www.tiktok.com/@artozlab/photo/7721811294499884340 · son katılım 31 Ara 23:59, duyuru 1 Oca |
