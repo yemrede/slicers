@@ -1,5 +1,6 @@
 // 3D Dükkanı infografik video üreticisi (Reels, 1080x1920, 30 fps)
-// Kullanım: node 3d-dukkani/video.js 2026-12-23   -> videolar/<tarih>.mp4
+// Kullanım: node 3d-dukkani/video.js [YYYY-AA-GG] -> plan.json'daki 'reels' gönderileri için videolar/<tarih>.mp4
+// Her videonun kapak karesini (ms) plan.json'a 'kapak_ms' olarak yazar.
 // plan.json'daki kart içeriğini sahne sahne canlandırır; arka planda marka/muzik.wav çalar (python3 3d-dukkani/muzik.py ile üretilir).
 const fs = require('fs');
 const path = require('path');
@@ -122,10 +123,14 @@ async function render(g) {
     '-c:a', 'aac', '-b:a', '128k', out]);
   fs.rmSync(frames, { recursive: true, force: true });
   console.log('üretildi:', out, `(${dur.toFixed(1)} sn)`);
+  return Math.round((dur - 4.2) * 1000); // kapak: kapanıştan hemen önceki tam infografik kare
 }
 
 (async () => {
   const plan = JSON.parse(fs.readFileSync(path.join(DIR, 'plan.json'), 'utf8'));
   const only = process.argv[2];
-  for (const g of plan.gonderiler.filter(g => !only || g.tarih === only)) await render(g);
+  for (const g of plan.gonderiler.filter(g => g.tur === 'reels' && (!only || g.tarih === only))) {
+    g.kapak_ms = await render(g);
+  }
+  fs.writeFileSync(path.join(DIR, 'plan.json'), JSON.stringify(plan, null, 2) + '\n');
 })();

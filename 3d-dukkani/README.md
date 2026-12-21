@@ -2,10 +2,14 @@
 
 @3dukkani Instagram hesabının günlük gönderileri burada üretilir ve buradan paylaşılır.
 
-- `plan.json`: Gönderi planı. Her gönderinin tarihi, kart içeriği, Instagram açıklaması, `onay` ve `paylasildi` bilgisi.
-- `uret.js`: Kartları üretir: `node 3d-dukkani/uret.js [YYYY-AA-GG]` → `gonderiler/<tarih>.jpg` (1080×1350, 4:5).
-- `marka/`: Logo, gönderi logosu ve Outfit fontu (OFL lisanslı).
-- `gonderiler/`: Paylaşılacak JPEG görseller. Repo herkese açık olduğu için Instagram görseli buradan çeker.
+- `plan.json`: Gönderi planı. Her gün tek gönderi: `tur` ya `gorsel` ya `reels`. Her gönderinin tarihi, kart içeriği, Instagram açıklaması, `onay`, `paylasildi` ve (Reels için) `kapak_ms` bilgisi.
+- `uret.js`: `gorsel` gönderileri üretir: `node 3d-dukkani/uret.js [YYYY-AA-GG]` → `gonderiler/<tarih>.jpg` (1080×1350, 4:5).
+- `video.js`: `reels` gönderileri infografik video olarak üretir: `node 3d-dukkani/video.js [YYYY-AA-GG]` → `videolar/<tarih>.mp4` (1080×1920, 30 fps, müzikli). Kapak karesini `kapak_ms` olarak plan.json'a yazar.
+- `muzik.py`: Markanın özgün arka plan müziğini sentezler → `marka/muzik.wav`.
+- `marka/`: Logo, gönderi logosu, Outfit fontu (OFL lisanslı) ve müzik.
+- `gonderiler/`, `videolar/`: Paylaşılacak dosyalar. Repo herkese açık olduğu için Instagram dosyayı buradan çeker.
+
+Node betiklerini `NODE_PATH=$(npm root -g)` ile çalıştır (Playwright genel kurulu).
 
 Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
 
@@ -17,28 +21,27 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
 - Her ayar değeri doğru ve dilimleyicide bulunabilir olmalı; menü yolunu `not` alanına yaz.
 - Açıklamalar Türkçe, sonunda "Kaydet" çağrısı, bir soru ve `#3DDükkanı` etiketi.
 
-## Günlük paylaşım (her gün ~12:30, Türkiye saati)
+## Günlük paylaşım (her gün ~12:25, Türkiye saati, günde tek gönderi)
 
 1. `git fetch origin claude/sleepy-planck-kpncdo && git checkout claude/sleepy-planck-kpncdo && git pull`
 2. Bugünün tarihini Türkiye saatine göre bul: `TZ=Europe/Istanbul date +%F`.
 3. `plan.json` içinde bu tarihli gönderiyi bul. Gönderi yoksa, `onay` false ise ya da `paylasildi` true ise **hiçbir şey paylaşma**, durumu raporla ve bitir.
-4. Görsel adresi: `https://raw.githubusercontent.com/yemrede/slicers/claude/sleepy-planck-kpncdo/3d-dukkani/gonderiler/<tarih>.jpg`
-   `curl -sI` ile 200 döndüğünü ve içeriğin `image/jpeg` olduğunu doğrula. Dönmüyorsa paylaşma, raporla.
-5. Windsor `instagram_create_image_post` ile paylaş:
-   - `account`: `17841471210828710` (@3dukkani)
-   - `image_url`: yukarıdaki adres
-   - `caption`: gönderinin `aciklama` alanı
-   - `alt_text`: gönderinin `konu` alanı
+4. Dosya adresi:
+   - `gorsel`: `https://raw.githubusercontent.com/yemrede/slicers/claude/sleepy-planck-kpncdo/3d-dukkani/gonderiler/<tarih>.jpg`
+   - `reels`: `https://raw.githubusercontent.com/yemrede/slicers/claude/sleepy-planck-kpncdo/3d-dukkani/videolar/<tarih>.mp4`
+   `curl -sI` ile 200 döndüğünü doğrula. Dönmüyorsa paylaşma, raporla.
+5. Paylaş (hesap `17841471210828710`, @3dukkani):
+   - `gorsel`: Windsor `instagram_create_image_post` → `image_url`, `caption` = `aciklama`, `alt_text` = `konu`.
+   - `reels`: Windsor `instagram_create_video_post` → `video_url`, `caption` = `aciklama`, `thumb_offset` = `kapak_ms`, `share_to_feed` = true.
 6. Başarılıysa `paylasildi: true` ve dönen medya kimliğini `medya_id` olarak yaz, commit et ve dala push et.
    Başarısızsa tekrar deneme; hatayı raporla.
 
 ## Haftalık hazırlık (her cumartesi)
 
 1. Dalı güncelle (yukarıdaki 1. adım).
-2. Gelecek pazartesiden itibaren 7 gün için `plan.json`'a yeni gönderiler ekle (`onay: false`, `paylasildi: false`).
-   Karışım: 3 ayar kartı, 2 özel gün / hediye fikri, 1 dükkân hesabı, 1 serbest (soru, anket, karşılaştırma).
-   Yaklaşan özel günleri gözet (14 Şubat, 8 Mart, Ramazan Bayramı, 23 Nisan, Anneler Günü, Babalar Günü…).
-   Daha önce işlenmiş konuları tekrar etme.
-3. `node 3d-dukkani/uret.js <tarih>` ile her görseli üret, görsellere bakıp taşma veya bozuk karakter olmadığını kontrol et.
-4. Commit et, push et, kullanıcıya 7 görseli ve açıklamaları gönder, onay iste.
-5. Kullanıcı onaylarsa ilgili gönderilerde `onay: true` yap, commit et, push et. Değişiklik isterse düzeltip yeniden sor.
+2. `plan.json`'daki son tarihe bak. Plan bugünden itibaren en az 9 gün ilerisini kapsıyorsa yeni bir şey hazırlama, bunu raporla ve bitir.
+3. Son planlı tarihten sonraki 7 gün için gönderi ekle (`onay: false`, `paylasildi: false`). Kural: **her gün tek gönderi** ve her içerik hem `gorsel` hem `reels` olarak, **farklı günlerde** paylaşılır. Bir haftada ~3-4 yeni içerik olur; bir içeriğin ikinci formatı sonraki haftaya taşabilir.
+   Karışım: ayar kartları, özel gün / hediye fikirleri, dükkân hesabı. Yaklaşan özel günleri gözet (14 Şubat, 8 Mart, Ramazan Bayramı, 23 Nisan, Anneler Günü, Babalar Günü…); tarihe bağlı metinlerin (kalan gün sayısı gibi) paylaşım gününe uyduğundan emin ol. Daha önce işlenmiş konuları tekrar etme.
+4. `uret.js` ve `video.js` ile dosyaları üret, görsellere ve videolardan alınan karelere bakıp taşma veya bozuk karakter olmadığını kontrol et.
+5. Commit et, push et, kullanıcıya görselleri ve videoları gönder, her günün tarihini, türünü, konusunu ve açıklamasını yaz, onay iste.
+6. Kullanıcı onaylarsa ilgili gönderilerde `onay: true` yap, commit et, push et. Değişiklik isterse düzeltip yeniden sor.

@@ -96,7 +96,7 @@ function body(p) {
 async function main() {
   const plan = JSON.parse(fs.readFileSync(path.join(DIR, 'plan.json'), 'utf8'));
   const only = process.argv[2];
-  const list = plan.gonderiler.filter(g => !only || g.tarih === only);
+  const list = plan.gonderiler.filter(g => (g.tur || 'gorsel') === 'gorsel' && (!only || g.tarih === only));
   const b = await chromium.launch();
   const page = await b.newPage({ viewport: { width: 1080, height: 1350 } });
   for (const g of list) {
