@@ -138,7 +138,7 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Haritanın altında ikinci dünya (yeraltı) | YAYINDA 20 Ara ~12:05 — YT 0KH_vN1VF3U, TT 7721310001473621269, IG DhKiwG8pcAl (AI etiketli) |
 | GTA 6'yı Bitirdin mi? Sakın Silme! (Nil, yeni şablon) | PLANLANDI 20 Ara 20:00 — YT DHxZVEqnumU (Studio'dan zamanlama kontrol), TT post 88636010, IG post d7b11fd9 (AI etiketli) |
 | TERCİH #1 – Mattia'yı Vuracak mısın? (Nil) | YEDEK (kullanıcı isteğiyle bekletiliyor) — YT CRIXpenjX2Y özel (private, zamanlamasız); TT taslak post 01aa6dcd, IG taslak post 5c18a256 (AI etiketli) |
-| Chapter 4 Bitmeden Bunları Al! (Nil) | PLANLANDI 21 Ara 19:00 — TT post 7eaeab31, IG post bd454f47 (AI etiketli); YT 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
-| Plajdaki Influencer Ashely (Nil) | PLANLANDI 21 Ara 14:00 — TT post 06c1b139, IG post bf5d4f9a (AI etiketli); YT 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
-| Ch4 Yatay Bölüm 1 – Bitmeden Bunları Al! (Nil, yatay) | PLANLANDI 21 Ara 20:00 — YT taslak post f23895fc (herkese açık, 17:00Z); 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
+| Chapter 4 Bitmeden Bunları Al! (Nil) | PLANLANDI 21 Ara 19:00 — TT post 7eaeab31 (pub 5956526a), IG post bd454f47 (pub a4e2c23b, AI etiketli) — neon kapaklı; YT 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
+| Plajdaki Influencer Ashely (Nil) | PLANLANDI 21 Ara 14:00 — TT post 06c1b139 (pub 2fe335ba), IG post bf5d4f9a (pub d282856d, AI etiketli) — neon kapaklı; YT 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
+| Ch4 Yatay Bölüm 1 – Bitmeden Bunları Al! (Nil, yatay) | PLANLANDI 21 Ara 20:00 — YT taslak post f23895fc (herkese açık, 17:00Z, neon kapak); 21 Ara 11:10 TR kota yenilenince yüklenecek (hatırlatıcı kurulu) |
 | tercih1_mattia | PLANLANDI 21 Ara 13:00 — YT CRIXpenjX2Y, TT post 01aa6dcd, IG post 5c18a256 |
