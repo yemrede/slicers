@@ -29,7 +29,7 @@ def tr_up(s):
     return s.replace("i", "İ").replace("ı", "I").upper()
 
 def load_logo(w=190):
-    lg = Image.open(os.path.join(ROOT, "artozlab_logo.png")).convert("RGBA")
+    lg = Image.open(os.environ.get("LOGO", os.path.join(ROOT, "artozlab_logo.png"))).convert("RGBA")
     return lg.resize((w, round(lg.height * w / lg.width)), Image.LANCZOS)
 
 def fit_font(d, s, maker, size, maxw):

@@ -1,6 +1,6 @@
 # Kapak şablonu (20 Ara kullanıcı kararı: profildeki McQueen/Falcı/Tofaş tarzı): Anton başlık (beyaz + sarı), eğik kırmızı kutu, daire+ok, alt sarı hap, logo üst ortada.
 # Kullanım: python3 kapak_v2.py kapak.json  — {"src","crop":[x,y,w,h],"l1","l2","box","circle":[x0,y0,x1,y1] (kaynak koordinat),"arrow_from":[x,y],"arrow_side":bool,"pill","out"}
-import sys, json, math
+import sys, json, math, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageOps
 ROOT=__import__('os').path.dirname(__import__('os').path.abspath(__file__))
 c=json.load(open(sys.argv[1]))
@@ -40,5 +40,5 @@ a0=c['arrow_from']; tgt=(ex[0]-10 if a0[0]<ex[0] else ex[2]+10, (ex[1]+ex[3])/2)
 arrow(tuple(a0),tgt)
 f=A(80); s=c['pill']; w=tw(s,f); yb=1755
 d.rounded_rectangle([(W-w)//2-45,yb,(W+w)//2+45,yb+124],34,fill=(255,215,30),outline=(0,0,0),width=6); d.text(((W-w)//2,yb+10),s,font=f,fill=(15,5,5))
-lg=Image.open(ROOT+'/artozlab_logo.png'); lg=lg.resize((185,round(lg.height*185/lg.width)),Image.LANCZOS); bg.alpha_composite(lg,((W-185)//2,20))
+lg=Image.open(os.environ.get('LOGO',ROOT+'/artozlab_logo.png')); lg=lg.resize((185,round(lg.height*185/lg.width)),Image.LANCZOS); bg.alpha_composite(lg,((W-185)//2,20))
 bg.convert('RGB').save(c['out'],quality=93)
