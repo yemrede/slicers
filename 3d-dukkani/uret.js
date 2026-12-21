@@ -93,7 +93,7 @@ function body(p) {
 <div class="foot"><span>${p.altSerit || 'Kaydet, <b>bir dahaki baskında</b> lazım olacak.'}</span><img src="marka/logo-acik.png"></div></body></html>`;
 }
 
-(async () => {
+async function main() {
   const plan = JSON.parse(fs.readFileSync(path.join(DIR, 'plan.json'), 'utf8'));
   const only = process.argv[2];
   const list = plan.gonderiler.filter(g => !only || g.tarih === only);
@@ -110,4 +110,7 @@ function body(p) {
     console.log('üretildi:', out);
   }
   await b.close();
-})();
+}
+
+module.exports = { ICON, ILLUS, K, O, BG, T, CARD };
+if (require.main === module) main();
