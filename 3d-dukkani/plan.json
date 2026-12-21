@@ -128,55 +128,44 @@
     {
       "tarih": "2026-12-25",
       "tur": "reels",
-      "konu": "Yılbaşına 6 gün: tek gecede basılan 6 fikir",
-      "onay": true,
+      "konu": "Ayar Kartı #04: İlk katman yapışmıyor",
+      "onay": false,
       "paylasildi": false,
       "kart": {
-        "etiket": "Yılbaşı özel · 3D baskı",
-        "baslik": "Yılbaşına <em>6 gün</em> kaldı.",
-        "alt": "Bu gece basmaya başlayabileceğin 6 fikir",
-        "izgara": [
+        "etiket": "Ayar kartı · #04",
+        "baslik": "İlk katman<br><em>tablaya yapışmıyor</em> mu?",
+        "alt": "Baskıların %90'ı ilk katmanda kazanılır ya da kaybedilir. Sırayla bu 5 şeyi kontrol et.",
+        "satirlar": [
           {
-            "ikon": "sus",
-            "sure": "~40 dk",
-            "ad": "İsimli ağaç süsü",
-            "aciklama": "Yazının başladığı katmanda filament değiştir."
+            "ad": "Z offset",
+            "deger": "Seviyele",
+            "aciklama": "Nozul tablaya çok uzaksa filament yuvarlak kalır, hafif ezilmeli."
           },
           {
-            "ikon": "kar",
-            "sure": "~30 dk",
-            "ad": "Kar tanesi seti",
-            "aciklama": "İpek (silk) PLA ile parlak, cam gibi görünüm."
+            "ad": "Tabla temizliği",
+            "deger": "IPA",
+            "aciklama": "Parmak yağı en büyük düşman. İzopropil alkolle sil."
           },
           {
-            "ikon": "yazi",
-            "sure": "~2 sa",
-            "ad": "2027 masa yazısı",
-            "aciklama": "Tabanı geniş tasarla, desteksiz basılır."
+            "ad": "Tabla sıcaklığı",
+            "deger": "PLA 55–60°C",
+            "aciklama": "PETG için 70–80°C. Çok sıcak da sarkma yapar."
           },
           {
-            "ikon": "agac",
-            "sure": "~1 sa",
-            "ad": "Ağaç kalemlik",
-            "aciklama": "Vazo modunda tek duvar, çok hızlı."
+            "ad": "İlk katman hızı",
+            "deger": "20–30 mm/s",
+            "aciklama": "Yavaş ilk katman, filamente tutunacak zaman verir."
           },
           {
-            "ikon": "zil",
-            "sure": "~1,5 sa",
-            "ad": "Tek parça zil",
-            "aciklama": "Print-in-place: boşluğu 0,3 mm bırak."
-          },
-          {
-            "ikon": "yildiz",
-            "sure": "~2 sa",
-            "ad": "Işıklı yıldız tepelik",
-            "aciklama": "Yarı saydam filament + LED mum."
+            "ad": "Fan",
+            "deger": "İlk 2–3 katman kapalı",
+            "aciklama": "Erken soğuyan plastik tablaya tutunamaz."
           }
         ],
-        "altSerit": "Kaydet, <b>son haftaya</b> kalmasın."
+        "not": "Bambu Studio / OrcaSlicer: Filament → Soğutma &nbsp;·&nbsp; Yazıcı → İlk katman hızı"
       },
-      "aciklama": "Yılbaşı hediyesini satın almak yerine üretmeye ne dersin? 🎄\n\nBu 6 fikrin hepsi tek gecede basılabiliyor ve çoğu destek gerektirmiyor.\n💡 En hızlısı kar tanesi seti, en etkileyicisi ışıklı yıldız tepelik.\n\nHangisini basacaksın? Yoruma numarasını yaz 👇\n\n#3DDükkanı #3dbaskı #3dprinting #yılbaşıhediyesi #yeniyıl #maker #elyapımı",
-      "kapak_ms": 10750
+      "aciklama": "İlk katman tutmuyorsa baskı daha başlamadan bitmiştir. 😩\n\nSırayla kontrol et:\n1️⃣ Z offset: filament hafif ezilmeli\n2️⃣ Tablayı IPA ile temizle\n3️⃣ Tabla sıcaklığı: PLA 55–60°C, PETG 70–80°C\n4️⃣ İlk katman hızı 20–30 mm/s\n5️⃣ İlk 2–3 katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSenin tablan hangisi: PEI, cam, texture? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları",
+      "kapak_ms": 14650
     },
     {
       "tarih": "2026-12-26",
@@ -218,38 +207,43 @@
     {
       "tarih": "2026-12-27",
       "tur": "reels",
-      "konu": "İsimli ağaç süsü",
-      "onay": true,
+      "konu": "Yılbaşı masası için 4 hızlı baskı",
+      "onay": false,
       "paylasildi": false,
       "kart": {
-        "etiket": "Tek gecede basılır · #1",
-        "baslik": "İsimli <em>ağaç süsü</em>",
-        "alt": "Satın alınan hediye unutulur, adı yazanı unutulmaz.",
-        "cizim": "sus",
-        "cizimMetni": "DENİZ",
-        "ozellikler": [
-          [
-            "KATMAN",
-            "0,2 mm"
-          ],
-          [
-            "DOLGU",
-            "%15"
-          ],
-          [
-            "DESTEK",
-            "Yok"
-          ],
-          [
-            "SÜRE",
-            "~40 dk"
-          ]
+        "etiket": "Yılbaşı masası",
+        "baslik": "Sofraya <em>4 hızlı baskı</em>",
+        "alt": "Misafirler gelmeden basılır. Hepsi tek renk PLA ile olur.",
+        "izgara": [
+          {
+            "ikon": "halka",
+            "sure": "~20 dk",
+            "ad": "İsimli peçete halkası",
+            "aciklama": "Her misafirin adı üstünde."
+          },
+          {
+            "ikon": "kart",
+            "sure": "~25 dk",
+            "ad": "Masa isim kartı",
+            "aciklama": "Üçgen gövde, kabartma isim."
+          },
+          {
+            "ikon": "kar",
+            "sure": "~45 dk",
+            "ad": "Kar tanesi bardak altlığı",
+            "aciklama": "Altına keçe yapıştır, kaymaz."
+          },
+          {
+            "ikon": "mum",
+            "sure": "~1 sa",
+            "ad": "LED mum tutacağı",
+            "aciklama": "Gerçek mum değil, pilli LED kullan."
+          }
         ],
-        "ipucu": "<strong>Püf nokta:</strong> Yazıyı 1 mm kabartma yap. Dilimleyicide yazının başladığı katmana <strong>renk değişimi (M600)</strong> ekle: tek nozulla çift renk.",
-        "altSerit": "Sen kimin adını basardın?"
+        "ipucu": "İpucu: İsimleri farklı renk yapmak için katman yüksekliğinde filament değiştir (M600)."
       },
-      "aciklama": "Satın alınan hediye unutulur, adı yazanı unutulmaz. ✨\n\nTek nozullu yazıcıyla çift renk mümkün mü? Evet:\n1️⃣ Yazıyı 1 mm kabartma olarak tasarla\n2️⃣ Dilimleyicide yazının başladığı katmanı bul\n3️⃣ O katmana renk değişimi (M600) ekle\n4️⃣ Yazıcı durunca filamenti değiştir, devam et\n\nYorumlara bir isim yaz, sıradaki örnek onunla olsun 👇\n\n#3DDükkanı #3dbaskı #kişiyeözelhediye #yılbaşısüsü #3dprinting #maker",
-      "kapak_ms": 8950
+      "aciklama": "Yılbaşı sofrası için misafirler gelmeden basabileceğin 4 şey 🎄\n\n🔸 İsimli peçete halkası (~20 dk)\n🔸 Masa isim kartı (~25 dk)\n🔸 Kar tanesi bardak altlığı (~45 dk)\n🔸 LED mum tutacağı (~1 sa)\n\n⚠️ Mum tutacağında gerçek mum değil, pilli LED kullan: PLA ısıyla yumuşar.\n\n📌 Kaydet, yılbaşı haftasında lazım olacak.\nSen sofraya ne basardın? 👇\n\n#3DDükkanı #3dbaskı #yılbaşı #yılbaşısofrası #3dprinting #elyapımı",
+      "kapak_ms": 10750
     },
     {
       "tarih": "2026-12-28",
@@ -286,72 +280,70 @@
     {
       "tarih": "2026-12-29",
       "tur": "reels",
-      "konu": "Ayar Kartı #03: Yarı saydam yıldız",
-      "onay": true,
+      "konu": "Ayar Kartı #05: Stringing (örümcek ağı)",
+      "onay": false,
       "paylasildi": false,
       "kart": {
-        "etiket": "Ayar kartı · #03",
-        "baslik": "Yarı saydam baskın<br><em>bulanık</em> mı çıkıyor?",
-        "alt": "Yılbaşı yıldızını ışık gibi parlatan <b>4 ayar</b>:",
-        "cizim": "yildiz",
+        "etiket": "Ayar kartı · #05",
+        "baslik": "Baskında<br><em>örümcek ağı</em> mı var?",
+        "alt": "Parçalar arasındaki ince iplikler <b>stringing</b>. Nozuldan sızan filament yüzünden olur.",
         "satirlar": [
           {
+            "ad": "Geri çekme mesafesi",
+            "deger": "DD 0,5–1 mm",
+            "aciklama": "Bowden yazıcılarda 4–6 mm."
+          },
+          {
+            "ad": "Geri çekme hızı",
+            "deger": "35–45 mm/s",
+            "aciklama": "Çok yavaşsa sızıntı durmaz, çok hızlıysa filament ezilir."
+          },
+          {
             "ad": "Nozul sıcaklığı",
-            "deger": "+10–15°C",
-            "aciklama": "Katmanlar daha iyi kaynaşır, aradaki hava kabarcıkları azalır."
+            "deger": "−5–10°C",
+            "aciklama": "Daha az akışkan filament daha az sızar."
           },
           {
-            "ad": "Dolgu",
-            "deger": "%100 · Hizalı",
-            "aciklama": "Boşluksuz ve aynı yöne giden çizgiler ışığı dağıtmadan geçirir."
-          },
-          {
-            "ad": "Hız",
-            "deger": "Yavaş",
-            "aciklama": "Normal hızının yarısına indir, plastik düzgün yayılsın."
-          },
-          {
-            "ad": "Soğutma fanı",
-            "deger": "%20–40",
-            "aciklama": "Az soğutma katman sınırlarını görünmez yapar."
+            "ad": "Filamenti kurut",
+            "deger": "PLA 45–50°C",
+            "aciklama": "4–6 saat. Nemli filament ne yaparsan yap ip çeker."
           }
         ],
-        "not": "Şeffaf (translucent) PLA ya da PETG kullan. İçine yalnızca LED mum koy: PLA 60°C civarında yumuşar."
+        "not": "İpucu: Kalan ince ipleri saç kurutma makinesiyle birkaç saniye ısıtıp temizleyebilirsin."
       },
-      "aciklama": "Şeffaf filament aldın ama baskı süt gibi bulanık mı çıktı? 🌟\n\nSebep: katmanların arasında kalan minik hava boşlukları ışığı dağıtıyor. 4 ayarla düzelir:\n1️⃣ Nozul sıcaklığını 10–15°C artır\n2️⃣ Dolguyu %100 ve hizalı yap\n3️⃣ Hızı yarıya indir\n4️⃣ Soğutma fanını %20–40'a düşür\n\n⚠️ İçine sadece LED mum koy, PLA sıcakta yumuşar.\n\n📌 Kaydet, yılbaşı yıldızın ışıl ışıl olsun.\n\n#3DDükkanı #3dbaskı #3dprinting #yılbaşı #3dbaskıipuçları #maker",
-      "kapak_ms": 14150
+      "aciklama": "Parçaların arasında örümcek ağı gibi iplikler mi var? 🕸️ Buna stringing deniyor.\n\n4 adımda çöz:\n1️⃣ Geri çekme: direct drive 0,5–1 mm, bowden 4–6 mm\n2️⃣ Geri çekme hızı 35–45 mm/s\n3️⃣ Nozul sıcaklığını 5–10°C düşür\n4️⃣ Filamenti kurut (PLA 45–50°C, 4–6 saat)\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende en çok ip çeken filament hangisi? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları",
+      "kapak_ms": 12550
     },
     {
       "tarih": "2026-12-30",
       "tur": "reels",
-      "konu": "Son 36 saat: 3 kurtarıcı hediye",
-      "onay": true,
+      "konu": "Yılbaşı gecesi için 3 parti aksesuarı",
+      "onay": false,
       "paylasildi": false,
       "kart": {
-        "etiket": "Son dakika hediyesi",
-        "baslik": "Son <em>36</em> saat.",
-        "alt": "4 saatten kısa sürede basılan 3 kurtarıcı hediye",
+        "etiket": "Yılbaşı gecesi",
+        "baslik": "Partiye <em>3 baskı</em> yetişir",
+        "alt": "Yarın akşama kadar basılır, gece herkes soracak.",
         "satirlar": [
           {
-            "ad": "İsimli anahtarlık",
-            "aciklama": "İki renkli, 3 mm kalınlık yeterli",
-            "sure": "~25 dk"
-          },
-          {
-            "ad": "Vazo modu mum kabı",
-            "aciklama": "Yalnızca LED mum ile kullan",
-            "sure": "~1 sa"
-          },
-          {
-            "ad": "Telefon standı",
-            "aciklama": "Yan yatır bas, destek gerekmez",
+            "ad": "2027 parti gözlüğü",
+            "aciklama": "İki renk: çerçeve siyah, rakamlar altın.",
             "sure": "~1,5 sa"
+          },
+          {
+            "ad": "Kadeh işaretleyici",
+            "aciklama": "Kimin kadehi kimin karışmaz. İsim ya da renk.",
+            "sure": "~10 dk/adet"
+          },
+          {
+            "ad": "\"Mutlu Yıllar\" pasta süsü",
+            "aciklama": "Tek parça yazı, iki çubuk ayağı.",
+            "sure": "~40 dk"
           }
         ],
-        "ipucu": "<strong>Not:</strong> Süreler 0,2 mm katman ve standart hızla yaklaşık değerlerdir; yazıcına göre değişir.",
-        "altSerit": "Yazıcın hazır mı? <b>31.12 · 23:59</b>"
+        "ipucu": "Pastaya batan ucu folyoyla sar: 3D baskı gıdaya uygun değil."
       },
-      "aciklama": "⏰ Yılbaşına 36 saat kaldı. Hediye almayı unuttuysan panik yok, yazıcın var.\n\n4 saatten kısa sürede basılan 3 kurtarıcı:\n🔑 İsimli anahtarlık: ~25 dk\n🕯️ Vazo modunda mum kabı: ~1 sa (sadece LED mum!)\n📱 Telefon standı: ~1,5 sa\n\nBu gönderiyi son dakikacı arkadaşına gönder 😅\n\n#3DDükkanı #3dbaskı #sondakikahediye #yılbaşı #3dprinting #maker",
+      "aciklama": "Yılbaşı gecesine yetişecek 3 parti aksesuarı 🥂\n\n🎉 2027 parti gözlüğü (~1,5 sa)\n🍷 Kadeh işaretleyici (~10 dk/adet)\n🎂 \"Mutlu Yıllar\" pasta süsü (~40 dk)\n\n⚠️ Pasta süsünün pastaya batan ucunu folyoyla sar: 3D baskı gıdaya uygun değil.\n\n📌 Kaydet, yarın akşama yetiştir.\nHangisini basıyorsun? 👇\n\n#3DDükkanı #3dbaskı #yılbaşı #yeniyıl #2027 #3dprinting",
       "kapak_ms": 11850
     },
     {
@@ -394,72 +386,80 @@
     {
       "tarih": "2027-01-01",
       "tur": "reels",
-      "konu": "Ayar Kartı #02: Destekler sökülmüyor",
-      "onay": true,
+      "konu": "Yılbaşında yazıcı mı geldi? 5 altın kural",
+      "onay": false,
       "paylasildi": false,
       "kart": {
-        "etiket": "Ayar kartı · #02",
-        "baslik": "Destekler<br><em>sökülmüyor</em> mu?",
-        "alt": "Pense ile savaşmaya son. Desteği modelden ayıran <b>4 ayar</b>:",
+        "etiket": "Yeni başlayanlar",
+        "baslik": "Yazıcı mı<br><em>hediye geldi?</em>",
+        "alt": "İyi yıllar! 🎉 İlk haftada bu 5 kuralı bilen, ilk ayı hayal kırıklığıyla geçirmez.",
         "satirlar": [
           {
-            "ad": "Üst Z mesafesi",
-            "deger": "0,2 mm",
-            "aciklama": "Destek ile model arasında bir katman kalınlığında boşluk bırakır."
+            "ad": "PLA ile başla",
+            "aciklama": "En affedici filament. PETG ve ABS sonra."
           },
           {
-            "ad": "Arayüz katmanı",
-            "deger": "2–3",
-            "aciklama": "Modelin altına düzgün bir taban örer, yüzey pürüzsüz çıkar."
+            "ad": "Tablayı temiz tut",
+            "aciklama": "Elle dokunma, IPA ile sil."
           },
           {
-            "ad": "Destek türü",
-            "deger": "Ağaç (Tree)",
-            "aciklama": "Modele daha az noktadan dokunur, tek hamlede kopar."
+            "ad": "Filamenti kuru sakla",
+            "aciklama": "Kilitli kutu + silika jel yeter."
           },
           {
-            "ad": "XY mesafesi",
-            "deger": "0,35 mm",
-            "aciklama": "Desteğin yan duvarlara yapışmasını engeller."
+            "ad": "İlk katmanı izle",
+            "aciklama": "İlk 5 dakika her şeyi söyler."
+          },
+          {
+            "ad": "Hazır profilleri kullan",
+            "aciklama": "Ayarlarla oynamadan önce fabrika profiliyle bas."
           }
-        ],
-        "ipucu": "<strong>Bonus:</strong> Çift nozul ya da AMS varsa destek arayüzünü <strong>PETG</strong> ile bas. PLA ile PETG birbirine iyi yapışmaz, destek kendiliğinden ayrılır.",
-        "not": "Bambu Studio / OrcaSlicer: Destek sekmesi &nbsp;·&nbsp; Cura: Destek → Destek Üst Mesafesi / Destek Arayüzü"
+        ]
       },
-      "aciklama": "Destekler modele kaynak yapmış gibi yapışıyorsa sorun yazıcında değil, ayarlarında. 🛠️\n\n4 ayarla desteği tek hamlede ayırabilirsin:\n1️⃣ Üst Z mesafesi: 0,2 mm\n2️⃣ Arayüz katmanı: 2–3\n3️⃣ Destek türü: Ağaç (Tree)\n4️⃣ XY mesafesi: 0,35 mm\n\n💡 Bonus: AMS ya da çift nozulun varsa arayüzü PETG ile bas, PLA'dan kendiliğinden ayrılır.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #cura #3dbaskıipuçları #maker",
-      "kapak_ms": 15150
+      "aciklama": "İyi yıllar! 🎉 Yılbaşında 3D yazıcı mı hediye geldi?\n\nİlk haftanın 5 altın kuralı:\n1️⃣ PLA ile başla\n2️⃣ Tablayı temiz tut (IPA)\n3️⃣ Filamenti kuru sakla\n4️⃣ İlk katmanı izle\n5️⃣ Önce hazır profillerle bas\n\n📌 Kaydet, yazıcısı yeni gelen birine gönder.\nİlk baskın ne olacak? 👇\n\n#3DDükkanı #3dbaskı #3dyazıcı #yenibaşlayanlar #3dprinting #bambulab",
+      "kapak_ms": 13450
     },
     {
       "tarih": "2027-01-02",
-      "tur": "gorsel",
-      "konu": "Ayar Kartı #01: Dikiş izi",
-      "onay": true,
+      "tur": "reels",
+      "konu": "Ayar Kartı #06: Warping (köşe kalkması)",
+      "onay": false,
       "paylasildi": false,
       "kart": {
-        "etiket": "Ayar kartı · #01",
-        "baslik": "Baskında<br><em>dikey bir çizgi</em> mi var?",
-        "alt": "Bu bir hata değil, <b>dikiş izi</b>. Her katmanın başladığı nokta üst üste binince oluşur. 3 ayarla saklanır.",
-        "cizim": "dikis",
+        "etiket": "Ayar kartı · #06",
+        "baslik": "Köşeler<br><em>tabladan kalkıyor</em> mu?",
+        "alt": "Buna <b>warping</b> denir. Plastik soğurken büzülür ve köşeleri yukarı çeker.",
         "satirlar": [
           {
-            "ad": "Dikiş konumu",
-            "deger": "Aligned / Arka",
-            "aciklama": "Düz yüzeyli modellerde dikişi arkaya ya da en keskin köşeye saklar."
+            "ad": "Brim",
+            "deger": "5–8 mm",
+            "aciklama": "Kenara geniş bir etek ekler, köşeleri tabladan tutar."
           },
           {
-            "ad": "Scarf joint seam",
-            "deger": "Contour",
-            "aciklama": "Yuvarlak modellerde katman başlangıcını eğimli yapar, çizgi neredeyse kaybolur."
+            "ad": "Tabla sıcaklığı",
+            "deger": "Sabit tut",
+            "aciklama": "PLA 60°C, PETG 75°C. Baskı boyunca kapatma."
           },
           {
-            "ad": "Wipe on loops",
-            "deger": "Açık",
-            "aciklama": "Katman biterken nozulu siler, dikişteki küçük kabarcığı önler."
+            "ad": "Cereyan",
+            "deger": "Kapat",
+            "aciklama": "Açık pencere ve klima en büyük düşman. Kapak ya da kabin kullan."
+          },
+          {
+            "ad": "Yapıştırıcı",
+            "deger": "Glue stick",
+            "aciklama": "İnce bir kat yeter, özellikle cam tablada."
+          },
+          {
+            "ad": "İlk katman fanı",
+            "deger": "Kapalı",
+            "aciklama": "Alt katmanlar yavaş soğusun."
           }
         ],
-        "not": "Bambu Studio / OrcaSlicer: Kalite → Dikiş (Seam) &nbsp;·&nbsp; Cura: Duvarlar → Z Dikiş Hizalaması"
+        "not": "Bambu Studio / OrcaSlicer: Diğer → Brim tipi &nbsp;·&nbsp; Cura: Yapı levhası yapışması → Brim"
       },
-      "aciklama": "Baskının yüzeyinde yukarıdan aşağı inen o çizgi bir hata değil, dikiş izi. 🧵\n\nYazıcı her katmana aynı noktadan başlayınca bu noktalar üst üste binip çizgi oluşturuyor. 3 ayarla saklayabilirsin:\n1️⃣ Dikiş konumunu \"Arka\" ya da \"Aligned\" yap\n2️⃣ Yuvarlak modellerde Scarf joint seam'i aç\n3️⃣ Wipe on loops ile dikişteki kabarcığı yok et\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen hangi dilimleyiciyi kullanıyorsun? Yorumlara yaz 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #cura #orcaslicer #3dbaskıipuçları"
+      "aciklama": "Baskının köşeleri tabladan kalkıyor mu? 📐 Buna warping deniyor.\n\n5 çözüm:\n1️⃣ 5–8 mm brim ekle\n2️⃣ Tabla sıcaklığını sabit tut\n3️⃣ Cereyandan koru\n4️⃣ İnce bir kat glue stick\n5️⃣ İlk katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen en çok hangi filamentte yaşıyorsun? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları",
+      "kapak_ms": 14650
     },
     {
       "tarih": "2027-01-03",
@@ -502,41 +502,34 @@
     {
       "tarih": "2027-01-04",
       "tur": "reels",
-      "konu": "Bu baskı kaç TL'ye mal olur?",
-      "onay": true,
+      "konu": "Dükkân Hesabı #02: Fiyatlandırma 3 yöntem",
+      "onay": false,
       "paylasildi": false,
       "kart": {
-        "etiket": "Dükkân hesabı · #01",
-        "baslik": "Bu baskı<br><em>kaç TL'ye</em> mal olur?",
-        "alt": "Satış yapacaksan sadece filamenti hesaplamak yetmez. Maliyetin <b>4 parçası</b>:",
+        "etiket": "Dükkân hesabı · #02",
+        "baslik": "Baskını<br><em>kaça satmalısın?</em>",
+        "alt": "Maliyeti bildin, şimdi fiyat. 3 yöntem var, her birinin artısı ve eksisi farklı.",
         "satirlar": [
           {
-            "ad": "Filament",
-            "deger": "gram × kg fiyatı ÷ 1000",
-            "aciklama": "Dilimleyicinin verdiği gramajı kullan."
+            "ad": "Gram başı",
+            "deger": "Basit",
+            "aciklama": "Hızlı teklif verirsin ama uzun süren, hafif baskılarda zarar edersin."
           },
           {
-            "ad": "Elektrik",
-            "deger": "kW × saat × kWh fiyatı",
-            "aciklama": "Ortalama bir FDM yazıcı baskı sırasında ~0,1–0,2 kW çeker."
+            "ad": "Saat başı",
+            "deger": "Adil",
+            "aciklama": "Makine süresini kapsar. Müşteriye açıklaması zor."
           },
           {
-            "ad": "Makine yıpranması",
-            "deger": "fiyat ÷ ömür saati",
-            "aciklama": "Nozul, tabla ve parça değişimlerini de saat başına böl."
-          },
-          {
-            "ad": "Fire payı",
-            "deger": "+%10",
-            "aciklama": "Başarısız baskılar ve deneme baskıları da maliyete dahil."
+            "ad": "Adet başı",
+            "deger": "Satış",
+            "aciklama": "Maliyet + emek + kâr. Seri üretimde en kârlısı."
           }
         ],
-        "ipucu": "<strong>Fiyat:</strong> Toplam maliyet + emeğin + kârın. Tasarım ve paketleme süreni de saymayı unutma.",
-        "not": "Formüldeki değerleri kendi filament, elektrik ve yazıcı fiyatlarınla doldur.",
-        "altSerit": "Kaydet, <b>fiyat verirken</b> lazım olacak."
+        "ipucu": "Kural: Fiyat = maliyet × 2,5–3. Altına inersen tasarım ve emek bedava gider."
       },
-      "aciklama": "3D baskı satarken en çok yapılan hata: sadece filament parasını hesaplamak. 💸\n\nGerçek maliyetin 4 parçası var:\n1️⃣ Filament: gram × kg fiyatı ÷ 1000\n2️⃣ Elektrik: yazıcının gücü × baskı süresi × kWh fiyatı\n3️⃣ Makine yıpranması: yazıcı fiyatı ÷ kullanım ömrü (saat)\n4️⃣ Fire payı: +%10\n\nSatış fiyatı = maliyet + emeğin + kârın.\n\nSen fiyatı neye göre belirliyorsun: gram mı, saat mi, adet mi? Yorumlara yaz 👇\n\n#3DDükkanı #3dbaskı #3dprinting #elyapımı #maker #3dbaskısatış",
-      "kapak_ms": 15150
+      "aciklama": "3D baskını kaça satmalısın? 💸\n\n3 yöntem:\n⚖️ Gram başı: basit ama hafif ve uzun baskılarda zarar ettirir\n⏱️ Saat başı: adil ama müşteriye anlatması zor\n📦 Adet başı: maliyet + emek + kâr, seri üretimde en kârlısı\n\nKısa kural: Fiyat = maliyet × 2,5–3\n\n📌 Kaydet, ilk siparişinde lazım olacak.\nSen hangi yöntemi kullanıyorsun? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #elyapımı #küçükişletme #girişimcilik",
+      "kapak_ms": 11850
     }
   ]
 }

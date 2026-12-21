@@ -18,6 +18,9 @@ const ICON = (() => {
     agac: `<path d="M32 6L14 32h8L10 50h44L42 32h8z M28 50v8h8v-8" ${S}/>`,
     zil: `<path d="M16 44c0-18 6-30 16-30s16 12 16 30z M10 44h44M32 8v6" ${S}/><circle cx="32" cy="52" r="4" ${S}/>`,
     yildiz: `<path d="M32 6l7.6 15.4 17 2.5-12.3 12 2.9 16.9L32 44.8l-15.2 8 2.9-16.9-12.3-12 17-2.5z" ${S}/>`,
+    halka: `<ellipse cx="32" cy="32" rx="22" ry="22" ${S}/><ellipse cx="32" cy="32" rx="13" ry="13" ${S}/><path d="M32 4v6M32 54v6" ${S}/>`,
+    kart: `<path d="M8 44 L32 20 L56 44 Z" ${S}/><path d="M18 40h28" ${S}/><path d="M24 34h16" ${S}/>`,
+    mum: `<rect x="22" y="26" width="20" height="30" rx="3" ${S}/><path d="M32 26v-6M32 8c4 4 4 8 0 12c-4-4-4-8 0-12z" ${S}/>`,
   };
 })();
 
