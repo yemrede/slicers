@@ -17,7 +17,8 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
 
 - Renkler: zemin `#EAE9E3`, koyu `#2E2D2B`, turuncu `#F26B2A`, kart `#F7F5F0`.
 - Başlık fontu Outfit (Türkçe karakterleri destekler). Fredoka kullanma: "ş" harfini bozuyor.
-- Kart türleri: Ayar kartı (sorun + 3-4 ayar), Özel gün fikirleri, Dükkân hesabı (satış/maliyet).
+- Kart türleri: Ayar kartı (sorun + 3-5 ayar), Rehber (filament, dolgu, nozul gibi bilgi kartları), Dükkân hesabı (satış/maliyet).
+- **Baskı fikri / ürün önerisi içeriği yok.** Elimizde orijinal ürün görseli olmadığı için "şunu bas" tarzı fikir ve hediye listeleri paylaşılmaz; içerik teknik bilgi ve rehber odaklıdır.
 - Her ayar değeri doğru ve dilimleyicide bulunabilir olmalı; menü yolunu `not` alanına yaz.
 - Açıklamalar Türkçe, sonunda "Kaydet" çağrısı, bir soru ve `#3DDükkanı` etiketi.
 
@@ -41,7 +42,7 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
 1. Dalı güncelle (yukarıdaki 1. adım).
 2. `plan.json`'daki son tarihe bak. Plan bugünden itibaren en az 9 gün ilerisini kapsıyorsa yeni bir şey hazırlama, bunu raporla ve bitir.
 3. Son planlı tarihten sonraki 7 gün için gönderi ekle (`onay: false`, `paylasildi: false`). Kural: **her gün tek gönderi** ve **her içerik yalnızca bir kez**, ya `gorsel` ya `reels` olarak paylaşılır; aynı içerik iki formatta tekrar edilmez. Haftada 7 yeni içerik olur; türler dönüşümlü gider (yaklaşık yarısı görsel, yarısı Reels).
-   Karışım: ayar kartları, özel gün / hediye fikirleri, dükkân hesabı. Yaklaşan özel günleri gözet (14 Şubat, 8 Mart, Ramazan Bayramı, 23 Nisan, Anneler Günü, Babalar Günü…); tarihe bağlı metinlerin (kalan gün sayısı gibi) paylaşım gününe uyduğundan emin ol. Daha önce işlenmiş konuları tekrar etme.
+   Karışım: ayar kartları, rehberler, dükkân hesabı. Baskı fikri / hediye listesi ekleme. Tarihe bağlı metinlerin paylaşım gününe uyduğundan emin ol. Daha önce işlenmiş konuları tekrar etme.
 4. `uret.js` ve `video.js` ile dosyaları üret, görsellere ve videolardan alınan karelere bakıp taşma veya bozuk karakter olmadığını kontrol et.
 5. Commit et, push et, kullanıcıya görselleri ve videoları gönder, her günün tarihini, türünü, konusunu ve açıklamasını yaz, onay iste.
 6. Kullanıcı onaylarsa ilgili gönderilerde `onay: true` yap, commit et, push et. Değişiklik isterse düzeltip yeniden sor.

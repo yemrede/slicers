@@ -67,6 +67,7 @@ h1 em{font-style:normal;color:${O}}
 .r h3{font-family:Outfit;font-weight:600;font-size:31px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .chip{font-family:'JetBrains Mono';font-weight:700;font-size:20px;background:${K};color:${BG};padding:4px 11px;border-radius:8px}
 .r p{font-size:21px;color:${T};margin-top:5px;line-height:1.3}
+.rows.buyuk{gap:22px;margin-top:40px}.rows.buyuk .r{padding:30px 30px}.rows.buyuk .r h3{font-size:38px}.rows.buyuk .r p{font-size:25px;margin-top:8px}.rows.buyuk .chip{font-size:22px}
 .r .t{margin-left:auto;font-family:'JetBrains Mono';font-weight:700;font-size:30px;color:${O};white-space:nowrap}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
 .g{background:${CARD};border:2px solid rgba(46,45,43,.08);border-radius:22px;padding:24px 26px;height:236px}
@@ -87,7 +88,7 @@ function body(p) {
   let h = `<div class="tag">${p.etiket}</div><h1>${p.baslik}</h1>`;
   if (p.alt) h += `<div class="sub">${p.alt}</div>`;
   if (p.cizim) h += ILLUS[p.cizim](p.cizimMetni);
-  if (p.satirlar) h += `<div class="rows">${p.satirlar.map((r, i) => `<div class="r"><div class="n">${i + 1}</div><div><h3>${r.ad}${r.deger ? ` <span class="chip">${r.deger}</span>` : ''}</h3>${r.aciklama ? `<p>${r.aciklama}</p>` : ''}</div>${r.sure ? `<div class="t">${r.sure}</div>` : ''}</div>`).join('')}</div>`;
+  if (p.satirlar) h += `<div class="rows${p.cizim ? '' : ' buyuk'}">${p.satirlar.map((r, i) => `<div class="r"><div class="n">${i + 1}</div><div><h3>${r.ad}${r.deger ? ` <span class="chip">${r.deger}</span>` : ''}</h3>${r.aciklama ? `<p>${r.aciklama}</p>` : ''}</div>${r.sure ? `<div class="t">${r.sure}</div>` : ''}</div>`).join('')}</div>`;
   if (p.izgara) h += `<div class="grid">${p.izgara.map(g => `<div class="g"><div class="top"><svg viewBox="0 0 64 64">${ICON[g.ikon]}</svg><span class="chip">${g.sure}</span></div><h3>${g.ad}</h3><p>${g.aciklama}</p></div>`).join('')}</div>`;
   if (p.ozellikler) h += `<div class="specs">${p.ozellikler.map(s => `<div class="spec"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('')}</div>`;
   if (p.ipucu) h += `<div class="tip">${p.ipucu}</div>`;
