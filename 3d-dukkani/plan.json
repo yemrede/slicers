@@ -9,7 +9,7 @@
       "tarih": "2026-12-22",
       "tur": "gorsel",
       "konu": "Filament rehberi: PLA, PETG, ABS, TPU",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Filament rehberi",
@@ -78,7 +78,7 @@
       "tarih": "2026-12-24",
       "tur": "gorsel",
       "konu": "Ayar Kartı #07: Üst yüzeyde delikler",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #07",
@@ -114,7 +114,7 @@
       "tarih": "2026-12-25",
       "tur": "reels",
       "konu": "Ayar Kartı #04: İlk katman yapışmıyor",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #04",
@@ -193,7 +193,7 @@
       "tarih": "2026-12-27",
       "tur": "reels",
       "konu": "Dolgu deseni rehberi",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Dilimleyici rehberi",
@@ -230,7 +230,7 @@
       "tarih": "2026-12-28",
       "tur": "gorsel",
       "konu": "Ayar Kartı #08: Eksik ekstrüzyon",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #08",
@@ -266,7 +266,7 @@
       "tarih": "2026-12-29",
       "tur": "reels",
       "konu": "Ayar Kartı #05: Stringing (örümcek ağı)",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #05",
@@ -303,7 +303,7 @@
       "tarih": "2026-12-30",
       "tur": "reels",
       "konu": "Nozul çapı rehberi: 0,2 / 0,4 / 0,6 / 0,8",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Donanım rehberi",
@@ -377,7 +377,7 @@
       "tarih": "2027-01-01",
       "tur": "reels",
       "konu": "Yılbaşında yazıcı mı geldi? 5 altın kural",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Yeni başlayanlar",
@@ -413,7 +413,7 @@
       "tarih": "2027-01-02",
       "tur": "reels",
       "konu": "Ayar Kartı #06: Warping (köşe kalkması)",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #06",
@@ -493,7 +493,7 @@
       "tarih": "2027-01-04",
       "tur": "reels",
       "konu": "Dükkân Hesabı #02: Fiyatlandırma 3 yöntem",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Dükkân hesabı · #02",
