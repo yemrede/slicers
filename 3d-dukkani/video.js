@@ -1,6 +1,6 @@
 // 3D Dükkanı infografik video üreticisi (Reels, 1080x1920, 30 fps)
 // Kullanım: node 3d-dukkani/video.js 2026-12-23   -> videolar/<tarih>.mp4
-// plan.json'daki kart içeriğini sahne sahne canlandırır. Ses yok (Instagram'da müzik eklenebilir).
+// plan.json'daki kart içeriğini sahne sahne canlandırır; arka planda marka/muzik.wav çalar (python3 3d-dukkani/muzik.py ile üretilir).
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
@@ -116,7 +116,8 @@ async function render(g) {
   fs.mkdirSync(path.join(DIR, 'videolar'), { recursive: true });
   const out = path.join(DIR, 'videolar', `${g.tarih}.mp4`);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(frames, '%05d.jpg'),
-    '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
+    '-i', path.join(DIR, 'marka', 'muzik.wav'), '-t', dur.toFixed(2),
+    '-af', `volume=0.8,afade=t=in:d=0.4,afade=t=out:st=${(dur - 1.6).toFixed(2)}:d=1.6`,
     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-crf', '20', '-movflags', '+faststart',
     '-c:a', 'aac', '-b:a', '128k', out]);
   fs.rmSync(frames, { recursive: true, force: true });
