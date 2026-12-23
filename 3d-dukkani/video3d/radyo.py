@@ -165,7 +165,9 @@ def cene(s):
     me = bpy.data.meshes.new('c'); p = [(0,.0),(0,-.55),(s*-.12,-.62),(s*-.5,.55),(s*-.5,.95),(0,.95)]; v = [(x,y_,z) for y_ in (-.06,.06) for x, z in p]; n = len(p)
     me.from_pydata(v, [], [tuple(range(n)), tuple(range(2*n-1,n-1,-1))] + [(i,(i+1)%n,(i+1)%n+n,i+n) for i in range(n)]); me.update(); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free(); o = bpy.data.objects.new('c', me); sc.collection.objects.link(o); me.materials.append(KROM); return o
 birles([cene(1), kutu(KROM, (5.6,.1,.4), (2.2,0,1.15), bev=.02)] + [kutu(KOYU, (.02,.02,.16 if i%5 else .26), (.9+i*.11,-.06,1.1), bev=0) for i in range(36)], 'kumpas_s', KMP)
-KMS = birles([cene(-1), kutu(KOYU, (1.75,.3,.78), (.95,-.05,1.2), bev=.06), kutu(LCD, (1.05,.05,.42), (.78,-.2,1.27), bev=.02), yazi(LY, '6.0', .36, .02, (.72,-.235,1.15), 0), yazi(LY, 'mm', .15, .02, (1.16,-.235,1.15), 0), kutu(TUR, (.16,.05,.16), (1.55,-.2,1.3), bev=.03)], 'kumpas_h', KMP)
+KMS = birles([cene(-1), kutu(KOYU, (1.75,.3,.78), (.95,-.05,1.2), bev=.06), kutu(LCD, (1.05,.05,.42), (.78,-.2,1.27), bev=.02), yazi(LY, 'mm', .15, .02, (1.16,-.235,1.15), 0), kutu(TUR, (.16,.05,.16), (1.55,-.2,1.3), bev=.03)], 'kumpas_h', KMP)
+SAY = [yazi(LY, q, .36, .02, (.68,-.235,1.15), 0) for q in ('21.4','15.8','10.7','7.2','6.0')]
+for o in SAY: o.parent = KMP
 EL_K = bos('el_kumpas', KMP); o = el('ek', KN, TEN, 'tut'); o.parent = EL_K; o.location = (2.0,-.35,.95); o.scale = (.85,)*3
 
 # ---------- YAZICI
@@ -221,6 +223,7 @@ YOL = dict(oda=[(0,.1,0,6.6,24,-9,9,60),(5,0,0,5.6,19.5,-2,7,60)],
            yuz=[(0,-3.1,1.5,6.2,8.8,12,3,3.2),(3.1,-3.35,1.5,6.35,7.5,6,2,3.2)],
            dans=[(0,.6,-4,5.2,21.5,8,8,60),(2.2,0,-4,5.4,19,3,7,60),(5.6,0,-4,5.7,19,-4,7,60),(8.2,.5,-2,7.4,20.5,0,4,60)])
 
+DV = np.linspace(0, 6.4, 400); DH = np.array([ys(x/.9)*ys((6.4-x)/1.5)*(1+1.7*math.exp(-((x-4.3)/.6)**2)) for x in DV]).cumsum(); DH = (DH-DH[0])/(DH[-1]-DH[0])   # dans dönüşü: sırtın göründüğü an hızlı geçer
 def otur(P, kok, u=0.):
     A = P[0]; A.location = kok.location + Vector((0,0,1.15)); p = Vector((0,-.35,0)); p.rotate(Euler((0,0,kok.rotation_euler.z))); A.location += p; A.rotation_euler = (.0,0,kok.rotation_euler.z); A.location.z += .02*math.sin(u*1.7)
 def goster(*L):
@@ -248,7 +251,9 @@ def durum(i):
         if u > 3.7: gorunur(EL_P, False)
     elif ad == 'olcu':
         goster(KMP, HOL, DGM); a = ys(u/.8)-ys((u-1.95)/.6); ka = ys((u-.75)/.45); KMP.location = (DX+4.6*(1-a), DY-.32-.5*(1-a), DZ+2.0*(1-a)); g_ = .17+.55*(1-ka); KMP.children  # çeneler mili sıkar
-        bpy.data.objects['kumpas_s'].location.x = -g_; KMS.location.x = g_; EL_K.location.x = g_
+        bpy.data.objects['kumpas_s'].location.x = -g_; KMS.location.x = g_; sn = min(4, int(ka*4.4)) if ka < .97 else 4
+        for q, o in enumerate(SAY): o.location.x = g_; o.hide_render = q != sn or u > 2.6
+        EL_K.location.x = g_
         if u > 2.6: gorunur(KMP, False)
         z0 = 3.55; s = 1.55; p = ys((u-2.0)/1.2); h = ys((u-3.4)/1.0); r = (.95+.05*math.sin(u*2), .0, u*1.3); merk = Vector((.5,-4,z0+.45))
         dugme_yer(HOL, merk, r, s); dugme_yer(DGM, merk, r, s); kG['holo'] = z0-1+2.6*p if p < 1 else 999; kG['dugme'] = z0-1+2.6*h if h < 1 else 999
@@ -280,7 +285,7 @@ def durum(i):
         d = cl((u-1.0)/1.9); DAM.hide_render = u < .9; x = .66+.1*d; z = -.12-.62*d; DAM.location = (x, -math.sqrt(max(0,1.5**2-x*x-(z/.97)**2))*.95-.06-.03*(d < .5), z); s_ = ys((u-.9)/.3); DAM.scale = (s_,)*3
     else:
         mod('altin'); goster(DEDE[0], DENIZ[0], DGM); dugme_tak(.95); CAME.default_value = 1.5; YZIE.default_value = 1.6; yuz(DEDE, 'mutlu', 'gul'); yuz(DENIZ, 'mutlu' if u > 1.9 or (u % 1.7) < .1 else 'acik', 'gul')
-        k = ys((u-1.0)/.9); v = max(0, u-1.9); a = -.32-2*math.pi*(.35*cl(v/6.1)+.65*ys(v/6.1)); m = (0,-5.2,.12)
+        k = ys((u-1.0)/.9); v = max(0, u-1.9); a = -.32-2*math.pi*float(np.interp(v, DV, DH)); m = (0,-5.2,.12)
         dans_poz(DEDE, DENIZ, m, a, u, 3.0, .3)
         if k < 1:                                   # dede elini uzatır, Deniz sekerek gelir
             A, B, K, Y = DENIZ; son_ = A.location.copy(); bas_ = Vector((4.9,-6.0,.12)); A.location = bas_.lerp(son_, k); A.location.z += .55*abs(math.sin(k*math.pi*2)); e = ys(u/.7)

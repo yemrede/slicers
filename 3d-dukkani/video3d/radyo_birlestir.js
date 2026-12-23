@@ -22,9 +22,9 @@ const html = `<html><head><style>
 @font-face{font-family:Outfit;src:url(data:font/ttf;base64,${b64('outfit.ttf')});font-weight:100 900}
 *{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#111;font-family:Inter;color:#FFF8EC}
 #bg{position:absolute;inset:0;width:1080px;height:1920px}
-.g{position:absolute;left:0;right:0;bottom:0;height:980px;background:linear-gradient(0deg,rgba(18,12,10,.86),rgba(18,12,10,.66) 48%,rgba(18,12,10,0))}
-.s{position:absolute;left:60px;right:60px;bottom:440px;text-align:center}.s h1{font:700 74px/1.14 Outfit;letter-spacing:-1.5px;text-shadow:0 4px 30px rgba(0,0,0,.45)}.s h1 em{font-style:normal;color:#FF9A5C}
-.k h1{font-size:100px;line-height:1.08;letter-spacing:-2.6px}.s p{font-size:42px;line-height:1.35;margin-top:24px;color:#FFEBD2;text-shadow:0 2px 16px rgba(0,0,0,.6)}
+.g{position:absolute;left:0;right:0;bottom:0;height:980px;background:linear-gradient(0deg,rgba(18,12,10,.66),rgba(18,12,10,.5) 45%,rgba(18,12,10,0))}
+.s{position:absolute;left:60px;right:60px;bottom:400px;text-align:center}.s h1{font:700 74px/1.14 Outfit;letter-spacing:-1.5px;text-shadow:0 4px 30px rgba(0,0,0,.45)}.s h1 em{font-style:normal;color:#FF9A5C}
+.k{bottom:340px}.k h1{font-size:100px;line-height:1.08;letter-spacing:-2.6px}.s p{font-size:42px;line-height:1.35;margin-top:24px;color:#FFEBD2;text-shadow:0 2px 16px rgba(0,0,0,.6)}
 .d{color:#2E2D2B}.d h1{text-shadow:none}.d h1 em{color:#E4571A}
 .kart{top:1390px;right:auto;background:#FFF8EC;border-radius:36px;padding:30px 44px 36px;box-shadow:0 14px 50px rgba(0,0,0,.25)}
 .no{display:inline-flex;align-items:center;height:62px;padding:0 26px;border-radius:31px;background:${O};color:#fff;font:700 34px Outfit;margin-bottom:22px}
@@ -34,7 +34,7 @@ const html = `<html><head><style>
 #out .c{font:600 42px Outfit;color:#D9D6CE}#out .l{display:flex;align-items:center;gap:26px;font:700 32px 'JetBrains Mono';color:${O};letter-spacing:2px}#out .l img{height:120px}
 </style></head><body><img id="bg"><div class="g" id="g1"></div>
 ${S.map((s, i) => `<div class="s ${s.k ? 'k' : ''} ${s.s ? 'd' : ''} ${s.kart ? 'kart' : ''}" id="s${i}">${s.no ? `<div class="no">${s.no}</div>` : ''}<h1>${s.h}</h1>${s.p ? `<p>${s.p}</p>` : ''}</div>`).join('')}
-<div id="out"><div class="iz"><div><img src="data:image/jpeg;base64,${(f => fs.existsSync(f) ? fs.readFileSync(f).toString('base64') : '')(path.join(KARE, '00591.jpg'))}"></div></div><h2>Sen hangi eşyayı<br><b>yeniden çalıştırmak</b><br>isterdin?</h2><div class="c">Yorumlara yaz, birlikte tamir edelim</div><div class="l"><img src="data:image/png;base64,${b64('logo-acik.png')}">@3DUKKANI</div></div>
+<div id="out"><div class="iz"><div><img src="data:image/jpeg;base64,${(f => fs.existsSync(f) ? fs.readFileSync(f).toString('base64') : '')(path.join(KARE, '00591.jpg'))}"></div></div><h2>Sen hangi eşyayı<br><b>yeniden çalıştırmak</b><br>isterdin?</h2><div class="c">Yorumlara yaz</div><div class="l"><img src="data:image/png;base64,${b64('logo-acik.png')}">@3DUKKANI</div></div>
 <script>const S=${JSON.stringify(S)},cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3);
 window.ciz=t=>{S.forEach((s,i)=>{const g=s.k?1:eo((t-s.a)/.45),c=1-cl((t-s.b)/.2),e=document.getElementById('s'+i);e.style.opacity=t<s.a&&!s.k?0:g*c;e.style.transform='translateY('+(1-g)*40+'px)'});
 document.getElementById('g1').style.opacity=Math.max(...S.map(s=>(s.k?1:cl((t-s.a+.3)/.4))*(1-cl((t-s.b)/.5))));

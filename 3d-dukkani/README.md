@@ -59,3 +59,5 @@ plan.json'da `ozel: true` olan Reels'lerin videosu hazırdır ve `kart` alanı y
 
 Yılbaşı hediye filmi (`video3d/yilbasi.py`): kullanıcının özel isteğiyle yapılmış hikâye videosudur, "baskı fikri yok" kuralının tek istisnasıdır.
 Doku klasörü: `cizim.png` (`cizim.html` ekran görüntüsü, 900×1100), `outfit800.ttf` (`fonttools varLib.instancer marka/outfit.ttf wght=800 --remove-overlaps`, `skia-pathops` gerekir), `aile.png` (`yilbasi.py <doku> aile`). Sonra `yilbasi.py <doku> <kareler>` (yaklaşık 2 saat 15 dk; yarıda kalırsa aynı komut kaldığı yerden sürer), `yilbasi_muzik.py marka/muzik-yilbasi.wav`, `yilbasi_ses.py` (kadın anlatım + müzik, `marka/ses-yilbasi.wav`), `yilbasi_birlestir.js <kareler> <çıktı.mp4>`.
+
+Dedemin Radyosu filmi (`video3d/radyo.py`, 46 sn): "yedek parça bas" temalı duygusal hikâye. Doku klasörü: `outfit800.ttf`, `foto.png` (`radyo.py <doku> foto`). Sonra `radyo.py <doku> <kareler>` (yarıda kalırsa aynı komut sürer), `radyo_ses.py` (müzik + efekt + `marka/anlatim-radyo.mp3` -> `marka/ses-radyo.wav`), `radyo_birlestir.js <kareler> <çıktı.mp4>`. Ortak Blender yardımcıları `ortak.py` içindedir; yeni filmler oradan başlasın.
