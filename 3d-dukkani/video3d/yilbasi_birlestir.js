@@ -11,7 +11,7 @@ const S = [
   { a: 10.8, b: 15.3, no: 2, h: 'Adıyla yanan<br><em>gece lambası</em>', p: 'Harfler beyaz filament, içinde LED ışık.' },
   { a: 15.8, b: 20.3, no: 3, h: 'Kıpır kıpır<br><em>ejderha</em>', p: 'Tek parça basılır. Eklemleri montajsız oynar.' },
   { a: 20.8, b: 23.0, no: 4, h: 'Sıradan bir<br>beyaz <em>levha</em>…' },
-  { a: 23.3, b: 25.85, no: 4, h: 'Işığı yakınca<br><em>ailesi</em> beliriyor', p: 'Litofan: kalın katman koyu, ince katman aydınlık.' },
+  { a: 23.3, b: 25.85, no: 4, h: 'Işığı yakınca<br><em>ailesi</em> beliriyor', p: 'Litofan: kalın yer koyu, ince yer aydınlık.' },
   { a: 26.3, b: 28.6, s: 1, kart: 1, h: 'Ve yılbaşı<br><em>sabahı…</em>' },
   { a: 29.6, b: 33.9, s: 1, h: 'En güzel hediye,<br><em>ona özel</em> olandı.' },
 ];
