@@ -226,7 +226,7 @@ YD = 11
 kutu(AH, (80,40,1), (0,-9,-.5), bev=.15).parent = ODA
 kutu(DUV, (90,.5,60), (0,YD+.3,20), bev=0).parent = ODA
 def pencere(ata, cx, cz, w, h, y, gok):
-    p = [kutu(CER, (w+1,.8,.6), (cx,y,cz-h/2-.2)), kutu(CER, (w+1,.8,.6), (cx,y,cz+h/2+.2)), kutu(CER, (.6,.8,h+.6), (cx-w/2-.2,y,cz)), kutu(CER, (.6,.8,h+.6), (cx+w/2+.2,y,cz)), kutu(CER, (.26,.5,h), (cx,y,cz), bev=.05), kutu(CER, (w,.5,.26), (cx,y,cz), bev=.05), kutu(CER, (w+2,1.5,.35), (cx,y-.4,cz-h/2-.65))]
+    p = [kutu(CER, (w+1,.8,.6), (cx,y,cz-h/2-.2)), kutu(CER, (w+1,.8,.6), (cx,y,cz+h/2+.2)), kutu(CER, (.6,.7,h+.3), (cx-w/2-.2,y,cz)), kutu(CER, (.6,.7,h+.3), (cx+w/2+.2,y,cz)), kutu(CER, (.26,.5,h), (cx,y,cz), bev=.05), kutu(CER, (w,.42,.24), (cx,y,cz), bev=.05), kutu(CER, (w+2,1.5,.35), (cx,y-.4,cz-h/2-.65))]
     p.append(kure(BEYAZ, 1, (cx,y-.3,cz-h/2-.42), (w/2*.95,.55,.4)))
     birles(p, 'pencere', ata); bpy.ops.mesh.primitive_plane_add(size=1, location=(cx,y-.02,cz), rotation=(math.pi/2,0,0)); bpy.context.object.scale = (w,h,1); g = son(gok, False); g.parent = ata
 def gok_mat(ad, ust, alt, guc):

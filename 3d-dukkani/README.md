@@ -56,3 +56,6 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
     NODE_PATH=$(npm root -g) node 3d-dukkani/video3d/birlestir.js <kare_klasörü> 3d-dukkani/videolar/<tarih>.mp4
 
 plan.json'da `ozel: true` olan Reels'lerin videosu hazırdır ve `kart` alanı yoktur; `video.js` bunları atlar, videoyu silme ya da yeniden üretme.
+
+Yılbaşı hediye filmi (`video3d/yilbasi.py`): kullanıcının özel isteğiyle yapılmış hikâye videosudur, "baskı fikri yok" kuralının tek istisnasıdır.
+Doku klasörü: `cizim.png` (`cizim.html` ekran görüntüsü, 900×1100), `outfit800.ttf` (`fonttools varLib.instancer marka/outfit.ttf wght=800 --remove-overlaps`, `skia-pathops` gerekir), `aile.png` (`yilbasi.py <doku> aile`). Sonra `yilbasi.py <doku> <kareler>` (yaklaşık 2 saat 15 dk; yarıda kalırsa aynı komut kaldığı yerden sürer), `yilbasi_muzik.py marka/muzik-yilbasi.wav`, `yilbasi_birlestir.js <kareler> <çıktı.mp4>`.
