@@ -147,9 +147,12 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Chapter 4 Bitmeden Bunları Al! (Nil) | PLANLANDI 21 Ara 19:00 — TT post 7eaeab31 (pub 5956526a), IG post bd454f47 (pub a4e2c23b, AI etiketli) — neon kapaklı; YT YÜKLENDİ 19:00'a zamanlı: https://www.youtube.com/watch?v=g78sDWZIGlI |
 | Plajdaki Influencer Ashely (Nil) | PLANLANDI 21 Ara 14:00 — TT post 06c1b139 (pub 2fe335ba), IG post bf5d4f9a (pub d282856d, AI etiketli) — neon kapaklı; YT YÜKLENDİ 14:00'e zamanlı: https://www.youtube.com/watch?v=ytn520uaLCY |
 | Ch4 Yatay Bölüm 1 – Bitmeden Bunları Al! (Nil, yatay) | PLANLANDI 21 Ara 20:00 — YT YÜKLENDİ (herkese açık 20:00, neon kapak): https://www.youtube.com/watch?v=kKztioIG3Y8 |
-| Felipe'yi Öldürme! 20.000$ mı Impaler mı (Nil, v2 kuralları) | PLANLANDI 22 Ara 13:00 — TT post 9975dc44 (pub 72578468), IG post 8170e1cf (pub 792b998c, AI) kapaklı; YT taslak fd72a776 (kapak fa8f69a3) 22 Ara 11:05'te zamanlanacak (görev trig_018NbfiFtEDT5rzHVf53nC7R) |
-| Bebek Tomas (Nil, mod) | PLANLANDI 22 Ara 16:00 — TT post 594d1f70 (pub 78cada60), IG post fe03d06f (pub 29af4e86, AI) kapaklı; YT taslak 2a5ec200 (kapak 18d3e260) aynı görevle |
-| Bölüm 4: Yanlış Seçersen 3 Ödül (Nil, v2) | PLANLANDI 23 Ara 13:00 — TT post 20d4466f (pub ad91e41b), IG post 7a3f55fe (pub 37764a21, AI) kapaklı; YT taslak ba450a88 (kapak 33933363) aynı görevle |
-| tercih1_mattia | PLANLANDI 21 Ara 13:00 — YT CRIXpenjX2Y, TT post 01aa6dcd, IG post 5c18a256 |
+| Felipe'yi Öldürme! 20.000$ mı Impaler mı (Nil, v2 kuralları) | YAYINDA 22 Ara 13:00 — TT 7722066223520812289, IG DhPykGmB-bN (AI etiketli); YT YAYINLANMADI: taslak fd72a776, planlanan saat kaçtı (oturum kesildi), yeni saat onayı bekleniyor |
+| Bebek Tomas (Nil, mod) | YAYINDA 22 Ara 16:00 — TT 7722112783545863476, IG DhQHOG4NsyC (AI etiketli); YT YAYINLANMADI: taslak 2a5ec200, planlanan saat kaçtı (oturum kesildi), yeni saat onayı bekleniyor |
+| Bölüm 4: Yanlış Seçersen 3 Ödül (Nil, v2) | YAYINDA 23 Ara 13:00 — TT 7722437238948220181, IG DhSXU2vi1vT (AI etiketli); YT YAYINLANMADI: taslak ba450a88, planlanan saat kaçtı (oturum kesildi), yeni saat onayı bekleniyor |
+| tercih1_mattia | İPTAL — TT/IG zamanlaması iptal, YT CRIXpenjX2Y özel; yedekte |
 
 | 21 Ara (şimdi) | Çekiliş: GTA VI Joystick Stant | TikTok foto (post 24a3eb4d, pub f6c748af) — YAYINDA: https://www.tiktok.com/@artozlab/photo/7721811294499884340 · son katılım 31 Ara 23:59, duyuru 1 Oca |
+
+
+**İzlenme analizi (23 Ara, medyan 1–7 / 8–14 / 15–21 Ara):** TT 640 / 1068 / 898 · YT Shorts 644 / 997 / 1116 · IG 3141 / 1581 / 306. Düşüş sadece IG'de, 14 Ara'dan itibaren. TT'de günlük paylaşım sayısının (1–4) medyana belirgin etkisi yok.
