@@ -158,3 +158,5 @@ pip3 install yt-dlp faster-whisper edge-tts
 **İzlenme analizi (23 Ara, medyan 1–7 / 8–14 / 15–21 Ara):** TT 640 / 1068 / 898 · YT Shorts 644 / 997 / 1116 · IG 3141 / 1581 / 306. Düşüş sadece IG'de, 14 Ara'dan itibaren. TT'de günlük paylaşım sayısının (1–4) medyana belirgin etkisi yok.
 
 **IG testi (kullanıcı onayladı, 24–30 Ara):** Instagram günde 1 video, sadece rehber türü, 13:00. TT ve YT günde 1–2 video. 31 Ara'da 15–21 Ara medyanıyla (IG 306) karşılaştır.
+
+| 3D animasyon örneği (Felipe, 10 sn) | animasyon3d/ornek_felipe_3d.mp4 — Blender/Cycles, özgün karakterler, mevcut Nil sesi | ONAY BEKLİYOR, paylaşılmadı. Beğenilirse akış gerçek görüntü yerine 3D animasyona geçecek |
