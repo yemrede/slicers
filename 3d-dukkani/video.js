@@ -129,7 +129,7 @@ async function render(g) {
 (async () => {
   const plan = JSON.parse(fs.readFileSync(path.join(DIR, 'plan.json'), 'utf8'));
   const only = process.argv[2];
-  for (const g of plan.gonderiler.filter(g => g.tur === 'reels' && (!only || g.tarih === only))) {
+  for (const g of plan.gonderiler.filter(g => g.tur === 'reels' && !g.ozel && (!only || g.tarih === only))) {
     g.kapak_ms = await render(g);
   }
   fs.writeFileSync(path.join(DIR, 'plan.json'), JSON.stringify(plan, null, 2) + '\n');

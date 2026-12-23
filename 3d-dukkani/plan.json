@@ -521,6 +521,16 @@
       },
       "aciklama": "3D baskını kaça satmalısın? 💸\n\n3 yöntem:\n⚖️ Gram başı: basit ama hafif ve uzun baskılarda zarar ettirir\n⏱️ Saat başı: adil ama müşteriye anlatması zor\n📦 Adet başı: maliyet + emek + kâr, seri üretimde en kârlısı\n\nKısa kural: Fiyat = maliyet × 2,5–3\n\n📌 Kaydet, ilk siparişinde lazım olacak.\nSen hangi yöntemi kullanıyorsun? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #elyapımı #küçükişletme #girişimcilik",
       "kapak_ms": 11850
+    },
+    {
+      "tarih": "2027-01-05",
+      "tur": "reels",
+      "konu": "Nozulun içinde ne oluyor? (3B kesit animasyonu)",
+      "onay": false,
+      "paylasildi": false,
+      "ozel": true,
+      "aciklama": "Nozulun içinde ne oluyor? 👀 3D baskıyı ilk kez içeriden izle.\n\n1️⃣ Dişliler 1,75 mm'lik filamenti aşağı iter\n2️⃣ Soğuk bölgede filament katı kalır; ısı yukarı kaçarsa nozul tıkanır\n3️⃣ Isıtıcı blok PLA'yı 200–220°C'de eritir\n4️⃣ 0,4 mm'lik delikten çıkar: 1 mm filament ≈ 19 mm ip olur\n5️⃣ Sıcak çizgi alt katmana kaynaşır, parça sağlamlaşır\n\n📌 Kaydet, baskı arızası ararken lazım olacak.\nEn çok hangi adımda sorun yaşıyorsun? 1, 2, 3, 4 ya da 5 yaz 👇\n\n#3DDükkanı #3dbaskı #3dprinting #3dyazıcı #hotend #nozul #nasılçalışır",
+      "kapak_ms": 1500
     }
   ]
 }

@@ -46,3 +46,12 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
 4. `uret.js` ve `video.js` ile dosyaları üret, görsellere ve videolardan alınan karelere bakıp taşma veya bozuk karakter olmadığını kontrol et.
 5. Commit et, push et, kullanıcıya görselleri ve videoları gönder, her günün tarihini, türünü, konusunu ve açıklamasını yaz, onay iste.
 6. Kullanıcı onaylarsa ilgili gönderilerde `onay: true` yap, commit et, push et. Değişiklik isterse düzeltip yeniden sor.
+
+## 3B animasyon (video3d/)
+
+`video3d/sahne.py` nozul kesitini Blender/Cycles ile render eder (`pip install bpy`, Python 3.13; işlemcide yaklaşık 45-60 dk), `video3d/birlestir.js` üstüne metinleri, işaretleri, müziği ve kapanışı bindirir:
+
+    python 3d-dukkani/video3d/sahne.py <kare_klasörü>
+    NODE_PATH=$(npm root -g) node 3d-dukkani/video3d/birlestir.js <kare_klasörü> 3d-dukkani/videolar/<tarih>.mp4
+
+plan.json'da `ozel: true` olan Reels'lerin videosu hazırdır ve `kart` alanı yoktur; `video.js` bunları atlar, videoyu silme ya da yeniden üretme.
