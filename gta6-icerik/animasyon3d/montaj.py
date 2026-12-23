@@ -1,11 +1,11 @@
 """Kareler + Nil sesi + sentez muzik/efekt + altyazi + logo -> mp4.
-Kullanim: python montaj.py <kare_dizini> <cikti.mp4> [--jl] [--taslak]"""
+Kullanim: python montaj.py <kare_dizini> <cikti.mp4> [--jl|--ikili] [--taslak]"""
 import sys, os, json, subprocess, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, '..')
 FR, OUT = sys.argv[1], sys.argv[2]; FPS = 24; N = 240; W, HT = 1080, 1920; SR = 48000; D = 10.
-TMP = OUT + '.wav'; JL = '--jl' in sys.argv; SES, SON = ('bitirince', 7.72) if JL else ('felipe', 8.18)
+TMP = OUT + '.wav'; IK = '--ikili' in sys.argv; JL = IK or '--jl' in sys.argv; SES, SON = ('bitirince', 7.72) if JL else ('felipe', 8.18)
 # ---- ses ----
 n = int(SR * D); mix = np.zeros((n, 2)); rng = np.random.default_rng(1)
 def add(t, x, g=1., pan=0.):
@@ -61,7 +61,17 @@ def fx_jl():
     add(7.8, lp(hp(noise(2.2), 700), 5200) * (.6 + .4 * np.sin(2 * np.pi * 1.66 * t)) * np.minimum(1, t * 6), .13)
     add(7.8, lp(np.sign(np.sin(2 * np.pi * np.cumsum(900 + 330 * np.sin(2 * np.pi * 1.5 * t)) / SR)), 2400) * np.minimum(1, t * 3), .055, .35)   # siren
     add(7.8, lp(noise(2.2), 240) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 11 * t))), .32, .4)
-fx_jl() if JL else fx_felipe()
+def fx_ikili():
+    for t in (1.86, 2.84, 5.48, 7.80): add(max(0, t - .16), whoosh(.36), .22)
+    for i in range(3): add(.30 + i * .604, lp(noise(.06), 900) * np.exp(-T(.06) * 70), .45)                              # adim
+    t = T(.35); add(1.92, np.sin(2 * np.pi * (52 * t + 6 * (1 - np.exp(-t * 20)))) * np.exp(-t * 8), .55)                 # durdurma vurusu
+    add(4.42, bell((1568, 2349), .4, 9), .30); add(4.50, bell((2093, 3136), .5, 8), .26); add(4.95, bell((3136, 4699), .3, 14), .18)   # 5 + goz kirpma
+    add(6.12, bell((2093, 3136), .09, 25), .32); add(6.20, bell((2637, 3951, 5274), .9, 5), .36)                           # kasa
+    for i in range(14): add(5.55 + i * .15, hp(noise(.07), 3000) * np.sin(np.pi * T(.07) / .07), .07, (-1) ** i * .5)      # banknot
+    for t0 in (8.30, 8.54):
+        t = T(.17); add(t0, lp(sum(np.sign(np.sin(2 * np.pi * f * t)) for f in (415, 523)), 2600) * np.minimum(1, (.17 - t) * 40), .10)      # korna
+    t = T(2.2); add(7.8, lp(2 * ((np.cumsum(95 + 40 * t) / SR) % 1) - 1, 520) * np.minimum(1, t * 6), .20)                # motor
+fx_ikili() if IK else fx_jl() if JL else fx_felipe()
 raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', os.path.join(R, f'referans_paketi/{SES}/ses_nil_raw.mp3'), '-t', str(SON), '-af', f'afade=t=out:st={SON - .08}:d=0.08', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
 vo = np.frombuffer(raw, np.float32).astype(float); vo = vo / np.abs(vo).max() * .92
 env = lp(np.abs(np.pad(vo, (0, max(0, n - len(vo))))[:n]), 6); duck = 1 - .55 * np.clip(env / .10, 0, 1)
@@ -100,6 +110,6 @@ p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-
 for i in range(N):
     im = Image.open(os.path.join(FR, f'{i - i % 2 if "--taslak" in sys.argv else i:04d}.png')).convert('RGB').resize((W, HT), Image.LANCZOS)
     if '--taslak' not in sys.argv: im = im.filter(ImageFilter.UnsharpMask(1.6, 55, 2))
-    if JL: im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.38)).enhance(1.10)
+    if JL: im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.18 if IK else 1.38)).enhance(1.06 if IK else 1.10)
     im = im.convert('RGBA'); caption(im, i / FPS); im.alpha_composite(logo, ((W - logo.width) // 2, 1700)); p.stdin.write(im.convert('RGB').tobytes())
 p.stdin.close(); assert p.wait() == 0; os.remove(TMP); print('TAMAM', OUT)

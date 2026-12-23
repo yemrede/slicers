@@ -161,3 +161,4 @@ pip3 install yt-dlp faster-whisper edge-tts
 
 | 3D animasyon örneği (Felipe, 10 sn) | animasyon3d/ornek_felipe_3d.mp4 — Blender/Cycles, özgün karakterler, mevcut Nil sesi | ONAY BEKLİYOR, paylaşılmadı. Beğenilirse akış gerçek görüntü yerine 3D animasyona geçecek |
 | 3D Jason & Lucia örneği (10 sn) | animasyon3d/ornek_jason_lucia_3d.mp4 — MakeHuman CC0 modeller, bitirince Nil sesi | ONAY BEKLİYOR, paylaşılmadı. Kullanıcı bu tarzda 1-2 deneme videosu istiyor; izlenme/etkileşim ölçülecek |
+| 3D Kaan & Mira örneği (10 sn) | animasyon3d/sahne_ikili.py — Felipe örneğinin tarzında ÖZGÜN ikili (Jason/Lucia modellenmiyor, telif) | Render ediliyor, ONAY BEKLİYOR |
