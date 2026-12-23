@@ -20,7 +20,8 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
 - Kart türleri: Ayar kartı (sorun + 3-5 ayar), Rehber (filament, dolgu, nozul gibi bilgi kartları), Dükkân hesabı (satış/maliyet).
 - **Baskı fikri / ürün önerisi içeriği yok.** Elimizde orijinal ürün görseli olmadığı için "şunu bas" tarzı fikir ve hediye listeleri paylaşılmaz; içerik teknik bilgi ve rehber odaklıdır.
 - Her ayar değeri doğru ve dilimleyicide bulunabilir olmalı; menü yolunu `not` alanına yaz.
-- Açıklamalar Türkçe, sonunda "Kaydet" çağrısı, bir soru ve `#3DDükkanı` etiketi.
+- Açıklamalar Türkçe; konunun aranacak adı ilk cümlede geçer, sonunda "Kaydet" çağrısı ve bir soru olur.
+- **En fazla 5 hashtag** (Instagram sınırı): `#3dbaskı #3dyazıcı #3dprinting` + konuya özel 2 etiket.
 
 ## Günlük paylaşım (her gün ~12:25, Türkiye saati, günde tek gönderi)
 

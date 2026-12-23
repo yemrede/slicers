@@ -77,39 +77,13 @@
     },
     {
       "tarih": "2026-12-24",
-      "tur": "gorsel",
-      "konu": "Ayar Kartı #07: Üst yüzeyde delikler",
+      "tur": "reels",
+      "konu": "Nozulun içinde ne oluyor? (3B kesit animasyonu)",
       "onay": true,
       "paylasildi": false,
-      "kart": {
-        "etiket": "Ayar kartı · #07",
-        "baslik": "Üst yüzeyde<br><em>delikler</em> mi var?",
-        "alt": "Buna <b>pillowing</b> denir. Üst katmanlar, altındaki seyrek dolgunun üstünde köprü kuramayınca oluşur.",
-        "satirlar": [
-          {
-            "ad": "Üst katman sayısı",
-            "deger": "4–6",
-            "aciklama": "Ya da üst kabuk kalınlığı en az 0,8–1 mm."
-          },
-          {
-            "ad": "Dolgu oranı",
-            "deger": "%15 ve üstü",
-            "aciklama": "Çok seyrek dolgu, üst katmanın altını boş bırakır."
-          },
-          {
-            "ad": "Üst yüzey fanı",
-            "deger": "%100",
-            "aciklama": "PLA'da köprüler hızlı soğursa sarkmaz."
-          },
-          {
-            "ad": "Ütüleme (Ironing)",
-            "deger": "Üst yüzey",
-            "aciklama": "Nozul son katmanın üstünden geçip yüzeyi pürüzsüzleştirir."
-          }
-        ],
-        "not": "Bambu Studio / OrcaSlicer: Güç → Üst kabuk katmanları &nbsp;·&nbsp; Kalite → Ütüleme"
-      },
-      "aciklama": "Baskının üst yüzeyinde delikler ya da kabarcıklar mı var? 🕳️ Buna pillowing deniyor.\n\n4 ayarla çöz:\n1️⃣ Üst katman sayısını 4–6 yap\n2️⃣ Dolguyu %15'in altına düşürme\n3️⃣ Üst yüzeyde fanı %100 çalıştır (PLA)\n4️⃣ Pürüzsüz yüzey için ütülemeyi (ironing) aç\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nÜtülemeyi hiç denedin mi? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları"
+      "ozel": true,
+      "aciklama": "3D yazıcının nozulunun içinde ne oluyor? 👀 3D baskıyı bir de içeriden izle.\n\n1️⃣ Dişliler 1,75 mm'lik filamenti aşağı iter\n2️⃣ Soğutucu bölgede filament katı kalır. Isı yukarı kaçarsa (heat creep) filament erken yumuşar ve nozul tıkanır\n3️⃣ Isıtıcı blok PLA'yı 200–220°C'de eritir\n4️⃣ Plastik 0,4 mm'lik delikten çıkar: 1 mm filament ≈ 19 mm ip olur\n5️⃣ Sıcak çizgi alttaki katmana kaynaşır, parçayı sağlam yapan budur\n\n🔧 Baskı ortasında sık sık tıkanıyorsa önce hotend fanına bak. PLA basarken kapalı kabinin kapağını aralamak da işe yarar.\n\n📌 Kaydet, baskı arızası ararken lazım olacak.\nSen en çok hangi adımda sorun yaşıyorsun? 1, 2, 3, 4 ya da 5 yaz 👇\n\n#3dbaskı #3dyazıcı #3dprinting #nozul #hotend",
+      "kapak_ms": 1500
     },
     {
       "tarih": "2026-12-25",
@@ -150,7 +124,7 @@
         ],
         "not": "Bambu Studio / OrcaSlicer: Filament → Soğutma &nbsp;·&nbsp; Yazıcı → İlk katman hızı"
       },
-      "aciklama": "İlk katman tutmuyorsa baskı daha başlamadan bitmiştir. 😩\n\nSırayla kontrol et:\n1️⃣ Z offset: filament hafif ezilmeli\n2️⃣ Tablayı IPA ile temizle\n3️⃣ Tabla sıcaklığı: PLA 55–60°C, PETG 70–80°C\n4️⃣ İlk katman hızı 20–30 mm/s\n5️⃣ İlk 2–3 katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSenin tablan hangisi: PEI, cam, texture? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları",
+      "aciklama": "İlk katman tutmuyorsa baskı daha başlamadan bitmiştir. 😩\n\nSırayla kontrol et:\n1️⃣ Z offset: filament hafif ezilmeli\n2️⃣ Tablayı IPA ile temizle\n3️⃣ Tabla sıcaklığı: PLA 55–60°C, PETG 70–80°C\n4️⃣ İlk katman hızı 20–30 mm/s\n5️⃣ İlk 2–3 katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSenin tablan hangisi: PEI, cam, texture? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #ilkkatman #bambulab",
       "kapak_ms": 14650
     },
     {
@@ -188,7 +162,7 @@
         ],
         "not": "Şeffaf (translucent) PLA ya da PETG kullan. İçine yalnızca LED mum koy: PLA 60°C civarında yumuşar."
       },
-      "aciklama": "Şeffaf filament aldın ama baskı süt gibi bulanık mı çıktı? 🌟\n\nSebep: katmanların arasında kalan minik hava boşlukları ışığı dağıtıyor. 4 ayarla düzelir:\n1️⃣ Nozul sıcaklığını 10–15°C artır\n2️⃣ Dolguyu %100 ve hizalı yap\n3️⃣ Hızı yarıya indir\n4️⃣ Soğutma fanını %20–40'a düşür\n\n⚠️ İçine sadece LED mum koy, PLA sıcakta yumuşar.\n\n📌 Kaydet, yılbaşı yıldızın ışıl ışıl olsun.\n\n#3DDükkanı #3dbaskı #3dprinting #yılbaşı #3dbaskıipuçları #maker"
+      "aciklama": "Şeffaf filament aldın ama baskı süt gibi bulanık mı çıktı? 🌟\n\nSebep: katmanların arasında kalan minik hava boşlukları ışığı dağıtıyor. 4 ayarla düzelir:\n1️⃣ Nozul sıcaklığını 10–15°C artır\n2️⃣ Dolguyu %100 ve hizalı yap\n3️⃣ Hızı yarıya indir\n4️⃣ Soğutma fanını %20–40'a düşür\n\n⚠️ İçine sadece LED mum koy, PLA sıcakta yumuşar.\n\n📌 Kaydet, yılbaşı yıldızın ışıl ışıl olsun.\n\n#3dbaskı #3dyazıcı #3dprinting #şeffaffilament #yılbaşı"
     },
     {
       "tarih": "2026-12-27",
@@ -224,7 +198,7 @@
         ],
         "ipucu": "Oran: dekor %10–15, fonksiyonel parça %20–40. Dayanım için dolgudan önce duvar sayısını artır."
       },
-      "aciklama": "Hangi dolgu desenini seçmelisin? 🧩\n\n⚡ Grid / Rectilinear: hızlı, günlük baskılar için\n🌀 Gyroid: her yöne sağlam\n🧊 Cubic: az malzemeyle dengeli dayanım\n⚡ Lightning: en hızlı, sadece dekor için\n\nOran: dekor %10–15, fonksiyonel parça %20–40.\nDayanım lazımsa önce duvar sayısını artır, sonra dolguyu.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen hangisini kullanıyorsun? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları",
+      "aciklama": "Hangi dolgu desenini seçmelisin? 🧩\n\n⚡ Grid / Rectilinear: hızlı, günlük baskılar için\n🌀 Gyroid: her yöne sağlam\n🧊 Cubic: az malzemeyle dengeli dayanım\n⚡ Lightning: en hızlı, sadece dekor için\n\nOran: dekor %10–15, fonksiyonel parça %20–40.\nDayanım lazımsa önce duvar sayısını artır, sonra dolguyu.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen hangisini kullanıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #gyroid #infill",
       "kapak_ms": 13950
     },
     {
@@ -261,7 +235,7 @@
         ],
         "not": "Bambu Studio / OrcaSlicer: Kalibrasyon → Akış oranı &nbsp;·&nbsp; Filament → Maks. hacimsel hız"
       },
-      "aciklama": "Katmanlarda boşluklar, kopuk ince çizgiler mi var? 🧵 Bu eksik ekstrüzyon.\n\nSırayla kontrol et:\n1️⃣ Nozul kısmen tıkalı olabilir: cold pull yap\n2️⃣ Akış oranını kalibre et\n3️⃣ Hacimsel akış limitini aşacak kadar hızlı basma\n4️⃣ Makaranın serbest döndüğünden emin ol\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende sebep hangisi çıktı? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları"
+      "aciklama": "Katmanlarda boşluklar, kopuk ince çizgiler mi var? 🧵 Bu eksik ekstrüzyon.\n\nSırayla kontrol et:\n1️⃣ Nozul kısmen tıkalı olabilir: cold pull yap\n2️⃣ Akış oranını kalibre et\n3️⃣ Hacimsel akış limitini aşacak kadar hızlı basma\n4️⃣ Makaranın serbest döndüğünden emin ol\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende sebep hangisi çıktı? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #underextrusion #nozul"
     },
     {
       "tarih": "2026-12-29",
@@ -297,7 +271,7 @@
         ],
         "not": "İpucu: Kalan ince ipleri saç kurutma makinesiyle birkaç saniye ısıtıp temizleyebilirsin."
       },
-      "aciklama": "Parçaların arasında örümcek ağı gibi iplikler mi var? 🕸️ Buna stringing deniyor.\n\n4 adımda çöz:\n1️⃣ Geri çekme: direct drive 0,5–1 mm, bowden 4–6 mm\n2️⃣ Geri çekme hızı 35–45 mm/s\n3️⃣ Nozul sıcaklığını 5–10°C düşür\n4️⃣ Filamenti kurut (PLA 45–50°C, 4–6 saat)\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende en çok ip çeken filament hangisi? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları",
+      "aciklama": "Parçaların arasında örümcek ağı gibi iplikler mi var? 🕸️ Buna stringing deniyor.\n\n4 adımda çöz:\n1️⃣ Geri çekme: direct drive 0,5–1 mm, bowden 4–6 mm\n2️⃣ Geri çekme hızı 35–45 mm/s\n3️⃣ Nozul sıcaklığını 5–10°C düşür\n4️⃣ Filamenti kurut (PLA 45–50°C, 4–6 saat)\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende en çok ip çeken filament hangisi? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #stringing #filament",
       "kapak_ms": 12550
     },
     {
@@ -334,7 +308,7 @@
         ],
         "ipucu": "Kural: Katman yüksekliği nozul çapının %75'ini geçmesin (0,4 mm nozulda en fazla 0,3 mm)."
       },
-      "aciklama": "Hangi nozul çapını kullanmalısın? 🔩\n\n🔹 0,2 mm: ince detay, minyatür, çok yavaş\n🔹 0,4 mm: standart, hız ve detay dengesi\n🔹 0,6 mm: hızlı ve daha sağlam parçalar\n🔹 0,8 mm: büyük parçalar ve vazo modu\n\nKural: katman yüksekliği nozul çapının %75'ini geçmesin.\n\n📌 Kaydet, nozul alırken lazım olacak.\nSenin yazıcında hangisi takılı? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları",
+      "aciklama": "Hangi nozul çapını kullanmalısın? 🔩\n\n🔹 0,2 mm: ince detay, minyatür, çok yavaş\n🔹 0,4 mm: standart, hız ve detay dengesi\n🔹 0,6 mm: hızlı ve daha sağlam parçalar\n🔹 0,8 mm: büyük parçalar ve vazo modu\n\nKural: katman yüksekliği nozul çapının %75'ini geçmesin.\n\n📌 Kaydet, nozul alırken lazım olacak.\nSenin yazıcında hangisi takılı? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #nozul #nozzle",
       "kapak_ms": 13950
     },
     {
@@ -372,7 +346,7 @@
         "ipucu": "<strong>Bonus:</strong> Çift nozul ya da AMS varsa destek arayüzünü <strong>PETG</strong> ile bas. PLA ile PETG birbirine iyi yapışmaz, destek kendiliğinden ayrılır.",
         "not": "Bambu Studio / OrcaSlicer: Destek sekmesi &nbsp;·&nbsp; Cura: Destek → Destek Üst Mesafesi / Destek Arayüzü"
       },
-      "aciklama": "Destekler modele kaynak yapmış gibi yapışıyorsa sorun yazıcında değil, ayarlarında. 🛠️\n\n4 ayarla desteği tek hamlede ayırabilirsin:\n1️⃣ Üst Z mesafesi: 0,2 mm\n2️⃣ Arayüz katmanı: 2–3\n3️⃣ Destek türü: Ağaç (Tree)\n4️⃣ XY mesafesi: 0,35 mm\n\n💡 Bonus: AMS ya da çift nozulun varsa arayüzü PETG ile bas, PLA'dan kendiliğinden ayrılır.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #cura #3dbaskıipuçları #maker"
+      "aciklama": "Destekler modele kaynak yapmış gibi yapışıyorsa sorun yazıcında değil, ayarlarında. 🛠️\n\n4 ayarla desteği tek hamlede ayırabilirsin:\n1️⃣ Üst Z mesafesi: 0,2 mm\n2️⃣ Arayüz katmanı: 2–3\n3️⃣ Destek türü: Ağaç (Tree)\n4️⃣ XY mesafesi: 0,35 mm\n\n💡 Bonus: AMS ya da çift nozulun varsa arayüzü PETG ile bas, PLA'dan kendiliğinden ayrılır.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\n\n#3dbaskı #3dyazıcı #3dprinting #orcaslicer #bambulab"
     },
     {
       "tarih": "2027-01-01",
@@ -407,7 +381,7 @@
           }
         ]
       },
-      "aciklama": "İyi yıllar! 🎉 Yılbaşında 3D yazıcı mı hediye geldi?\n\nİlk haftanın 5 altın kuralı:\n1️⃣ PLA ile başla\n2️⃣ Tablayı temiz tut (IPA)\n3️⃣ Filamenti kuru sakla\n4️⃣ İlk katmanı izle\n5️⃣ Önce hazır profillerle bas\n\n📌 Kaydet, yazıcısı yeni gelen birine gönder.\nİlk baskın ne olacak? 👇\n\n#3DDükkanı #3dbaskı #3dyazıcı #yenibaşlayanlar #3dprinting #bambulab",
+      "aciklama": "İyi yıllar! 🎉 Yılbaşında 3D yazıcı mı hediye geldi?\n\nİlk haftanın 5 altın kuralı:\n1️⃣ PLA ile başla\n2️⃣ Tablayı temiz tut (IPA)\n3️⃣ Filamenti kuru sakla\n4️⃣ İlk katmanı izle\n5️⃣ Önce hazır profillerle bas\n\n📌 Kaydet, yazıcısı yeni gelen birine gönder.\nİlk baskın ne olacak? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #yenibaşlayanlar #bambulab",
       "kapak_ms": 13450
     },
     {
@@ -449,7 +423,7 @@
         ],
         "not": "Bambu Studio / OrcaSlicer: Diğer → Brim tipi &nbsp;·&nbsp; Cura: Yapı levhası yapışması → Brim"
       },
-      "aciklama": "Baskının köşeleri tabladan kalkıyor mu? 📐 Buna warping deniyor.\n\n5 çözüm:\n1️⃣ 5–8 mm brim ekle\n2️⃣ Tabla sıcaklığını sabit tut\n3️⃣ Cereyandan koru\n4️⃣ İnce bir kat glue stick\n5️⃣ İlk katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen en çok hangi filamentte yaşıyorsun? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #orcaslicer #3dbaskıipuçları",
+      "aciklama": "Baskının köşeleri tabladan kalkıyor mu? 📐 Buna warping deniyor.\n\n5 çözüm:\n1️⃣ 5–8 mm brim ekle\n2️⃣ Tabla sıcaklığını sabit tut\n3️⃣ Cereyandan koru\n4️⃣ İnce bir kat glue stick\n5️⃣ İlk katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen en çok hangi filamentte yaşıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #warping #filament",
       "kapak_ms": 14650
     },
     {
@@ -488,7 +462,7 @@
         "not": "Formüldeki değerleri kendi filament, elektrik ve yazıcı fiyatlarınla doldur.",
         "altSerit": "Kaydet, <b>fiyat verirken</b> lazım olacak."
       },
-      "aciklama": "3D baskı satarken en çok yapılan hata: sadece filament parasını hesaplamak. 💸\n\nGerçek maliyetin 4 parçası var:\n1️⃣ Filament: gram × kg fiyatı ÷ 1000\n2️⃣ Elektrik: yazıcının gücü × baskı süresi × kWh fiyatı\n3️⃣ Makine yıpranması: yazıcı fiyatı ÷ kullanım ömrü (saat)\n4️⃣ Fire payı: +%10\n\nSatış fiyatı = maliyet + emeğin + kârın.\n\nSen fiyatı neye göre belirliyorsun: gram mı, saat mi, adet mi? Yorumlara yaz 👇\n\n#3DDükkanı #3dbaskı #3dprinting #elyapımı #maker #3dbaskısatış"
+      "aciklama": "3D baskı satarken en çok yapılan hata: sadece filament parasını hesaplamak. 💸\n\nGerçek maliyetin 4 parçası var:\n1️⃣ Filament: gram × kg fiyatı ÷ 1000\n2️⃣ Elektrik: yazıcının gücü × baskı süresi × kWh fiyatı\n3️⃣ Makine yıpranması: yazıcı fiyatı ÷ kullanım ömrü (saat)\n4️⃣ Fire payı: +%10\n\nSatış fiyatı = maliyet + emeğin + kârın.\n\nSen fiyatı neye göre belirliyorsun: gram mı, saat mi, adet mi? Yorumlara yaz 👇\n\n#3dbaskı #3dyazıcı #3dprinting #3dbaskısatış #maliyethesaplama"
     },
     {
       "tarih": "2027-01-04",
@@ -519,18 +493,44 @@
         ],
         "ipucu": "Kural: Fiyat = maliyet × 2,5–3. Altına inersen tasarım ve emek bedava gider."
       },
-      "aciklama": "3D baskını kaça satmalısın? 💸\n\n3 yöntem:\n⚖️ Gram başı: basit ama hafif ve uzun baskılarda zarar ettirir\n⏱️ Saat başı: adil ama müşteriye anlatması zor\n📦 Adet başı: maliyet + emek + kâr, seri üretimde en kârlısı\n\nKısa kural: Fiyat = maliyet × 2,5–3\n\n📌 Kaydet, ilk siparişinde lazım olacak.\nSen hangi yöntemi kullanıyorsun? 👇\n\n#3DDükkanı #3dbaskı #3dprinting #elyapımı #küçükişletme #girişimcilik",
+      "aciklama": "3D baskını kaça satmalısın? 💸\n\n3 yöntem:\n⚖️ Gram başı: basit ama hafif ve uzun baskılarda zarar ettirir\n⏱️ Saat başı: adil ama müşteriye anlatması zor\n📦 Adet başı: maliyet + emek + kâr, seri üretimde en kârlısı\n\nKısa kural: Fiyat = maliyet × 2,5–3\n\n📌 Kaydet, ilk siparişinde lazım olacak.\nSen hangi yöntemi kullanıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #3dbaskısatış #küçükişletme",
       "kapak_ms": 11850
     },
     {
       "tarih": "2027-01-05",
-      "tur": "reels",
-      "konu": "Nozulun içinde ne oluyor? (3B kesit animasyonu)",
-      "onay": false,
+      "tur": "gorsel",
+      "konu": "Ayar Kartı #07: Üst yüzeyde delikler",
+      "onay": true,
       "paylasildi": false,
-      "ozel": true,
-      "aciklama": "Nozulun içinde ne oluyor? 👀 3D baskıyı ilk kez içeriden izle.\n\n1️⃣ Dişliler 1,75 mm'lik filamenti aşağı iter\n2️⃣ Soğuk bölgede filament katı kalır; ısı yukarı kaçarsa nozul tıkanır\n3️⃣ Isıtıcı blok PLA'yı 200–220°C'de eritir\n4️⃣ 0,4 mm'lik delikten çıkar: 1 mm filament ≈ 19 mm ip olur\n5️⃣ Sıcak çizgi alt katmana kaynaşır, parça sağlamlaşır\n\n📌 Kaydet, baskı arızası ararken lazım olacak.\nEn çok hangi adımda sorun yaşıyorsun? 1, 2, 3, 4 ya da 5 yaz 👇\n\n#3DDükkanı #3dbaskı #3dprinting #3dyazıcı #hotend #nozul #nasılçalışır",
-      "kapak_ms": 1500
+      "kart": {
+        "etiket": "Ayar kartı · #07",
+        "baslik": "Üst yüzeyde<br><em>delikler</em> mi var?",
+        "alt": "Buna <b>pillowing</b> denir. Üst katmanlar, altındaki seyrek dolgunun üstünde köprü kuramayınca oluşur.",
+        "satirlar": [
+          {
+            "ad": "Üst katman sayısı",
+            "deger": "4–6",
+            "aciklama": "Ya da üst kabuk kalınlığı en az 0,8–1 mm."
+          },
+          {
+            "ad": "Dolgu oranı",
+            "deger": "%15 ve üstü",
+            "aciklama": "Çok seyrek dolgu, üst katmanın altını boş bırakır."
+          },
+          {
+            "ad": "Üst yüzey fanı",
+            "deger": "%100",
+            "aciklama": "PLA'da köprüler hızlı soğursa sarkmaz."
+          },
+          {
+            "ad": "Ütüleme (Ironing)",
+            "deger": "Üst yüzey",
+            "aciklama": "Nozul son katmanın üstünden geçip yüzeyi pürüzsüzleştirir."
+          }
+        ],
+        "not": "Bambu Studio / OrcaSlicer: Güç → Üst kabuk katmanları &nbsp;·&nbsp; Kalite → Ütüleme"
+      },
+      "aciklama": "Baskının üst yüzeyinde delikler ya da kabarcıklar mı var? 🕳️ Buna pillowing deniyor.\n\n4 ayarla çöz:\n1️⃣ Üst katman sayısını 4–6 yap\n2️⃣ Dolguyu %15'in altına düşürme\n3️⃣ Üst yüzeyde fanı %100 çalıştır (PLA)\n4️⃣ Pürüzsüz yüzey için ütülemeyi (ironing) aç\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nÜtülemeyi hiç denedin mi? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #pillowing #orcaslicer"
     }
   ]
 }
