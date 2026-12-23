@@ -12,8 +12,8 @@ const S = [
   { a: 15.8, b: 20.3, no: 3, h: 'Kıpır kıpır<br><em>ejderha</em>', p: 'Tek parça basılır. Eklemleri montajsız oynar.' },
   { a: 20.8, b: 23.0, no: 4, h: 'Sıradan bir<br>beyaz <em>levha</em>…' },
   { a: 23.3, b: 25.85, no: 4, h: 'Işığı yakınca<br><em>ailesi</em> beliriyor', p: 'Litofan: kalın katman koyu, ince katman aydınlık.' },
-  { a: 26.4, b: 29.6, s: 1, h: 'Ve yılbaşı<br><em>sabahı…</em>' },
-  { a: 29.9, b: 33.9, s: 1, h: 'En güzel hediye,<br><em>ona özel</em> olandı.' },
+  { a: 26.3, b: 28.6, s: 1, kart: 1, h: 'Ve yılbaşı<br><em>sabahı…</em>' },
+  { a: 29.6, b: 33.9, s: 1, h: 'En güzel hediye,<br><em>ona özel</em> olandı.' },
 ];
 const b64 = f => fs.readFileSync(path.join(MARKA, f)).toString('base64');
 const html = `<html><head><style>
@@ -25,6 +25,7 @@ const html = `<html><head><style>
 .s{position:absolute;left:76px;right:76px;top:220px}.s h1{font:700 100px/1.06 Outfit;letter-spacing:-2.4px;text-shadow:0 4px 30px rgba(0,0,0,.45)}.s h1 em{font-style:normal;color:#FF9A5C}
 .k h1{font-size:128px;line-height:1.02;letter-spacing:-3.6px}.s p{font-size:42px;line-height:1.35;margin-top:24px;color:#FFEBD2;text-shadow:0 2px 16px rgba(0,0,0,.6)}
 .d{color:#2E2D2B}.d h1{text-shadow:none}.d h1 em{color:#E4571A}
+.kart{top:1390px;right:auto;background:#FFF8EC;border-radius:36px;padding:30px 44px 36px;box-shadow:0 14px 50px rgba(0,0,0,.25)}
 .no{display:inline-flex;align-items:center;height:62px;padding:0 26px;border-radius:31px;background:${O};color:#fff;font:700 34px Outfit;margin-bottom:22px}
 #out{position:absolute;inset:0;background:#2E2D2B;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;color:#EAE9E3}
 #out h2{font:700 104px/1.05 Outfit;letter-spacing:-2.5px;text-align:center}#out h2 b{color:${O}}
@@ -32,12 +33,12 @@ const html = `<html><head><style>
 .iz i{position:absolute;left:18px;top:18px;width:70px;height:70px;border-radius:20px;background:${O};color:#fff;font:700 44px/70px Outfit;text-align:center}
 #out .c{font:600 42px Outfit;color:#D9D6CE}#out .l{display:flex;align-items:center;gap:26px;font:700 32px 'JetBrains Mono';color:${O};letter-spacing:2px}#out .l img{height:120px}
 </style></head><body><img id="bg"><div class="g" id="g1"></div><div class="g" id="g2"></div>
-${S.map((s, i) => `<div class="s ${s.k ? 'k' : ''} ${s.s ? 'd' : ''}" id="s${i}">${s.no ? `<div class="no">${s.no}. hediye</div>` : ''}<h1>${s.h}</h1>${s.p ? `<p>${s.p}</p>` : ''}</div>`).join('')}
-<div id="out"><h2>Sen hangisini<br><b>isterdin?</b></h2><div class="iz">${[[9.55, 47], [14.4, 47], [19.2, 48], [25.2, 36]].map(([t, y], i) => { const f = path.join(KARE, String(Math.round(t*fps)).padStart(5, '0') + '.jpg'); return `<div>${fs.existsSync(f) ? `<img style="top:-${y*400*16/9/100}px" src="data:image/jpeg;base64,${fs.readFileSync(f).toString('base64')}">` : ''}<i>${i+1}</i></div>`; }).join('')}</div>
+${S.map((s, i) => `<div class="s ${s.k ? 'k' : ''} ${s.s ? 'd' : ''} ${s.kart ? 'kart' : ''}" id="s${i}">${s.no ? `<div class="no">${s.no}. hediye</div>` : ''}<h1>${s.h}</h1>${s.p ? `<p>${s.p}</p>` : ''}</div>`).join('')}
+<div id="out"><h2>Sen hangisini<br><b>isterdin?</b></h2><div class="iz">${[[9.5, 40], [14.5, 41], [19, 43], [25, 36]].map(([t, y], i) => { const f = path.join(KARE, String(Math.round(t*fps)).padStart(5, '0') + '.jpg'); return `<div>${fs.existsSync(f) ? `<img style="top:-${y*400*16/9/100}px" src="data:image/jpeg;base64,${fs.readFileSync(f).toString('base64')}">` : ''}<i>${i+1}</i></div>`; }).join('')}</div>
 <div class="c">Numarasını yorumlara yaz</div><div class="l"><img src="data:image/png;base64,${b64('logo-acik.png')}">@3DUKKANI</div></div>
 <script>const S=${JSON.stringify(S)},cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3);
 window.ciz=t=>{S.forEach((s,i)=>{const g=s.k?1:eo((t-s.a)/.45),c=1-cl((t-s.b)/.2),e=document.getElementById('s'+i);e.style.opacity=t<s.a&&!s.k?0:g*c;e.style.transform='translateY('+(1-g)*40+'px)'});
-document.getElementById('g1').style.opacity=t<26?1:0;document.getElementById('g2').style.opacity=t<26?0:cl((t-26.2)/.5);
+document.getElementById('g1').style.opacity=t<26?1:0;document.getElementById('g2').style.opacity=cl((t-29.2)/.6);
 const q=eo((t-${S3}+.12)/.5);document.getElementById('out').style.clipPath='inset('+(1-q)*100+'% 0 0 0)';
 document.querySelectorAll('.iz div').forEach((d,i)=>{const u=eo((t-${S3}-.35-i*.16)/.4);d.style.opacity=u;d.style.transform='scale('+(.8+.2*u)+')'})}</script></body></html>`;
 (async () => {
