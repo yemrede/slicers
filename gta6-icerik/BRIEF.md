@@ -147,12 +147,14 @@ pip3 install yt-dlp faster-whisper edge-tts
 | Chapter 4 Bitmeden Bunları Al! (Nil) | PLANLANDI 21 Ara 19:00 — TT post 7eaeab31 (pub 5956526a), IG post bd454f47 (pub a4e2c23b, AI etiketli) — neon kapaklı; YT YÜKLENDİ 19:00'a zamanlı: https://www.youtube.com/watch?v=g78sDWZIGlI |
 | Plajdaki Influencer Ashely (Nil) | PLANLANDI 21 Ara 14:00 — TT post 06c1b139 (pub 2fe335ba), IG post bf5d4f9a (pub d282856d, AI etiketli) — neon kapaklı; YT YÜKLENDİ 14:00'e zamanlı: https://www.youtube.com/watch?v=ytn520uaLCY |
 | Ch4 Yatay Bölüm 1 – Bitmeden Bunları Al! (Nil, yatay) | PLANLANDI 21 Ara 20:00 — YT YÜKLENDİ (herkese açık 20:00, neon kapak): https://www.youtube.com/watch?v=kKztioIG3Y8 |
-| Felipe'yi Öldürme! 20.000$ mı Impaler mı (Nil, v2 kuralları) | YAYINDA 22 Ara 13:00 — TT 7722066223520812289, IG DhPykGmB-bN (AI etiketli); YT YAYINLANMADI: taslak fd72a776, planlanan saat kaçtı (oturum kesildi), yeni saat onayı bekleniyor |
-| Bebek Tomas (Nil, mod) | YAYINDA 22 Ara 16:00 — TT 7722112783545863476, IG DhQHOG4NsyC (AI etiketli); YT YAYINLANMADI: taslak 2a5ec200, planlanan saat kaçtı (oturum kesildi), yeni saat onayı bekleniyor |
-| Bölüm 4: Yanlış Seçersen 3 Ödül (Nil, v2) | YAYINDA 23 Ara 13:00 — TT 7722437238948220181, IG DhSXU2vi1vT (AI etiketli); YT YAYINLANMADI: taslak ba450a88, planlanan saat kaçtı (oturum kesildi), yeni saat onayı bekleniyor |
+| Felipe'yi Öldürme! 20.000$ mı Impaler mı (Nil, v2 kuralları) | YAYINDA 22 Ara 13:00 — TT 7722066223520812289, IG DhPykGmB-bN (AI etiketli); YT sY8oZ_bFpN0 yüklendi, 23 Ara 16:00'te herkese açılacak |
+| Bebek Tomas (Nil, mod) | YAYINDA 22 Ara 16:00 — TT 7722112783545863476, IG DhQHOG4NsyC (AI etiketli); YT 1JMeduETLt0 yüklendi, 24 Ara 13:00'te herkese açılacak |
+| Bölüm 4: Yanlış Seçersen 3 Ödül (Nil, v2) | YAYINDA 23 Ara 13:00 — TT 7722437238948220181, IG DhSXU2vi1vT (AI etiketli); YT 84A_mAq3AFw yüklendi, 25 Ara 13:00'te herkese açılacak |
 | tercih1_mattia | İPTAL — TT/IG zamanlaması iptal, YT CRIXpenjX2Y özel; yedekte |
 
 | 21 Ara (şimdi) | Çekiliş: GTA VI Joystick Stant | TikTok foto (post 24a3eb4d, pub f6c748af) — YAYINDA: https://www.tiktok.com/@artozlab/photo/7721811294499884340 · son katılım 31 Ara 23:59, duyuru 1 Oca |
 
 
 **İzlenme analizi (23 Ara, medyan 1–7 / 8–14 / 15–21 Ara):** TT 640 / 1068 / 898 · YT Shorts 644 / 997 / 1116 · IG 3141 / 1581 / 306. Düşüş sadece IG'de, 14 Ara'dan itibaren. TT'de günlük paylaşım sayısının (1–4) medyana belirgin etkisi yok.
+
+**IG testi (kullanıcı onayladı, 24–30 Ara):** Instagram günde 1 video, sadece rehber türü, 13:00. TT ve YT günde 1–2 video. 31 Ara'da 15–21 Ara medyanıyla (IG 306) karşılaştır.
