@@ -10,7 +10,7 @@
       "tur": "gorsel",
       "konu": "Filament rehberi: PLA, PETG, ABS, TPU",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "kart": {
         "etiket": "Filament rehberi",
         "baslik": "Hangi filament<br><em>hangi sıcaklıkta?</em>",
@@ -46,7 +46,7 @@
       "tur": "reels",
       "konu": "Ayar Kartı #01: Dikiş izi",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "kart": {
         "etiket": "Ayar kartı · #01",
         "baslik": "Baskında<br><em>dikey bir çizgi</em> mi var?",
@@ -72,7 +72,8 @@
         "not": "Bambu Studio / OrcaSlicer: Kalite → Dikiş (Seam) &nbsp;·&nbsp; Cura: Duvarlar → Z Dikiş Hizalaması"
       },
       "aciklama": "Baskının yüzeyinde yukarıdan aşağı inen o çizgi bir hata değil, dikiş izi. 🧵\n\nYazıcı her katmana aynı noktadan başlayınca bu noktalar üst üste binip çizgi oluşturuyor. 3 ayarla saklayabilirsin:\n1️⃣ Dikiş konumunu \"Arka\" ya da \"Aligned\" yap\n2️⃣ Yuvarlak modellerde Scarf joint seam'i aç\n3️⃣ Wipe on loops ile dikişteki kabarcığı yok et\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen hangi dilimleyiciyi kullanıyorsun? Yorumlara yaz 👇\n\n#3DDükkanı #3dbaskı #3dprinting #bambulab #cura #orcaslicer #3dbaskıipuçları",
-      "kapak_ms": 12050
+      "kapak_ms": 12050,
+      "medya_id": "18100170377161984"
     },
     {
       "tarih": "2026-12-24",
