@@ -1,6 +1,6 @@
 # Bölüm 1 Bitmeden 4 Şey (Tourist Trap'ten önce)
 
-Durum: ONAY BEKLİYOR (seslendirilmedi)
+Durum: BIRAKILDI — Kasım Bölüm 1 serisini tekrar ediyor; yerine final_oncesi
 Hedef: ~50–55 sn, Nil · IG testi 24 Ara 13:00
 
 ## Metin
