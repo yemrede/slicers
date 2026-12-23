@@ -230,7 +230,7 @@ def kamera(hx, hy, hz, H, az, el, fst):
     cd.dof.focus_distance = d; cd.dof.aperture_fstop = fst*d/60     # her ölçekte benzer bulanıklık
     isik.location = (0, 0, hz)
     
-ETIKET = {'disli': (8.6,-2.2,48.6), 'filament': (0,-.9,62), 'kanat': (6.6,-3.5,33.2), 'isikes': (1.5,-.6,18.3), 'isitici': (7.3,-3.5,10.5), 'erimis': (0,-.97,9), 'delik': (.2,-.2,.3), 'giris': (.95,-.2,2.4), 'yeni': (-1.6,-.2,-.12), 'eski': (-1.6,-.23,-.62)}
+ETIKET = {'disli': (8.6,-2.2,48.6), 'filament': (0,-.9,62), 'kanat': (6.6,-3.5,33.2), 'isikes': (1.5,-.6,18.3), 'isitici': (7.2,0,10.5), 'erimis': (0,-.97,9), 'delik': (.2,-.2,.3), 'giris': (.95,-.2,2.4), 'yeni': (-1.6,-.2,-.12), 'eski': (-1.6,-.23,-.62)}
 
 def durum(i):
     t = i/FPS; sc.frame_set(i+1)
