@@ -22,7 +22,7 @@ def sira(ad, x, y, w, sand):
     for sx in (-1, 1): g += [boru(BOYA, [(sx*(w/2-.35),-1.1,.15),(sx*(w/2-.35),-1.1,TOP-.3)], .13), boru(BOYA, [(sx*(w/2-.35),1.1,.15),(sx*(w/2-.35),1.1,TOP-.3)], .13)]
     for q in sand: g += [kutu(SM, (2.3,2.1,.22), (q,3.1,.95), bev=.08), kutu(SM, (2.3,.22,1.5), (q,4.2,3.0), (-.08,0,0), bev=.09)] + [boru(BOYA, [(q+sx*.95,4.1,.1),(q+sx*.95,4.15,3.2)], .09) for sx in (-1,1)] + [boru(BOYA, [(q+sx*.95,2.2,.1),(q+sx*.95,2.2,.9)], .09) for sx in (-1,1)]
     birles(g, ad+'_g', A); return A
-sira('sira1', 0, DY, 8.4, (AX, KX)); sira('sira2', -7.0, 2.2, 6.4, (-1.5, 1.5)); sira('sira3', 7.2, 2.2, 6.4, (-1.5, 1.5))
+sira('sira1', 0, DY, 8.4, (AX, KX)); sira('sira2', -5.9, 2.2, 6.4, (-1.5, 1.5)); sira('sira3', 7.2, 2.2, 6.4, (-1.5, 1.5))
 def gok_mat(ad, alt, ust, guc, z0, z1):
     m = mat(ad, '#000000', 0, .9); nt = m.node_tree; ge = nt.nodes.new('ShaderNodeNewGeometry'); s = nt.nodes.new('ShaderNodeSeparateXYZ'); mr = nt.nodes.new('ShaderNodeMapRange'); mr.inputs['From Min'].default_value = z0; mr.inputs['From Max'].default_value = z1
     mx = nt.nodes.new('ShaderNodeMix'); mx.data_type = 'RGBA'; p = nt.nodes['Principled BSDF']; mx.inputs[6].default_value = srgb(alt); mx.inputs[7].default_value = srgb(ust); p.inputs['Emission Strength'].default_value = guc
@@ -114,7 +114,7 @@ def ara(t, Y):
 RX, CX = 1.12, -.48; RS, CS = .19, .2                 # birlikte duruş: robot ve canavar x'i, ölçekleri
 #        t, hedef x,y,z, görüş yüksekliği, azimut, yükselti, f   (alt yazı altta: özne üst yarıda)
 YOL = dict(sinif=[(0,.3,0,5.9,18,-7,8,60),(5.3,.6,-1,4.6,12.5,-2,8,14)],
-           ciz=[(0,1.2,-1,4.4,9.2,-20,9,6),(3.5,1.0,-1,4.5,8.2,-13,10,6)],
+           ciz=[(0,.9,-1,4.4,9.6,-18,9,6),(3.5,.55,-1,4.5,9.0,-11,10,6)],
            defter=[(0,KX-1.14,DY-.35,TOP,4.6,180,66,8),(3.0,KX-1.14,DY-.05,TOP,4.3,180,70,8),(5,KX-1.55,DY-.1,TOP,3.3,176,70,8)],
            baski=[(0,0,-6.4,4.1,4.6,-14,13,3.0),(2.0,0,-6.4,4.3,5.4,-8,11,3.0),(4.6,-.3,-4.5,5.2,14.5,5,6,2.8),(6.7,-.4,-4.5,5.3,13.8,8,6,2.8)],
            sira=[(0,.55,DY,TOP+.7,4.4,-16,8,2.6),(2.0,.7,DY,TOP+.95,5.4,-10,8,2.6),(4.9,1.15,-2,TOP+1.25,6.6,-4,7,2.8)],
@@ -129,9 +129,9 @@ def otur(P, x, y, t, bas=(0,0,0), k=(-1.12,-1.12), z=OZ, rz=0.):
     P[0].location = (x, y, z); P[0].rotation_euler = (0, .015*math.sin(t*1.9+x), rz); P[1].rotation_euler = bas
     for q, a in zip((-1,1), k): P[2][q].rotation_euler = (a, -q*.12, 0)
 def sinif_arka(t, ada, bakis=0., nese=0.):            # arkadaki öğrenciler
-    otur(SF[0], -5.5, 5.2, t, (.0,.05*math.sin(t*2.2),.75*(1-bakis)), rz=0); otur(SF[1], 5.7, 5.2, t, (.0,.05*math.sin(t*2.6+1),-.7*(1-bakis))); otur(SF[2], 8.7, 5.2, t, (0,.06*math.sin(t*2.4+2),.75*(1-bakis)))
+    otur(SF[0], -7.4, 5.2, t, (.0,.05*math.sin(t*2.2),.75*(1-bakis)), rz=0); otur(SF[1], 5.7, 5.2, t, (.0,.05*math.sin(t*2.6+1),-.7*(1-bakis))); otur(SF[2], 8.7, 5.2, t, (0,.06*math.sin(t*2.4+2),.75*(1-bakis)))
     for q, s in enumerate(SF): yuz(s, 'mutlu' if (t*.5+q*.37) % 1 < .55 else 'acik', 'konus' if (t*1.6+q*.5) % 2 < .7 and bakis < .5 else 'gul')
-    if ada is not None: otur(ADA, -8.5, 5.2, t, (.05,0,ada))
+    if ada is not None: otur(ADA, -4.4, 5.2, t, (.05,0,ada))
 def oyuncak(A, x, y, z, s, rz): A.location = (x,y,z); A.scale = (s,)*3; A.rotation_euler = (0,0,rz)
 def durum(i):
     t = i/FPS; ad = [s for s in SAHNE if t >= T[s]-1e-6][-1]; u = t-T[ad]; sc.frame_set(i+1); kG = {k: 999 for k in KESIM}; nk.energy = 0; nk.color = srgb('#FFDDB4')[:3]; f = None; CZE.default_value = -1
@@ -158,7 +158,7 @@ def durum(i):
         mod('gece'); goster(EV, YAZ, RB, CN, ADA[0], ANNE[0]); ks = .33; b0 = 2.48; YAZ.scale = (ks,)*3; YAZ.location = (0,-6.5,b0); by = b0+2.3*ks; s = .235; H = 9.75*s
         p = cl(.16+u/5.0); L_ = by+H*p; ty = .9*math.sin(u*4.6); TAB.location.y = ty; oyuncak(RB, 0, -6.5+ty*ks, by, s, -.25); kG['robot'] = L_ if p < 1 else 999
         KOP.location.z = (L_-b0)/ks+1.42+3.2*ys((u-4.2)/.7); YK.location.x = 1.6*math.sin(u*6.1)*(1 if p < 1 else 0); nk.energy = 100; NOK.location = (.5*math.sin(u*6.1),-7.6,L_+.7)
-        oyuncak(CN, -3.35, -6.9, b0, .23, .45); CK[1].rotation_euler = (0,.35*math.sin(u*5)*ys((u-4.2)/.4),0)
+        oyuncak(CN, -3.05, -7.3, b0, .23, .45); CK[1].rotation_euler = (0,.35*math.sin(u*5)*ys((u-4.2)/.4),0)
         otur(ADA, 1.75, -2.9, t, (.16+.03*math.sin(u*2), .08, -.16), (-1.0,-1.0), .8, -.25); yuz(ADA, 'mutlu' if u > 4.3 else ('kapali' if (u % 2.3) < .1 else 'saskin'), 'konus' if u > 4.3 else 'gul')
         otur(ANNE, -1.9, -1.0, t, (.2,-.05,.14), (-.2,-.6), 0, .2); yuz(ANNE, 'mutlu' if u > 4.6 else ('kapali' if (u % 2.9) < .1 else 'acik'), 'gul'); f = (0,-6.3+2.6*ys((u-2.0)/2.0),4.4)
     elif ad == 'sira':
@@ -176,7 +176,7 @@ def durum(i):
         mod('altin'); goster(SIN, KER[0], RB, CN, EA, *S_); sinif_arka(t, None); a = cl(u/2.5); h = abs(math.sin(a*math.pi*4)); x = CX-3.1*(1-a); oyuncak(CN, x, DY, TOP+.38*h, CS, .22*(1-ys(a))+.05*math.sin(a*math.pi*8)*(a < 1)); d = ys((u-2.45)/.45)
         CK[1].rotation_euler = (0,.856*d,0); RK[-1].rotation_euler = (0,-1.05*(1-d),0); hp = .1*math.sin(cl((u-2.95)/.3)*math.pi)+.05*abs(math.sin((u-3.3)*5))*(3.3 < u < 4.55); oyuncak(RB, RX, DY, TOP+hp, RS, .0); CN.location.z += hp
         c_ = ys((u-2.9)/.7); EA.location = (x-.55-2.6*c_, DY+.62+.9*c_, TOP+.95+.38*h+.8*c_)
-        otur(KER, KX+.35, OY, t, (.3,.08,-.38), (-1.0,-1.0)); yuz(KER, 'mutlu' if u > 3.1 else ('kapali' if kirp else 'saskin'), 'gul')
+        otur(KER, KX-1.5, OY-.1, t, (.24,.05*math.sin(u*2.2),-.05), (-.5,-.5), 1.35); yuz(KER, 'mutlu' if u > 3.1 else ('kapali' if kirp else 'saskin'), 'gul')
     else:
         mod('altin'); goster(SIN, KER[0], ADA[0], RB, CN, *S_); sinif_arka(t, None, ys((u-3.6)/.8)); oyuncak(RB, RX-.3, DY-.2, TOP, RS, 0); oyuncak(CN, CX-.3, DY-.2, TOP, CS, 0); CK[1].rotation_euler = (0,.856,0); RK[-1].rotation_euler = (0,0,0)
         k = ys((u-1.2)/.6); kn = 2.75 < u < 3.0 or 3.12 < u < 3.32 or 3.42 < u < 3.7; gl = u > 3.75; sal = .05*math.sin(u*6)*gl
