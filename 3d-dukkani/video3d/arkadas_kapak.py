@@ -11,7 +11,7 @@ for P, loc, rz, by, bz in ((ADA, (-1.5,.35,2.78), .12, .13, .16), (KER, (1.42,-.
     for q in (-1, 1): P[2][q].rotation_euler = (-.35, -q*.1, 0)
 yuz(ADA, 'mutlu', 'gul'); yuz(KER, 'acik', 'gul')
 S = 1.66; oyuncak(RB, 1.3, DY-.4, TOP, RS*S, -.04); oyuncak(CN, 1.3-1.6*S, DY-.4, TOP, CS*S, .04); CK[1].rotation_euler = (0,.856,0); RK[-1].rotation_euler = (0,0,0); RK[1].rotation_euler = (0,-.75,0)
-CIFT.location.x = .1; CIFT.location.z = 11.6
+CIFT.location.x = .1; CIFT.location.z = 11.35; CIFT.scale = (.9,)*3
 for o in list(PK.children): gorunur(o, o.location.x > 5)
 # havada süzülen basılmış kalpler ve yıldızlar
 def sekil(m, pts, der=.22):
@@ -25,7 +25,7 @@ for m, p, (x, y_, z), s, rz, ry in ((TM,KP,(-3.9,-2,6.6),.36,.25,.3),(SM_,YP,(-4
     o = sekil(m, p); o.location = (x,y_,z); o.scale = (s*1.2,)*3; o.rotation_euler = Euler((math.pi/2, rz, ry), 'XYZ')
 for o, *_ in ZER: o.hide_render = o.location.y < 3.2
 nk.energy = 130; NOK.location = (0,-7.5,7.5); nk.color = srgb('#FFC98A')[:3]
-kamera((0,-1.5,6.3), 18.4, 0, 3, 5.6, (0,-2.6,5))
+kamera((0,-1.5,6.85), 21.6, 0, 3, 5.6, (0,-2.6,5))
 c.samples = 96 if OLC == 100 else 24; c.adaptive_threshold = .02; c.denoising_quality = 'HIGH'; c.denoising_prefilter = 'ACCURATE'
 sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = OLC
 sc.render.resolution_x, sc.render.resolution_y = 1080, 1920; sc.render.filepath = os.path.join(OUT, 'sahne.png'); bpy.ops.render.render(write_still=True)

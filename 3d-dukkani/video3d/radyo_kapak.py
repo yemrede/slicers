@@ -12,7 +12,7 @@ for P, loc, rz, by, bz, bx in ((DEDE, (-1.62,1.35,1.2), .16, .15, .2, .1), (DENI
     for q in (-1, 1): P[2][q].rotation_euler = (-.55, -q*.1, 0)
 yuz(DEDE, 'mutlu', 'gul'); yuz(DENIZ, 'acik', 'gul'); DAM.hide_render = True
 KOL1.location.x -= .9; KOL2.location.x += .9
-CR.location = (.95,YD-.25,11.3); CR.scale = (.72,)*3
+CR.location = (.95,YD-.25,10.95); CR.scale = (.66,)*3
 # radyodan yükselen notalar
 NM = mat('nota', '#F2701F', 0, .3, em='#F2701F', guc=.22, Coat_Weight=.5); NM2 = mat('nota2', '#FFD89A', 0, .35, em='#FFB648', guc=.5)
 def nota(m, loc, s, rz, cift=False):
@@ -24,7 +24,7 @@ nota(NM, (-3.75,-1.9,5.5), .62, -.25); nota(NM2, (-4.15,-1.2,8.0), .55, .15, Tru
 nota(NM2, (3.25,-1.9,5.7), .6, .2); nota(NM, (3.35,-1.2,8.1), .62, -.15, True); nota(NM2, (3.0,-.6,10.4), .48, -.2)
 for k, (o, *_) in enumerate(ZER): o.hide_render = o.location.y < 3.2
 CAME.default_value = 1.15; YZIE.default_value = 2.4; nk.energy = 300; NOK.location = rn(.6,-3.6,4.4)
-kamera((0,-1.0,5.45), 18.4, 0, 3, 5.6, (0,-1.2,4))
+kamera((0,-1.0,6.0), 21.6, 0, 3, 5.6, (0,-1.2,4))
 c.samples = 96 if OLC == 100 else 24; c.adaptive_threshold = .02; c.denoising_quality = 'HIGH'; c.denoising_prefilter = 'ACCURATE'
 sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = OLC
 sc.render.resolution_x, sc.render.resolution_y = 1080, 1920; sc.render.filepath = os.path.join(OUT, 'sahne.png'); bpy.ops.render.render(write_still=True)
