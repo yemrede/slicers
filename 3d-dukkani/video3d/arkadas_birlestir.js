@@ -4,6 +4,7 @@ const fs = require('fs'), os = require('os'), path = require('path');
 const { execFileSync } = require('child_process'); const { chromium } = require('playwright');
 const [,, KARE, CIKTI, ONIZLE] = process.argv, MARKA = path.join(__dirname, '..', 'marka');
 const fps = 24, n = 996, S3 = 41.5, DUR = 46, O = '#F26B2A';
+const TK = require('./takip.js')(16.35);   // beğen + takip et kartı (başlangıç sn)
 const S = [
   { a: 0, b: 4.7, k: 1, h: 'Sınıfa yeni gelen çocuk<br><em>hiç konuşmuyordu.</em>' },
   { a: 5.8, b: 8.4, h: 'Sadece <em>çiziyordu.</em>' },
@@ -35,19 +36,19 @@ const html = `<html><head><style>
 #out .c{font:600 42px Outfit;color:#D9D6CE}#out .l{display:flex;align-items:center;gap:26px;font:700 32px 'JetBrains Mono';color:${O};letter-spacing:2px}#out .l img{height:120px}
 </style></head><body><img id="bg"><div class="g" id="g1"></div>
 ${S.map((s, i) => `<div class="s ${s.k ? 'k' : ''} ${s.s ? 'd' : ''} ${s.kart ? 'kart' : ''}" id="s${i}">${s.no ? `<div class="no">${s.no}</div>` : ''}<h1>${s.h}</h1>${s.p ? `<p>${s.p}</p>` : ''}</div>`).join('')}
-<div id="out"><div class="iz"><div><img src="data:image/jpeg;base64,${(f => fs.existsSync(f) ? fs.readFileSync(f).toString('base64') : '')(path.join(KARE, '00805.jpg'))}"></div></div><h2>Senin ilk<br><b>arkadaşın</b><br>kimdi?</h2><div class="c">Yorumlara etiketle</div><div class="l">@3DUKKANIMIZ</div>${require('./seri_tabela.js')(300)}</div>
+${TK.html}<div id="out"><div class="iz"><div><img src="data:image/jpeg;base64,${(f => fs.existsSync(f) ? fs.readFileSync(f).toString('base64') : '')(path.join(KARE, '00805.jpg'))}"></div></div><h2>Senin ilk<br><b>arkadaşın</b><br>kimdi?</h2><div class="c">Yorumlara etiketle</div><div class="l">@3DUKKANIMIZ</div>${require('./seri_tabela.js')(300)}</div>
 <script>const S=${JSON.stringify(S)},cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3);
 window.ciz=t=>{S.forEach((s,i)=>{const g=s.k?1:eo((t-s.a)/.45),c=1-cl((t-s.b+.2)/.2),e=document.getElementById('s'+i);e.style.opacity=t<s.a&&!s.k?0:g*c;e.style.transform='translateY('+(1-g)*40+'px)'});
 document.getElementById('g1').style.opacity=Math.max(...S.map(s=>(s.k?1:cl((t-s.a+.3)/.4))*(1-cl((t-s.b)/.5))));
 const q=eo((t-${S3}+.12)/.5);document.getElementById('out').style.clipPath='inset('+(1-q)*100+'% 0 0 0)';
-document.querySelectorAll('.iz div').forEach((d,i)=>{const u=eo((t-${S3}-.35-i*.16)/.4);d.style.opacity=u;d.style.transform='scale('+(.8+.2*u)+')'})}</script></body></html>`;
+document.querySelectorAll('.iz div').forEach((d,i)=>{const u=eo((t-${S3}-.35-i*.16)/.4);d.style.opacity=u;d.style.transform='scale('+(.8+.2*u)+')'})};${TK.js}</script></body></html>`;
 (async () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ar-')), br = await chromium.launch();
   const K = ONIZLE ? ONIZLE.split(',').map(s => Math.round(s*fps)) : [...Array(DUR*fps).keys()]; if (ONIZLE) fs.mkdirSync(CIKTI, { recursive: true });
   await Promise.all([0,1,2,3].map(async w => { const p = await br.newPage({ viewport: { width: 1080, height: 1920 } }); await p.setContent(html); await p.evaluate(() => document.fonts.load('700 40px Outfit').then(() => document.fonts.ready));
     for (let q = w; q < K.length; q += 4) { const i = K[q], k = ONIZLE ? Math.min(i, n-1) : Math.min(i, n-1); const src = 'data:image/jpeg;base64,' + fs.readFileSync(path.join(KARE, String(k).padStart(5, '0') + '.jpg')).toString('base64');
-      await p.evaluate(async ([s, t]) => { const g = document.getElementById('bg'); g.src = s; await g.decode(); ciz(t); }, [src, i/fps]); await p.screenshot({ path: path.join(ONIZLE ? CIKTI : tmp, String(ONIZLE ? i : q).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 94 }); } }));
+      await p.evaluate(async ([s, t]) => { const g = document.getElementById('bg'); g.src = s; await g.decode(); ciz(t); takip(t); }, [src, i/fps]); await p.screenshot({ path: path.join(ONIZLE ? CIKTI : tmp, String(ONIZLE ? i : q).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 94 }); } }));
   await br.close();
-  if (!ONIZLE) { execFileSync('ffmpeg', ['-y','-loglevel','error','-framerate',String(fps),'-i',path.join(tmp,'%05d.jpg'),'-i',path.join(MARKA,'ses-arkadas.wav'),'-t',String(DUR),'-c:v','libx264','-preset','slow','-crf','19','-pix_fmt','yuv420p','-profile:v','high','-movflags','+faststart','-c:a','aac','-b:a','192k',CIKTI]); console.log('üretildi:', CIKTI); }
+  if (!ONIZLE) { execFileSync('ffmpeg', ['-y','-loglevel','error','-framerate',String(fps),'-i',path.join(tmp,'%05d.jpg'),'-i',path.join(MARKA,'ses-arkadas.wav'),'-i',path.join(MARKA,TK.SES),'-filter_complex',TK.ses,'-map','0:v','-map','[o]','-t',String(DUR),'-c:v','libx264','-preset','slow','-crf','19','-pix_fmt','yuv420p','-profile:v','high','-movflags','+faststart','-c:a','aac','-b:a','192k',CIKTI]); console.log('üretildi:', CIKTI); }
   fs.rmSync(tmp, { recursive: true, force: true });
 })();

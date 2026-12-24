@@ -69,3 +69,7 @@ Ada kapağı aynı biçimde: `arkadas_kapak.py` + `arkadas_kapak.js` -> `gonderi
 Seri adı: **3Dükkanı Hikayeleri** (hikâye filmleri: yılbaşı, Dedemin Radyosu, Ada'nın Yeni Arkadaşı, Pıtır'ın Yaması). Her kapağın üstünde `video3d/seri_tabela.js` tabelası bulunur; yeni kapakta sahnenin y 316–460 aralığını boş bırak. Izgara yalnızca y 240–1680 alanını gösterir; sağ üstte Reels simgesi, sol altta (y 1520+) izlenme sayısı biner: başlık y 1560 üstünde bitsin.
 
 **27 Aralık 2026:** plan.json'da bilerek kayıt yoktur. "Ada'nın Yeni Arkadaşı" (`videolar/2026-12-27-ada.mp4`, metin aynı adlı `.txt`) kapak görseliyle, tek seferlik ayrı bir görevle 12:25'te paylaşılır. Bu güne başka gönderi ekleme.
+
+## Beğen + takip et kartı (hikâye filmleri)
+
+Her hikâye filminde, anlatımın sustuğu "baskı" sahnesinde bir kez görünür: `video3d/takip.js` (görüntü), `video3d/takip_ses.py` (ses). Montaj dosyasında `const TK = require('./takip.js')(başlangıç_sn, 'normal' | 'kisa')`. Kart y 250–426 aralığındadır; o anda karakterlerin gözlerini kapatmadığını önizlemeyle kontrol et.
