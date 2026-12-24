@@ -1,6 +1,6 @@
 # Finalden Önce 5 Şey (Protective Custody'den önce) · Kaan & Mira 3D
 
-Durum: v2, METİN ONAYI BEKLİYOR (seslendirilmedi)
+Durum: v2 METİN ONAYLANDI (24 Ara), Nil ile seslendirildi (36,3 sn, 241 kredi); animasyon hazırlanıyor
 Hedef: ~40 sn, Nil, 3D animasyon (özgün ikili Kaan & Mira), rehber, spoilersız. En erken 25 Ara.
 
 ## Metin

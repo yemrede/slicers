@@ -1,11 +1,11 @@
 """Kareler + Nil sesi + sentez muzik/efekt + altyazi + logo -> mp4.
-Kullanim: python montaj.py <kare_dizini> <cikti.mp4> [--jl|--ikili] [--taslak]"""
+Kullanim: python montaj.py <kare_dizini> <cikti.mp4> [--jl|--ikili|--finalden] [--taslak]"""
 import sys, os, json, subprocess, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, '..')
-FR, OUT = sys.argv[1], sys.argv[2]; FPS = 24; N = 240; W, HT = 1080, 1920; SR = 48000; D = 10.
-TMP = OUT + '.wav'; IK = '--ikili' in sys.argv; JL = IK or '--jl' in sys.argv; SES, SON = ('bitirince', 7.72) if JL else ('felipe', 8.18)
+FR, OUT = sys.argv[1], sys.argv[2]; FPS = 24; FN = '--finalden' in sys.argv; N = 888 if FN else 240; W, HT = 1080, 1920; SR = 48000; D = N / FPS
+TMP = OUT + '.wav'; IK = FN or '--ikili' in sys.argv; JL = IK or '--jl' in sys.argv; SES, SON = ('final_oncesi', 36.5) if FN else ('bitirince', 7.72) if JL else ('felipe', 8.18)
 # ---- ses ----
 n = int(SR * D); mix = np.zeros((n, 2)); rng = np.random.default_rng(1)
 def add(t, x, g=1., pan=0.):
@@ -71,7 +71,26 @@ def fx_ikili():
     for t0 in (8.30, 8.54):
         t = T(.17); add(t0, lp(sum(np.sign(np.sin(2 * np.pi * f * t)) for f in (415, 523)), 2600) * np.minimum(1, (.17 - t) * 40), .10)      # korna
     t = T(2.2); add(7.8, lp(2 * ((np.cumsum(95 + 40 * t) / SR) % 1) - 1, 520) * np.minimum(1, t * 6), .20)                # motor
-fx_ikili() if IK else fx_jl() if JL else fx_felipe()
+def fx_finalden():
+    for t in (3.60, 6.92, 10.64, 12.60, 16.28, 22.36, 28.56, 33.38, 34.92): add(max(0, t - .16), whoosh(.36), .20)
+    buzz = lambda t0, g=.16: add(t0, lp(sum(np.sign(np.sin(2 * np.pi * f * T(.28))) for f in (147, 196)), 1500) * np.minimum(1, (.28 - T(.28)) * 30), g)
+    ding = lambda t0, f=2093, g=.26: add(t0, bell((f, f * 1.5), .5, 8), g)
+    thud = lambda t0, g=.55: add(t0, np.sin(2 * np.pi * (52 * T(.35) + 6 * (1 - np.exp(-T(.35) * 20)))) * np.exp(-T(.35) * 8), g)
+    cash = lambda t0: (add(t0, bell((2093, 3136), .09, 25), .30), add(t0 + .08, bell((2637, 3951, 5274), .9, 5), .34))
+    for i in range(4): add(.55 + i * .45, bell((880,), .10, 30), .16)                                                     # gerilim
+    thud(2.34); buzz(2.40, .10); ding(3.94); ding(4.02, 2637)
+    add(10.22, hp(noise(.04), 1800) * np.exp(-T(.04) * 90), .45); thud(10.24, .45); ding(10.34, 1760); buzz(11.14)        # kayit
+    for i in range(15): add(14.80 + i * .045, lp(noise(.05), 1400) * np.exp(-T(.05) * 80), .30, (i % 5 - 2) * .2)
+    cash(14.66)
+    for i, t0 in enumerate((17.3, 18.0, 18.7, 19.44)): ding(t0, (1047, 1319, 1568, 2093)[i], .24)
+    ding(21.22, 2637, .22)
+    for t0 in (25.70, 27.38): thud(t0, .6); add(t0, hp(noise(.03), 1500) * np.exp(-T(.03) * 100), .35)                    # damga
+    for i in range(20):
+        t0 = 30.55 + i * .145
+        if t0 < 33.3: add(t0, bell((3300 + 500 * (i % 3), 5200), .14, 30), .09, (-1) ** i * .3)
+    cash(31.88); add(33.50, bell((3136, 4699), .4, 10), .16); buzz(34.18); cash(35.0)
+    for i in range(12): add(34.95 + i * .15, bell((3300 + 500 * (i % 3), 5200), .14, 30), .08, (-1) ** i * .4)
+fx_finalden() if FN else fx_ikili() if IK else fx_jl() if JL else fx_felipe()
 raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', os.path.join(R, f'referans_paketi/{SES}/ses_nil_raw.mp3'), '-t', str(SON), '-af', f'afade=t=out:st={SON - .08}:d=0.08', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
 vo = np.frombuffer(raw, np.float32).astype(float); vo = vo / np.abs(vo).max() * .92
 env = lp(np.abs(np.pad(vo, (0, max(0, n - len(vo))))[:n]), 6); duck = 1 - .55 * np.clip(env / .10, 0, 1)
@@ -81,14 +100,15 @@ w = wave.open(TMP, 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(S
 # ---- goruntu ----
 F = lambda s: ImageFont.truetype(os.path.join(R, 'fonts/Anton-Regular.ttf'), s)
 ws = [x for x in json.load(open(os.path.join(R, f'referans_paketi/{SES}/words.json'))) if x['start'] < SON - .08]
-if JL:   # sayi ekranda rakamla
+if JL and not FN:   # sayi ekranda rakamla
     k = next(i for i, x in enumerate(ws) if x['text'].startswith('altm')); ws = ws[:k] + [dict(text='67.000$', start=ws[k]['start'], end=ws[k + 3]['end'])]
 G = []; g = []
 for x in ws:
     g.append(x)
-    if len(g) == 3 or x['text'][-1] in '.,?;' and not x['text'].endswith('000') or x['text'] in ('öldürürsen', "bırakırsan"): G.append(g); g = []
+    if len(g) == 3 or x['text'][-1] in ('.,?;:!' if FN else '.,?;') and not x['text'].endswith('000') or x['text'] in ('öldürürsen', "bırakırsan"): G.append(g); g = []
 if g: G.append(g)
-up = lambda s: s.replace('i', 'İ').replace('ı', 'I').upper().rstrip('.,;')
+EN = {'Protective': 'PROTECTIVE', 'Lucia\'nın': "LUCIA'NIN", 'Professional': 'PROFESSIONAL'}
+up = lambda s: EN[s] if s in EN else s.replace('i', 'İ').replace('ı', 'I').upper().rstrip('.,;')
 def caption(im, t):
     for i, g in enumerate(G):
         end = G[i + 1][0]['start'] if i + 1 < len(G) else g[-1]['end'] + .15
@@ -105,11 +125,17 @@ def caption(im, t):
                 d.text((x, y), a, font=f, fill='#FFD23F' if act or '$' in a and on else 'white', stroke_width=9, stroke_fill='#1B0B33', anchor='lm'); x += f.getlength(a) + 26
             return
 logo = Image.open(os.path.join(R, 'artozlab_logo.png')).convert('RGBA'); logo.thumbnail((190, 190), Image.LANCZOS)
+RZ = [(6.95, '1/5'), (12.62, '2/5'), (16.30, '3/5'), (22.38, '4/5'), (28.58, '5/5')]
+def rozet(im, t):
+    k = [x for x in RZ if x[0] <= t]
+    if not k: return
+    u = min(1, (t - k[-1][0]) / .25); s = 1 + .35 * np.sin(np.pi * u) * (1 - u * .3) if u < 1 else 1; f = F(int(78 * s)); w, h = 118 * s, 58 * s; d = ImageDraw.Draw(im); y = 235
+    d.rounded_rectangle((W / 2 - w - 7, y - h - 7, W / 2 + w + 7, y + h + 7), h, fill='#1B0B33'); d.rounded_rectangle((W / 2 - w, y - h, W / 2 + w, y + h), h, fill='#FFD23F'); d.text((W / 2, y), k[-1][1], font=f, fill='#1B0B33', anchor='mm')
 p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{HT}', '-r', str(FPS), '-i', '-', '-i', TMP, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000',
-                      '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', '10', '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)
+                      '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', str(D), '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)
 for i in range(N):
     im = Image.open(os.path.join(FR, f'{i - i % 2 if "--taslak" in sys.argv else i:04d}.png')).convert('RGB').resize((W, HT), Image.LANCZOS)
     if '--taslak' not in sys.argv: im = im.filter(ImageFilter.UnsharpMask(1.6, 55, 2))
     if JL: im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.18 if IK else 1.38)).enhance(1.06 if IK else 1.10)
-    im = im.convert('RGBA'); caption(im, i / FPS); im.alpha_composite(logo, ((W - logo.width) // 2, 1700)); p.stdin.write(im.convert('RGB').tobytes())
+    im = im.convert('RGBA'); caption(im, i / FPS); FN and rozet(im, i / FPS); im.alpha_composite(logo, ((W - logo.width) // 2, 1700)); p.stdin.write(im.convert('RGB').tobytes())
 p.stdin.close(); assert p.wait() == 0; os.remove(TMP); print('TAMAM', OUT)
