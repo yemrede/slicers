@@ -129,7 +129,7 @@ RZ = [(6.95, '1/5'), (12.62, '2/5'), (16.30, '3/5'), (22.38, '4/5'), (28.58, '5/
 def rozet(im, t):
     k = [x for x in RZ if x[0] <= t]
     if not k: return
-    u = min(1, (t - k[-1][0]) / .25); s = 1 + .35 * np.sin(np.pi * u) * (1 - u * .3) if u < 1 else 1; f = F(int(78 * s)); w, h = 118 * s, 58 * s; d = ImageDraw.Draw(im); y = 235
+    u = min(1, (t - k[-1][0]) / .25); s = 1 + .35 * np.sin(np.pi * u) * (1 - u * .3) if u < 1 else 1; f = F(int(78 * s)); w, h = 118 * s, 58 * s; d = ImageDraw.Draw(im); y = 190
     d.rounded_rectangle((W / 2 - w - 7, y - h - 7, W / 2 + w + 7, y + h + 7), h, fill='#1B0B33'); d.rounded_rectangle((W / 2 - w, y - h, W / 2 + w, y + h), h, fill='#FFD23F'); d.text((W / 2, y), k[-1][1], font=f, fill='#1B0B33', anchor='mm')
 p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{HT}', '-r', str(FPS), '-i', '-', '-i', TMP, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000',
                       '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', str(D), '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)

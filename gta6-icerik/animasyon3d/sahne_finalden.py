@@ -33,8 +33,9 @@ def heart(name, m):
 HR = [(heart('kalp0', GRY), heart('kalp1', PK)) for _ in range(4)]
 MAG = empty('buyutec'); tubes('bu1', [([V((p.x, 0, p.y + .30)) for p in ring((0, 0, 0), .155)], [.022] * 29)], GOLD, MAG); cap('bu2', (0, 0, -.05), (0, 0, .14), .026, WOOD, MAG); tubes('bu3', [([(-.09, -.01, .34), (-.07, -.01, .38), (-.03, -.01, .41)], [.008, .010, .006])], GLINT, MAG)
 BRD = empty('pano'); box('p1', (0, .03, 0), (2.06, .07, 1.06), DKB, BRD, .05); box('p2', (0, -.01, 0), (1.92, .03, .92), PAP, BRD, .03); lab('SUÇ PROFİLİ', .30, KO, BRD, (0, -.035, .28))
+QM = lab('? ? ?', .42, PK, BRD, (0, -.035, -.12), .006)
 def stamp(s, m, z):
-    e = empty('damga', BRD); e.location = (0, -.04, z); lab(s, .29, m, e, (-.17, 0, 0), .012); bm = bmesh.new(); add_cap(bm, (.70, 0, 0), (.76, 0, -.075), .024, .024, 10); add_cap(bm, (.76, 0, -.075), (.88, 0, .095), .024, .024, 10); obj('tik', bm, m, e); return e
+    e = empty('damga', BRD); e.location = (0, -.04, z); lab(s, .29, m, e, (-.17, 0, 0), .002); bm = bmesh.new(); add_cap(bm, (.70, 0, 0), (.76, 0, -.075), .024, .024, 10); add_cap(bm, (.76, 0, -.075), (.88, 0, .095), .024, .024, 10); obj('tik', bm, m, e); return e
 ST1, ST2 = stamp('PROFESSIONAL', GRN, .02), stamp('HARDENED', mat('turuncu', '#FF8A00', .5), -.27)
 PGY = empty('domuz'); ell('g1', (0, 0, .56), (.47, .50, .42), PIG, PGY, seg=40); ell('g2', (0, -.47, .55), (.17, .10, .13), PIG2, PGY); box('g3', (0, .0, .965), (.26, .07, .04), BLACK, PGY, .01)
 for sx in (-1, 1):
@@ -88,14 +89,14 @@ def frame(t):
     elif n == 5:                     # kalp gostergesi 4/4
         full = pop(t, 19.44, .4); g_ = ss(20.1, 20.4, t)
         for i, (a, b) in enumerate(HR):
-            q = pop(t, 16.55 + i * .09, .35); q2 = pop(t, (17.3, 18.0, 18.7, 19.44)[i], .35); p = (-.78 + .52 * i, -.15, 2.50 + .02 * math.sin(t * 4 + i) + .30 * g_); beat = 1 + .10 * max(0, math.sin(t * 7)) * (t > 19.6); show(a, q > .01 and q2 < .3); put(a, p, q * .86); show(b, q2 > .01); put(b, (p[0], p[1] - .02, p[2]), q2 * .92 * beat)
+            q = pop(t, 16.55 + i * .09, .35); q2 = pop(t, (17.3, 18.0, 18.7, 19.44)[i], .35); p = (-.78 + .52 * i, -.15, 2.50 + .02 * math.sin(t * 4 + i) + .22 * g_); beat = 1 + .10 * max(0, math.sin(t * 7)) * (t > 19.6); show(a, q > .01 and q2 < .3); put(a, p, q * .86); show(b, q2 > .01); put(b, (p[0], p[1] - .02, p[2]), q2 * .92 * beat)
         k = ss(19.3, 19.65, t); a = .04 * math.sin(t * 7) * k; nr = ss(16.4, 19.3, t)
         kaan(t, (mix(.74, .53, nr), 0, 0), -.10 - .12 * nr, head=(-.05, a, mix(.10, -.16, nr)), hands=H((-.44, -.30, 1.16 + a), None, k), palms={-1: STOP, 1: RP[1]}, look=(-.10 * nr, -.06), smile=mix(.1, .95, nr), op=.3 * k, brow=(.7, .15)); mira(t, (mix(-.74, -.53, nr), 0, 0), .10 + .12 * nr, head=(-.05, -a, mix(-.05, .14, nr)), hands=H(None, (.44, -.30, 1.16 - a), k), palms={-1: RP[-1], 1: STOP}, smile=.8)
-        tx('HOT TOGETHER', t, 21.20, (0, -.2, 2.34), .74); cam((.3 - .4 * z, -5.05 + .55 * z, 1.45), (0, 0, 1.50), 37, (0, -.3, 1.5), 4.)
+        tx('HOT TOGETHER', t, 21.20, (0, -.2, 2.30), .70); cam((.3 - .4 * z, -5.05 + .55 * z, 1.45), (0, 0, 1.50), 37, (0, -.3, 1.5), 4.)
     elif n == 6:                     # suc profili panosu
         q = pop(t, 22.45, .45); show(BRD, True); put(BRD, (0, .25, mix(3.6, 2.76, min(1.05, q))), .98, .06, .03 * math.sin(t * 1.7)); 
         for s_, t0, z0 in ((ST1, 25.62, .02), (ST2, 27.30, -.27)): v = ss(0, .14, t - t0); show(s_, t > t0); s_.scale = (mix(2.2, 1, v),) * 3; s_.location = (0, -.04 - .5 * (1 - v), z0); s_.rotation_euler = (0, -.03, 0)
-        ok = ss(25.6, 25.9, t); a = .05 * math.sin(t * 6) * ok; show(MAG, True)
+        show(QM, t < 25.62); QM.scale = (1 + .06 * math.sin(t * 6),) * 3; ok = ss(25.6, 25.9, t); a = .05 * math.sin(t * 6) * ok; show(MAG, True)
         kaan(t, (.58, 0, 0), -.10, head=(-.10, .05 * w, -.10 + .10 * math.sin(t * 1.6)), hands={-1: (-.24 + .03 * math.sin(t * 1.6), -.55, 1.27), 1: mv(REST[1], (.40, -.26, 1.15 + a), ok)}, grip={-1: True, 1: True}, palms={-1: ((1, 0, 0), (0, -.6, .6)), 1: ((-1, 0, 0), (.2, -.1, 1))}, look=(-.05, -.16), brow=(mix(-.2, .8, ok), .05), smile=mix(0, 1, ok), op=.4 * ok); put(MAG, K.L[-1]['HM'] @ V((0, -.03, .062)), 1., 0, 0, .15)
         mira(t, (-.56, 0, 0), .10, hands=H((-.50, -.18, 1.36), None, ss(23.2, 23.6, t)), palms={-1: ((0, -1, .2), (-.1, .1, 1)), 1: RP[1]}, head=(-.06, .04 * w, .06)); cam((-.28 + .4 * z, -5.35 + .4 * z, 1.45), (0, 0, 1.62), 36, (0, -.2, 1.6), 4.5)
     elif n in (7, 9):                # dev kumbara
