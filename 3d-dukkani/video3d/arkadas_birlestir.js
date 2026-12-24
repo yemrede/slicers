@@ -4,7 +4,7 @@ const fs = require('fs'), os = require('os'), path = require('path');
 const { execFileSync } = require('child_process'); const { chromium } = require('playwright');
 const [,, KARE, CIKTI, ONIZLE] = process.argv, MARKA = path.join(__dirname, '..', 'marka');
 const fps = 24, n = 996, S3 = 41.5, DUR = 46, O = '#F26B2A';
-const TK = require('./takip.js')(16.35);   // beğen + takip et kartı (başlangıç sn)
+const TK = require('./takip.js')(16.9, 'kisa');   // beğen + takip et kartı (başlangıç sn)
 const S = [
   { a: 0, b: 4.7, k: 1, h: 'Sınıfa yeni gelen çocuk<br><em>hiç konuşmuyordu.</em>' },
   { a: 5.8, b: 8.4, h: 'Sadece <em>çiziyordu.</em>' },

@@ -27,5 +27,5 @@ const b=u-BE,k=b<0?0:1;el('kd').style.opacity=k;el('kc').style.opacity=1-k;docum
 const f=u-TA,m=c(f/.12);el('dg').style.background=f<0?'#F26B2A':'#1F9E87';el('d1').style.opacity=f<0?1:0;el('d2').style.opacity=f<0?0:m;el('d2').style.fontSize='33px';el('dg').style.transform='scale('+(f<0?1-.1*c((f+.14)/.14):1+.16*Math.exp(-f*6)*Math.cos(f*14))+')';
 H.forEach((h,i)=>{const q=(u-h.t)/h.d,e=U[i];if(!v||q<=0||q>=1){e.style.opacity=0;return}const p=eo(q);e.style.opacity=c(q/.12)*(1-c((q-.6)/.4));e.style.transform='translate('+(h.x+h.dx*p+14*Math.sin(q*9+i)-30)+'px,'+(h.y+h.dy*p-30)+'px) rotate('+(22*Math.sin(q*5+i))+'deg) scale('+h.s*geri(q/.25)+')'})}})();`,
   // ses-takip.wav, kartın başladığı ana yerleştirilir
-  ses: `[2:a]adelay=${Math.round(A*1000)}:all=1,apad[k];[1:a][k]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.86:level=false[o]`,
+  ses: `[2:a]adelay=${Math.round(A*1000)}:all=1,apad[k];[1:a][k]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.80:level=false[o]`,
 });
