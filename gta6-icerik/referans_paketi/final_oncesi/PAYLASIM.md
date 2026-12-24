@@ -1,4 +1,4 @@
-# Paylaşım metni (ONAY BEKLİYOR)
+# Paylaşım metni (ONAYLANDI, 24 Ara 16:00 planlandı)
 Başlık: GTA 6'da Son Görevden Önce Bu 5 Şeyi Yap! 🛑
 
 GTA 6'da son göreve bu 5 şey olmadan girme! 👇
