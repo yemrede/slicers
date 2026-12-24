@@ -100,42 +100,6 @@
       "dosya": "videolar/2026-12-23-3.mp4"
     },
     {
-      "tarih": "2026-12-24",
-      "tur": "gorsel",
-      "konu": "Ayar Kartı #07: Üst yüzeyde delikler",
-      "onay": true,
-      "paylasildi": false,
-      "kart": {
-        "etiket": "Ayar kartı · #07",
-        "baslik": "Üst yüzeyde<br><em>delikler</em> mi var?",
-        "alt": "Buna <b>pillowing</b> denir. Üst katmanlar, altındaki seyrek dolgunun üstünde köprü kuramayınca oluşur.",
-        "satirlar": [
-          {
-            "ad": "Üst katman sayısı",
-            "deger": "4–6",
-            "aciklama": "Ya da üst kabuk kalınlığı en az 0,8–1 mm."
-          },
-          {
-            "ad": "Dolgu oranı",
-            "deger": "%15 ve üstü",
-            "aciklama": "Çok seyrek dolgu, üst katmanın altını boş bırakır."
-          },
-          {
-            "ad": "Üst yüzey fanı",
-            "deger": "%100",
-            "aciklama": "PLA'da köprüler hızlı soğursa sarkmaz."
-          },
-          {
-            "ad": "Ütüleme (Ironing)",
-            "deger": "Üst yüzey",
-            "aciklama": "Nozul son katmanın üstünden geçip yüzeyi pürüzsüzleştirir."
-          }
-        ],
-        "not": "Bambu Studio / OrcaSlicer: Güç → Üst kabuk katmanları &nbsp;·&nbsp; Kalite → Ütüleme"
-      },
-      "aciklama": "Baskının üst yüzeyinde delikler ya da kabarcıklar mı var? 🕳️ Buna pillowing deniyor.\n\n4 ayarla çöz:\n1️⃣ Üst katman sayısını 4–6 yap\n2️⃣ Dolguyu %15'in altına düşürme\n3️⃣ Üst yüzeyde fanı %100 çalıştır (PLA)\n4️⃣ Pürüzsüz yüzey için ütülemeyi (ironing) aç\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nÜtülemeyi hiç denedin mi? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #pillowing #orcaslicer"
-    },
-    {
       "tarih": "2026-12-25",
       "tur": "reels",
       "konu": "Ayar Kartı #04: İlk katman yapışmıyor",
@@ -545,6 +509,42 @@
       },
       "aciklama": "3D baskını kaça satmalısın? 💸\n\n3 yöntem:\n⚖️ Gram başı: basit ama hafif ve uzun baskılarda zarar ettirir\n⏱️ Saat başı: adil ama müşteriye anlatması zor\n📦 Adet başı: maliyet + emek + kâr, seri üretimde en kârlısı\n\nKısa kural: Fiyat = maliyet × 2,5–3\n\n📌 Kaydet, ilk siparişinde lazım olacak.\nSen hangi yöntemi kullanıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #3dbaskısatış #küçükişletme",
       "kapak_ms": 11850
+    },
+    {
+      "tarih": "2027-01-05",
+      "tur": "gorsel",
+      "konu": "Ayar Kartı #07: Üst yüzeyde delikler",
+      "onay": true,
+      "paylasildi": false,
+      "kart": {
+        "etiket": "Ayar kartı · #07",
+        "baslik": "Üst yüzeyde<br><em>delikler</em> mi var?",
+        "alt": "Buna <b>pillowing</b> denir. Üst katmanlar, altındaki seyrek dolgunun üstünde köprü kuramayınca oluşur.",
+        "satirlar": [
+          {
+            "ad": "Üst katman sayısı",
+            "deger": "4–6",
+            "aciklama": "Ya da üst kabuk kalınlığı en az 0,8–1 mm."
+          },
+          {
+            "ad": "Dolgu oranı",
+            "deger": "%15 ve üstü",
+            "aciklama": "Çok seyrek dolgu, üst katmanın altını boş bırakır."
+          },
+          {
+            "ad": "Üst yüzey fanı",
+            "deger": "%100",
+            "aciklama": "PLA'da köprüler hızlı soğursa sarkmaz."
+          },
+          {
+            "ad": "Ütüleme (Ironing)",
+            "deger": "Üst yüzey",
+            "aciklama": "Nozul son katmanın üstünden geçip yüzeyi pürüzsüzleştirir."
+          }
+        ],
+        "not": "Bambu Studio / OrcaSlicer: Güç → Üst kabuk katmanları &nbsp;·&nbsp; Kalite → Ütüleme"
+      },
+      "aciklama": "Baskının üst yüzeyinde delikler ya da kabarcıklar mı var? 🕳️ Buna pillowing deniyor.\n\n4 ayarla çöz:\n1️⃣ Üst katman sayısını 4–6 yap\n2️⃣ Dolguyu %15'in altına düşürme\n3️⃣ Üst yüzeyde fanı %100 çalıştır (PLA)\n4️⃣ Pürüzsüz yüzey için ütülemeyi (ironing) aç\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nÜtülemeyi hiç denedin mi? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #pillowing #orcaslicer"
     }
   ]
 }
