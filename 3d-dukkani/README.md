@@ -65,3 +65,4 @@ Dedemin Radyosu filmi (`video3d/radyo.py`, 46 sn): "yedek parça bas" temalı du
 Ada'nın Yeni Arkadaşı filmi (`video3d/arkadas.py`, 46 sn): sınıfa yeni gelen çocuğun çizimini basma hikâyesi. Doku klasörü: `outfit800.ttf`, `robot.png`, `ikisi.png` (kopyaları `marka/cizim-robot.png`, `marka/cizim-ikisi.png`). Sonra `arkadas.py <doku> <kareler>`, `arkadas_ses.py`, `arkadas_birlestir.js <kareler> <çıktı.mp4>`. Kapak karesi: 33700 ms. `videolar/taslak-*.mp4` dosyaları kullanıcı onayı bekler, onaysız paylaşma.
 
 Kapak görseli: `video3d/radyo_kapak.py <doku> <klasör>` sahneyi ve başlıktaki düğmeyi çizer, `radyo_kapak.js <klasör> <çıktı.jpg>` başlığı ekler. Çıktı `gonderiler/kapak/`. Önemli öğeler ortadaki 1080×1440 alanda (y 240–1680) kalmalı.
+Ada kapağı aynı biçimde: `arkadas_kapak.py` + `arkadas_kapak.js` -> `gonderiler/kapak/adanin-yeni-arkadasi.jpg`. Yeni Reels'lerde kapak paylaşım anında `cover_url` ile verilir (`thumb_offset` ile birlikte kullanılmaz).
