@@ -29,13 +29,13 @@ const html = `<html><head><style>
 .d{color:#2E2D2B}.d h1{text-shadow:none}.d h1 em{color:#E4571A}
 .kart{top:1390px;right:auto;background:#FFF8EC;border-radius:36px;padding:30px 44px 36px;box-shadow:0 14px 50px rgba(0,0,0,.25)}
 .no{display:inline-flex;align-items:center;height:62px;padding:0 26px;border-radius:31px;background:${O};color:#fff;font:700 34px Outfit;margin-bottom:22px}
-#out{position:absolute;inset:0;background:#2E2D2B;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;color:#EAE9E3}
+#out{position:absolute;inset:0;box-sizing:border-box;padding-top:170px;background:#2E2D2B;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;color:#EAE9E3}
 #out h2{font:700 88px/1.1 Outfit;letter-spacing:-2px;text-align:center}#out h2 b{color:${O}}
 .iz div{position:relative;width:460px;height:460px;border-radius:50%;overflow:hidden;background:#111;border:10px solid ${O}}.iz img{position:absolute;width:600px;left:-80px;top:-190px}
 #out .c{font:600 42px Outfit;color:#D9D6CE}#out .l{display:flex;align-items:center;gap:26px;font:700 32px 'JetBrains Mono';color:${O};letter-spacing:2px}#out .l img{height:120px}
 </style></head><body><img id="bg"><div class="g" id="g1"></div>
 ${S.map((s, i) => `<div class="s ${s.k ? 'k' : ''} ${s.s ? 'd' : ''} ${s.kart ? 'kart' : ''}" id="s${i}">${s.no ? `<div class="no">${s.no}</div>` : ''}<h1>${s.h}</h1>${s.p ? `<p>${s.p}</p>` : ''}</div>`).join('')}
-<div id="out"><div class="iz"><div><img src="data:image/jpeg;base64,${(f => fs.existsSync(f) ? fs.readFileSync(f).toString('base64') : '')(path.join(KARE, '00805.jpg'))}"></div></div><h2>Senin ilk<br><b>arkadaşın</b><br>kimdi?</h2><div class="c">Yorumlara etiketle</div><div class="l"><img src="data:image/png;base64,${b64('logo-acik.png')}">@3DUKKANI</div></div>
+<div id="out"><div class="iz"><div><img src="data:image/jpeg;base64,${(f => fs.existsSync(f) ? fs.readFileSync(f).toString('base64') : '')(path.join(KARE, '00805.jpg'))}"></div></div><h2>Senin ilk<br><b>arkadaşın</b><br>kimdi?</h2><div class="c">Yorumlara etiketle</div><div class="l">@3DUKKANIMIZ</div>${require('./seri_tabela.js')(300)}</div>
 <script>const S=${JSON.stringify(S)},cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3);
 window.ciz=t=>{S.forEach((s,i)=>{const g=s.k?1:eo((t-s.a)/.45),c=1-cl((t-s.b+.2)/.2),e=document.getElementById('s'+i);e.style.opacity=t<s.a&&!s.k?0:g*c;e.style.transform='translateY('+(1-g)*40+'px)'});
 document.getElementById('g1').style.opacity=Math.max(...S.map(s=>(s.k?1:cl((t-s.a+.3)/.4))*(1-cl((t-s.b)/.5))));

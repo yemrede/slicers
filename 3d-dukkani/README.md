@@ -1,6 +1,6 @@
 # 3D Dükkanı · Instagram gönderi kiti
 
-@3dukkani Instagram hesabının günlük gönderileri burada üretilir ve buradan paylaşılır.
+@3dukkanimiz Instagram hesabının günlük gönderileri burada üretilir ve buradan paylaşılır.
 
 - `plan.json`: Gönderi planı. Her gün tek gönderi: `tur` ya `gorsel` ya `reels`. Her gönderinin tarihi, kart içeriği, Instagram açıklaması, `onay`, `paylasildi` ve (Reels için) `kapak_ms` bilgisi.
 - `uret.js`: `gorsel` gönderileri üretir: `node 3d-dukkani/uret.js [YYYY-AA-GG]` → `gonderiler/<tarih>.jpg` (1080×1350, 4:5).
@@ -32,7 +32,7 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
    - `gorsel`: `https://raw.githubusercontent.com/yemrede/slicers/claude/sleepy-planck-kpncdo/3d-dukkani/gonderiler/<tarih>.jpg`
    - `reels`: `https://raw.githubusercontent.com/yemrede/slicers/claude/sleepy-planck-kpncdo/3d-dukkani/videolar/<tarih>.mp4`
    `curl -sI` ile 200 döndüğünü doğrula. Dönmüyorsa paylaşma, raporla.
-5. Paylaş (hesap `17841471210828710`, @3dukkani):
+5. Paylaş (hesap `17841471210828710`, @3dukkanimiz):
    - `gorsel`: Windsor `instagram_create_image_post` → `image_url`, `caption` = `aciklama`, `alt_text` = `konu`.
    - `reels`: Windsor `instagram_create_video_post` → `video_url`, `caption` = `aciklama`, `thumb_offset` = `kapak_ms`, `share_to_feed` = true.
 6. Başarılıysa `paylasildi: true` ve dönen medya kimliğini `medya_id` olarak yaz, commit et ve dala push et.
@@ -66,4 +66,4 @@ Ada'nın Yeni Arkadaşı filmi (`video3d/arkadas.py`, 46 sn): sınıfa yeni gele
 
 Kapak görseli: `video3d/radyo_kapak.py <doku> <klasör>` sahneyi ve başlıktaki düğmeyi çizer, `radyo_kapak.js <klasör> <çıktı.jpg>` başlığı ekler. Çıktı `gonderiler/kapak/`. Önemli öğeler ortadaki 1080×1440 alanda (y 240–1680) kalmalı.
 Ada kapağı aynı biçimde: `arkadas_kapak.py` + `arkadas_kapak.js` -> `gonderiler/kapak/adanin-yeni-arkadasi.jpg`. Yeni Reels'lerde kapak paylaşım anında `cover_url` ile verilir (`thumb_offset` ile birlikte kullanılmaz).
-Seri adı: **3Dükkanı Hikayeleri** (hikâye filmleri: yılbaşı, Dedemin Radyosu, Ada'nın Yeni Arkadaşı, Pıtır'ın Yaması). Her kapağın üstünde `video3d/seri_tabela.js` tabelası bulunur; yeni kapakta sahnenin y 262–405 aralığını boş bırak.
+Seri adı: **3Dükkanı Hikayeleri** (hikâye filmleri: yılbaşı, Dedemin Radyosu, Ada'nın Yeni Arkadaşı, Pıtır'ın Yaması). Her kapağın üstünde `video3d/seri_tabela.js` tabelası bulunur; yeni kapakta sahnenin y 316–460 aralığını boş bırak. Izgara yalnızca y 240–1680 alanını gösterir; sağ üstte Reels simgesi, sol altta (y 1520+) izlenme sayısı biner: başlık y 1560 üstünde bitsin.
