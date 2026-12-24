@@ -67,3 +67,5 @@ Ada'nın Yeni Arkadaşı filmi (`video3d/arkadas.py`, 46 sn): sınıfa yeni gele
 Kapak görseli: `video3d/radyo_kapak.py <doku> <klasör>` sahneyi ve başlıktaki düğmeyi çizer, `radyo_kapak.js <klasör> <çıktı.jpg>` başlığı ekler. Çıktı `gonderiler/kapak/`. Önemli öğeler ortadaki 1080×1440 alanda (y 240–1680) kalmalı.
 Ada kapağı aynı biçimde: `arkadas_kapak.py` + `arkadas_kapak.js` -> `gonderiler/kapak/adanin-yeni-arkadasi.jpg`. Yeni Reels'lerde kapak paylaşım anında `cover_url` ile verilir (`thumb_offset` ile birlikte kullanılmaz).
 Seri adı: **3Dükkanı Hikayeleri** (hikâye filmleri: yılbaşı, Dedemin Radyosu, Ada'nın Yeni Arkadaşı, Pıtır'ın Yaması). Her kapağın üstünde `video3d/seri_tabela.js` tabelası bulunur; yeni kapakta sahnenin y 316–460 aralığını boş bırak. Izgara yalnızca y 240–1680 alanını gösterir; sağ üstte Reels simgesi, sol altta (y 1520+) izlenme sayısı biner: başlık y 1560 üstünde bitsin.
+
+**27 Aralık 2026:** plan.json'da bilerek kayıt yoktur. "Ada'nın Yeni Arkadaşı" (`videolar/2026-12-27-ada.mp4`, metin aynı adlı `.txt`) kapak görseliyle, tek seferlik ayrı bir görevle 12:25'te paylaşılır. Bu güne başka gönderi ekleme.

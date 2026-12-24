@@ -191,43 +191,6 @@
       "aciklama": "Şeffaf filament aldın ama baskı süt gibi bulanık mı çıktı? 🌟\n\nSebep: katmanların arasında kalan minik hava boşlukları ışığı dağıtıyor. 4 ayarla düzelir:\n1️⃣ Nozul sıcaklığını 10–15°C artır\n2️⃣ Dolguyu %100 ve hizalı yap\n3️⃣ Hızı yarıya indir\n4️⃣ Soğutma fanını %20–40'a düşür\n\n⚠️ İçine sadece LED mum koy, PLA sıcakta yumuşar.\n\n📌 Kaydet, yılbaşı yıldızın ışıl ışıl olsun.\n\n#3dbaskı #3dyazıcı #3dprinting #şeffaffilament #yılbaşı"
     },
     {
-      "tarih": "2026-12-27",
-      "tur": "reels",
-      "konu": "Dolgu deseni rehberi",
-      "onay": true,
-      "paylasildi": false,
-      "kart": {
-        "etiket": "Dilimleyici rehberi",
-        "baslik": "Hangi <em>dolgu deseni</em>?",
-        "alt": "Dolgu, parçanın iç iskeleti. Doğru desen hem süreyi hem dayanımı değiştirir.",
-        "satirlar": [
-          {
-            "ad": "Grid / Rectilinear",
-            "deger": "Hızlı",
-            "aciklama": "Basit ve hızlı. Günlük baskılar için yeterli."
-          },
-          {
-            "ad": "Gyroid",
-            "deger": "Her yöne sağlam",
-            "aciklama": "Kuvveti her yönde eşit taşır, esnek parçalarda da iyi."
-          },
-          {
-            "ad": "Cubic",
-            "deger": "Dengeli",
-            "aciklama": "3 boyutlu yapı, az malzemeyle iyi dayanım."
-          },
-          {
-            "ad": "Lightning",
-            "deger": "En hızlı",
-            "aciklama": "Sadece üst yüzeyi taşır. Dekor için, fonksiyonel parça için değil."
-          }
-        ],
-        "ipucu": "Oran: dekor %10–15, fonksiyonel parça %20–40. Dayanım için dolgudan önce duvar sayısını artır."
-      },
-      "aciklama": "Hangi dolgu desenini seçmelisin? 🧩\n\n⚡ Grid / Rectilinear: hızlı, günlük baskılar için\n🌀 Gyroid: her yöne sağlam\n🧊 Cubic: az malzemeyle dengeli dayanım\n⚡ Lightning: en hızlı, sadece dekor için\n\nOran: dekor %10–15, fonksiyonel parça %20–40.\nDayanım lazımsa önce duvar sayısını artır, sonra dolguyu.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen hangisini kullanıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #gyroid #infill",
-      "kapak_ms": 13950
-    },
-    {
       "tarih": "2026-12-28",
       "tur": "gorsel",
       "konu": "Ayar Kartı #08: Eksik ekstrüzyon",
@@ -557,6 +520,43 @@
         "not": "Bambu Studio / OrcaSlicer: Güç → Üst kabuk katmanları &nbsp;·&nbsp; Kalite → Ütüleme"
       },
       "aciklama": "Baskının üst yüzeyinde delikler ya da kabarcıklar mı var? 🕳️ Buna pillowing deniyor.\n\n4 ayarla çöz:\n1️⃣ Üst katman sayısını 4–6 yap\n2️⃣ Dolguyu %15'in altına düşürme\n3️⃣ Üst yüzeyde fanı %100 çalıştır (PLA)\n4️⃣ Pürüzsüz yüzey için ütülemeyi (ironing) aç\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nÜtülemeyi hiç denedin mi? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #pillowing #orcaslicer"
+    },
+    {
+      "tarih": "2027-01-06",
+      "tur": "reels",
+      "konu": "Dolgu deseni rehberi",
+      "onay": true,
+      "paylasildi": false,
+      "kart": {
+        "etiket": "Dilimleyici rehberi",
+        "baslik": "Hangi <em>dolgu deseni</em>?",
+        "alt": "Dolgu, parçanın iç iskeleti. Doğru desen hem süreyi hem dayanımı değiştirir.",
+        "satirlar": [
+          {
+            "ad": "Grid / Rectilinear",
+            "deger": "Hızlı",
+            "aciklama": "Basit ve hızlı. Günlük baskılar için yeterli."
+          },
+          {
+            "ad": "Gyroid",
+            "deger": "Her yöne sağlam",
+            "aciklama": "Kuvveti her yönde eşit taşır, esnek parçalarda da iyi."
+          },
+          {
+            "ad": "Cubic",
+            "deger": "Dengeli",
+            "aciklama": "3 boyutlu yapı, az malzemeyle iyi dayanım."
+          },
+          {
+            "ad": "Lightning",
+            "deger": "En hızlı",
+            "aciklama": "Sadece üst yüzeyi taşır. Dekor için, fonksiyonel parça için değil."
+          }
+        ],
+        "ipucu": "Oran: dekor %10–15, fonksiyonel parça %20–40. Dayanım için dolgudan önce duvar sayısını artır."
+      },
+      "aciklama": "Hangi dolgu desenini seçmelisin? 🧩\n\n⚡ Grid / Rectilinear: hızlı, günlük baskılar için\n🌀 Gyroid: her yöne sağlam\n🧊 Cubic: az malzemeyle dengeli dayanım\n⚡ Lightning: en hızlı, sadece dekor için\n\nOran: dekor %10–15, fonksiyonel parça %20–40.\nDayanım lazımsa önce duvar sayısını artır, sonra dolguyu.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen hangisini kullanıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #gyroid #infill",
+      "kapak_ms": 13950
     }
   ]
 }
