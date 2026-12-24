@@ -1,0 +1,21 @@
+Fotoğraftan 3D baskı yapılır mı? Yapılır. Bazen de kaybolan bir arkadaş geri gelir. 🧡
+
+Pıtır otobüste unutuldu, geriye tek bir fotoğraf kaldı. Yapay zekâ onu yeniden çizdi ama sırtındaki yamayı bilemedi. Onu annesi hatırladı.
+
+Sen de denemek istersen:
+1️⃣ Fotoğraf: tek nesne, sade arka plan, yumuşak ışık.
+2️⃣ Fotoğraftan 3B model üreten bir yapay zekâ aracına yükle.
+3️⃣ Modeli çevirip arkasına bak. Fotoğrafta görünmeyen yeri yapay zekâ tahmin eder.
+4️⃣ Eksik parçayı Claude'a tarif et: ölçüsünü ve ayrıntısını yaz.
+5️⃣ STL'yi dilimle, ince yerleri kontrol et, bas.
+
+💡 Claude'un 3D Builds özelliği şu an ücretli planlarda ve beta. Ücretsiz yol: Claude'dan OpenSCAD kodu iste, ücretsiz OpenSCAD programında açıp STL olarak kaydet.
+
+🔒 Çocuğunun değil, oyuncağın fotoğrafını yükle. Aracın gizlilik ve indirme koşullarına da bak.
+
+📌 Kaydet, bir gün lazım olur.
+Sen hangi fotoğrafı elinde tutmak isterdin? 👇
+
+🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.
+
+#3dbaskı #3dyazıcı #3dprinting #yapayzeka #oyuncak
