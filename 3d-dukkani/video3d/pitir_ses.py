@@ -70,7 +70,7 @@ FX += hs*.006*np.clip((t-11.7)/.2,0,1)*np.clip((13.0-t)/.2,0,1); tik(13.05, .16,
 for k in range(8): tik(19.4+k*.6, .028, 2400 if k%2 else 1900)     # sessizlikte saat
 for k in range(12): FX += 0; x = T(.16); ek(FX, bant(rng.standard_normal(len(x)), 1500, 5000)*np.sin(np.pi*x/.16)**2, 24.1+k*.238, .035, .2)          # ip
 rk = np.random.default_rng(2); q = 27.7
-while q < 29.4: tik(q, rk.uniform(.05,.09), rk.uniform(1500,2100)); q += rk.uniform(.045,.085)
+while q < 29.25: tik(q, rk.uniform(.05,.09), rk.uniform(1500,2100)); q += rk.uniform(.045,.085)
 tik(33.6, .3)                                        # yama yerine oturur
 def motor(t0, d, g): x = T(d); f = 320+100*np.sign(np.sin(2*np.pi*1.7*x))+55*np.sin(2*np.pi*.9*x); ek(FX, (np.sin(2*np.pi*np.cumsum(f)/SR)+.4*np.sin(4*np.pi*np.cumsum(f)/SR))*np.minimum(1,x/.3)*np.minimum(1,(d-x)/.4)*(.7+.3*np.sin(2*np.pi*13*x)), t0, g)
 motor(34.6, 3.3, .012)

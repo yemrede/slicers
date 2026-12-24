@@ -173,7 +173,7 @@ def ara(t, Y):
     return list(Y[-1][1:])
 #        t, hedef x,y,z, görüş yüksekliği, azimut, yükselti, f   (alt yazı altta: özne üst yarıda)
 YOL = dict(gece=[(0,-.5,0,5.6,12.5,-12,9,60),(4.6,0,0,5.0,8.6,-3,10,14)],
-           oto=[(0,-2.7,-1.6,4.5,4.6,-8,3,4),(2.0,-2.7,-1.6,4.4,5.4,-4,3,4),(3.6,-1.8,-4,4.0,15.5,8,6,40),(5.4,-1.0,-4,4.0,16.5,12,6,40)],
+           oto=[(0,-2.7,-1.6,4.5,4.6,-8,3,4),(2.0,-2.7,-1.6,4.4,5.4,-4,3,4),(2.001,-1.9,-4,4.0,14.0,5,6,40),(5.4,-1.0,-4,4.0,16.0,12,6,40)],
            foto=[(0,0,-8,5.2,10.2,-9,6,5),(1.6,0,-8,5.2,9.2,-3,5,5),(4.4,0,-8,5.15,8.6,3,5,5)],
            cevir=[(0,0,-6.8,4.5,8.8,-9,9,7),(2.2,0,-7.2,4.45,8.2,-3,9,7),(4.6,0,-7.4,4.45,7.7,4,8,7)],
            bos=[(0,0,-7.4,4.45,7.7,4,8,7),(3.0,0,-7.5,4.35,6.6,-3,8,6),(5.0,.1,-7.0,4.6,7.2,-3,8,7)],
@@ -202,9 +202,9 @@ def durum(i):
         mod('gece'); goster(ODA, MIRA[0]); nk.energy = 160; nk.color = srgb('#FFB765')[:3]; NOK.location = (5.6,1.0,5.6); b = ys((u-1.5)/.8)
         otur(MIRA, 0, 1.7, t, (.2+.12*b, .05*b, -.45*b), (-.75,-.75+.25*b), 1.55); yuz(MIRA, 'kapali' if kirp or 3.6 < u < 3.8 else 'acik', 'uz', 'kas_uz')
     elif ad == 'oto':
-        mod('aksam'); v = cl((u-1.9)/3.5); x = 25*v**2.1; goster(SOK, OTO, BZ, *([ANNE[0], MIRA[0]] if u > 1.7 else [])); OTO.location = (x,0,.05*math.sin(u*9)*(v > 0)); koy(BZ, x-2.75, -1.55, 3.82, .3, -.12); nk.energy = 90; NOK.location = (x-2.6,-1.2,6.6)
+        mod('aksam'); v = cl((u-1.9)/3.5); x = 25*v**2.1; goster(SOK, OTO, BZ, *([ANNE[0], MIRA[0]] if u > 2.0 else [])); OTO.location = (x,0,.05*math.sin(u*9)*(v > 0)); koy(BZ, x-2.75, -1.55, 3.82, .3, -.12); nk.energy = 90; NOK.location = (x-2.6,-1.2,6.6)
         k = ys((u-2.4)/.5); otur(ANNE, -4.0, -8.6, t, (.0,0,0), (0,0), .3, PI-.35); otur(MIRA, -1.5, -8.9, t, (0,0,0), (-.1,-1.5*k), .3, PI-.45)
-        for P in (ANNE, MIRA) if u > 1.7 else (): yuz(P, 'acik', 'uz', 'kas_uz')
+        for P in (ANNE, MIRA) if u > 2.0 else (): yuz(P, 'acik', 'uz', 'kas_uz')
     elif ad == 'foto':
         mod('masa'); goster(EV, TEL, ET, ANNE[0]); TEL.scale = (.92,)*3; TEL.location = (0,-8,4.75+.04*math.sin(u*1.6)); TEL.rotation_euler = (-.1,.03*math.sin(u*1.2),.04*math.sin(u)); p = cl((u-1.7)/1.3); FE.default_value = 1.02-1.04*ys(p); z_ = -2.35+4.7*(1.02-1.04*ys(p)); CZG.location.z = cl(z_,-2.33,2.33); CZG.hide_render = not 0 < p < 1
         ET.location = (1.34,-8.05,3.6+.04*math.sin(u*1.6)); nk.energy = 70; NOK.location = (0,-7.0,5.2)
