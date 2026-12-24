@@ -7,7 +7,7 @@ const fps = 24, n = 996, S3 = 41.5, DUR = 46, O = '#F26B2A';
 const S = [
   { a: 0, b: 4.7, k: 1, h: 'Sınıfa yeni gelen çocuk<br><em>hiç konuşmuyordu.</em>' },
   { a: 5.8, b: 8.4, h: 'Sadece <em>çiziyordu.</em>' },
-  { a: 8.9, b: 11.6, h: 'Defterinde <em>küçük bir robot</em> vardı.' },
+  { a: 8.9, b: 11.6, h: 'Defterinde<br><em>küçük bir robot</em> vardı.' },
   { a: 11.95, b: 13.5, h: '<em>Yapayalnızdı.</em>' },
   { a: 13.9, b: 15.4, h: 'O akşam <em>eve koştum…</em>' },
   { a: 15.5, b: 19.9, h: 've annemle<br><em>o robotu bastık.</em>' },
