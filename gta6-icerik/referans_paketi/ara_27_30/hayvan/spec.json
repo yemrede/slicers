@@ -1,0 +1,451 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/ara_27_30/hayvan/ses_nil_raw.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/ara_27_30/hayvan/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "t": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/thrax.mp4",
+  "h": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/hayvan.mp4",
+  "k": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/kursun1.mp4",
+  "n": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/tank1.mp4",
+  "z": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/hz.mp4",
+  "g": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/siginak.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/ara/out_hayvan/GTA6_4_Efsane_Hayvan.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "h",
+   "t": 309.0,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 1.95,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 347.0,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 3.7,
+   "eq": "eq=gamma=1.4:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 477.0,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 4.9
+  },
+  {
+   "s": "h",
+   "t": 788.8,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 6.08
+  },
+  {
+   "s": "h",
+   "t": 717.2,
+   "crop": [
+    0,
+    52,
+    804
+   ],
+   "end": 9.1,
+   "eq": "eq=gamma=1.6:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 835.5,
+   "crop": [
+    360,
+    50,
+    760
+   ],
+   "end": 11.4
+  },
+  {
+   "s": "h",
+   "t": 839.6,
+   "crop": [
+    320,
+    50,
+    730
+   ],
+   "end": 13.55
+  },
+  {
+   "s": "h",
+   "t": 437.2,
+   "crop": [
+    400,
+    52,
+    804
+   ],
+   "end": 15.2
+  },
+  {
+   "s": "h",
+   "t": 471.2,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 17.05
+  },
+  {
+   "s": "h",
+   "t": 311.0,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 19.75
+  },
+  {
+   "s": "h",
+   "t": 478.4,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 20.85
+  },
+  {
+   "s": "h",
+   "t": 755.4,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 22.55,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 731.2,
+   "crop": [
+    290,
+    60,
+    790
+   ],
+   "end": 24.15
+  },
+  {
+   "s": "h",
+   "t": 770.4,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 26.4
+  },
+  {
+   "s": "h",
+   "t": 788.6,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 28.05
+  },
+  {
+   "s": "h",
+   "t": 474.0,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 29.85
+  },
+  {
+   "s": "h",
+   "t": 425.0,
+   "crop": [
+    240,
+    60,
+    790
+   ],
+   "end": 31.25
+  },
+  {
+   "s": "h",
+   "t": 485.7,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 32.76,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 283.6,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 35.1,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 274.6,
+   "crop": [
+    240,
+    60,
+    790
+   ],
+   "end": 38.33
+  },
+  {
+   "s": "h",
+   "t": 308.9,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 39.9,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 320.3,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 41.25,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 317.0,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 42.25,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 820.2,
+   "crop": [
+    400,
+    50,
+    780
+   ],
+   "end": 43.5
+  },
+  {
+   "s": "t",
+   "t": 40.3,
+   "crop": [
+    560,
+    80,
+    1206
+   ],
+   "end": 46.85,
+   "eq": "eq=gamma=1.5:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 441.0,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 48.68
+  },
+  {
+   "s": "h",
+   "t": 351.0,
+   "crop": [
+    200,
+    52,
+    804
+   ],
+   "end": 50.72,
+   "eq": "eq=gamma=1.4:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 334.4,
+   "crop": [
+    240,
+    60,
+    790
+   ],
+   "end": 52.5
+  },
+  {
+   "s": "h",
+   "t": 347.0,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 54.38,
+   "eq": "eq=gamma=1.4:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 384.0,
+   "crop": [
+    390,
+    60,
+    740
+   ],
+   "end": 56.8,
+   "eq": "eq=gamma=1.45:contrast=1.2:saturation=1.2"
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "SADECE 4 HAYVAN",
+   "l2": "90.000$'A YAKIN",
+   "pill": "GTA 6 · EFSANE AV"
+  },
+  {
+   "from": 6.16,
+   "l1": "YANLIŞ YERDEN VURMA",
+   "l2": "PARA ERİYOR",
+   "pill": "HAYVAN BOZULUYOR",
+   "red": true
+  },
+  {
+   "from": 9.2,
+   "l1": "ÖNCE · BÖLÜM 2",
+   "l2": "COFFEE BREAK",
+   "pill": "SONRA JASON'LA BRET'E GİT"
+  },
+  {
+   "from": 13.68,
+   "l1": "İLK GÖREVDE",
+   "l2": "SM-69 TÜFEĞİ",
+   "pill": "BRET VERİYOR"
+  },
+  {
+   "from": 17.12,
+   "l1": "KURAL BASİT",
+   "l2": "TEK ATIŞ",
+   "pill": "KAFA YA DA KALP"
+  },
+  {
+   "from": 20.96,
+   "l1": "1/4 · HOWE DAIRY",
+   "l2": "BEYAZ TİLKİ",
+   "pill": "18.000$'A KADAR"
+  },
+  {
+   "from": 28.24,
+   "l1": "2/4 · WILD HOG POINT",
+   "l2": "YABAN DOMUZU",
+   "pill": "18.000$"
+  },
+  {
+   "from": 32.8,
+   "l1": "3/4 · LEAF LINKS",
+   "l2": "GOLF TİMSAHI",
+   "pill": "4. DELİĞİN YANI"
+  },
+  {
+   "from": 38.36,
+   "l1": "3/4 · GOLF TİMSAHI",
+   "l2": "25.000$",
+   "pill": "LEAF LINKS"
+  },
+  {
+   "from": 40.0,
+   "l1": "3/4 · TAŞIMA",
+   "l2": "FOTOĞRAF ÇEK",
+   "pill": "BRET KENDİSİ ALIYOR"
+  },
+  {
+   "from": 43.68,
+   "l1": "DİKKAT · YAĞMURDA",
+   "l2": "HİÇBİRİ ÇIKMAZ",
+   "pill": "EVDE UYU, HAVA AÇSIN",
+   "red": true
+  },
+  {
+   "from": 48.8,
+   "l1": "4/4 · EN PAHALISI",
+   "l2": "DEV TİMSAH",
+   "pill": "COTTONMOUTH GÖLÜ'NÜN BATISI"
+  },
+  {
+   "from": 54.48,
+   "l1": "4/4 · TEK BAŞINA",
+   "l2": "28.000$",
+   "pill": "DEV TİMSAH"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 1.8,
+   "type": "boom",
+   "g": 0.22
+  },
+  {
+   "t": 20.0,
+   "type": "shot",
+   "g": 0.18
+  },
+  {
+   "t": 27.0,
+   "type": "kaching",
+   "g": 0.25
+  },
+  {
+   "t": 32.1,
+   "type": "kaching",
+   "g": 0.25
+  },
+  {
+   "t": 39.0,
+   "type": "kaching",
+   "g": 0.25
+  },
+  {
+   "t": 44.4,
+   "type": "beep",
+   "g": 0.18
+  },
+  {
+   "t": 55.9,
+   "type": "kaching",
+   "g": 0.32
+  }
+ ]
+}

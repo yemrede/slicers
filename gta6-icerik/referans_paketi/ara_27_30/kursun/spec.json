@@ -1,0 +1,494 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/ara_27_30/kursun/ses_nil_raw.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/ara_27_30/kursun/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "t": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/thrax.mp4",
+  "h": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/hayvan.mp4",
+  "k": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/kursun1.mp4",
+  "n": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/tank1.mp4",
+  "z": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/hz.mp4",
+  "g": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/siginak.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/ara/out_kursun/GTA6_Kursun_Gecirmez.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "k",
+   "t": 36.6,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 1.9
+  },
+  {
+   "s": "k",
+   "t": 17.0,
+   "crop": [
+    0,
+    550,
+    1080
+   ],
+   "end": 3.55
+  },
+  {
+   "s": "k",
+   "t": 30.5,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 4.7
+  },
+  {
+   "s": "k",
+   "t": 3.68,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 5.4
+  },
+  {
+   "s": "k",
+   "t": 50.2,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 6.95
+  },
+  {
+   "s": "k",
+   "t": 47.7,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 9.4,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "k",
+   "t": 44.0,
+   "crop": [
+    0,
+    360,
+    1080
+   ],
+   "end": 10.5
+  },
+  {
+   "s": "k",
+   "t": 46.55,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 12.0,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1,setpts=1.6*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 50.0,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 13.86
+  },
+  {
+   "s": "k",
+   "t": 42.85,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 15.2,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1,setpts=1.4*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 3.68,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 16.25,
+   "eq": "setpts=1.35*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 50.4,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 17.9
+  },
+  {
+   "s": "k",
+   "t": 66.3,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 19.6,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1,setpts=1.25*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 15.0,
+   "crop": [
+    0,
+    360,
+    1080
+   ],
+   "end": 22.0,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "k",
+   "t": 66.6,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 23.12,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "k",
+   "t": 11.9,
+   "crop": [
+    0,
+    360,
+    1080
+   ],
+   "end": 24.8,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1,setpts=2.2*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 13.0,
+   "crop": [
+    0,
+    550,
+    1080
+   ],
+   "end": 26.42,
+   "eq": "eq=gamma=1.6:contrast=1.05:saturation=1.1,setpts=2*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 70.05,
+   "crop": [
+    0,
+    550,
+    1080
+   ],
+   "end": 27.9,
+   "eq": "setpts=1.25*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 71.7,
+   "crop": [
+    0,
+    550,
+    1080
+   ],
+   "end": 29.46,
+   "eq": "setpts=1.5*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 8.4,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 31.1,
+   "eq": "setpts=2.5*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 17.0,
+   "crop": [
+    0,
+    550,
+    1080
+   ],
+   "end": 33.22
+  },
+  {
+   "s": "k",
+   "t": 14.1,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 34.98,
+   "eq": "setpts=2*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 66.3,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 36.3,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "k",
+   "t": 30.4,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 37.4
+  },
+  {
+   "s": "k",
+   "t": 40.2,
+   "crop": [
+    0,
+    550,
+    1080
+   ],
+   "end": 39.48,
+   "eq": "setpts=1.35*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 33.1,
+   "crop": [
+    0,
+    360,
+    1080
+   ],
+   "end": 41.98,
+   "eq": "setpts=2*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 34.0,
+   "crop": [
+    0,
+    360,
+    1080
+   ],
+   "end": 43.18,
+   "eq": "setpts=1.6*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 35.42,
+   "crop": [
+    0,
+    360,
+    1080
+   ],
+   "end": 45.55,
+   "eq": "setpts=2.7*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 36.6,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 48.28,
+   "eq": "setpts=1.25*PTS,fps=30"
+  },
+  {
+   "s": "k",
+   "t": 29.6,
+   "crop": [
+    0,
+    550,
+    1080
+   ],
+   "end": 49.52
+  },
+  {
+   "s": "k",
+   "t": 39.1,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 51.9
+  },
+  {
+   "s": "k",
+   "t": 68.05,
+   "crop": [
+    0,
+    500,
+    1080
+   ],
+   "end": 52.72,
+   "eq": "setpts=1.4*PTS,fps=30"
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "KURŞUN GEÇİRMEZ",
+   "l2": "SATILMIYOR!",
+   "pill": "ÇALMAN LAZIM"
+  },
+  {
+   "from": 4.8,
+   "l1": "ŞU 3 ARABADAN",
+   "l2": "BİRİ TUZAK",
+   "pill": "DİKKATLİ SEÇ",
+   "red": true
+  },
+  {
+   "from": 7.12,
+   "l1": "1/3 · TUZAK OLAN",
+   "l2": "ZORRUSSO",
+   "pill": "PEACOCK ESTATES",
+   "red": true
+  },
+  {
+   "from": 12.04,
+   "l1": "1/3 · ZORRUSSO",
+   "l2": "KAYDI 87.000$",
+   "pill": "PEACOCK ESTATES",
+   "red": true
+  },
+  {
+   "from": 13.88,
+   "l1": "1/3 · CAMI KORUMUYOR",
+   "l2": "SADECE LASTİK",
+   "pill": "UZAK DUR",
+   "red": true
+  },
+  {
+   "from": 18.24,
+   "l1": "2/3 · AMBROSIA",
+   "l2": "GAUNTLET",
+   "pill": "HOG STARS GARAJI"
+  },
+  {
+   "from": 23.2,
+   "l1": "2/3 · KAPIYLA UĞRAŞMA",
+   "l2": "ÇATIDAN ATLA",
+   "pill": "CAMDAN İÇERİ"
+  },
+  {
+   "from": 26.44,
+   "l1": "2/3 · GAUNTLET",
+   "l2": "KAYDI 8.500$",
+   "pill": "TAKİP CİHAZI YOK"
+  },
+  {
+   "from": 29.48,
+   "l1": "2/3 · DİKKAT",
+   "l2": "CAMLAR AÇIK",
+   "pill": "KAPATMAZSAN KORUMAZ",
+   "red": true
+  },
+  {
+   "from": 33.24,
+   "l1": "2/3 · CAMLARI KALDIR",
+   "l2": "YÖN TUŞU SOL",
+   "pill": "BASILI TUT"
+  },
+  {
+   "from": 36.36,
+   "l1": "3/3 · ŞİFRELİ KAPI",
+   "l2": "STALLION",
+   "pill": "AMBROSIA'NIN BATISI"
+  },
+  {
+   "from": 42.04,
+   "l1": "3/3 · YAN KAPI ŞİFRESİ",
+   "l2": "120113",
+   "pill": "AHŞAP GARAJ"
+  },
+  {
+   "from": 45.57,
+   "l1": "3/3 · STALLION",
+   "l2": "CAM + LASTİK",
+   "pill": "İKİSİ DE DAYANIYOR"
+  },
+  {
+   "from": 48.32,
+   "l1": "3/3 · TEK AÇIĞI",
+   "l2": "TAVANI",
+   "pill": "CAM VE LASTİK SAĞLAM",
+   "red": true
+  },
+  {
+   "from": 49.6,
+   "l1": "3/3 · ALARMI VAR",
+   "l2": "HEMEN UZAKLAŞ",
+   "pill": "BİN VE GİT"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 1.7,
+   "type": "shot",
+   "g": 0.14
+  },
+  {
+   "t": 6.2,
+   "type": "boom",
+   "g": 0.24
+  },
+  {
+   "t": 13.3,
+   "type": "kaching",
+   "g": 0.25
+  },
+  {
+   "t": 17.1,
+   "type": "shot",
+   "g": 0.16
+  },
+  {
+   "t": 28.9,
+   "type": "kaching",
+   "g": 0.25
+  },
+  {
+   "t": 45.0,
+   "type": "ding",
+   "g": 0.28
+  },
+  {
+   "t": 49.6,
+   "type": "beep",
+   "g": 0.2
+  }
+ ]
+}

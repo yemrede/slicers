@@ -1,6 +1,7 @@
 # 27–30 Aralık rehber serisi: 4 senaryo (Nil, v2 kuralları)
 
-Durum: ONAYLANDI ve Nil ile SESLENDİRİLDİ (25 Ara). Video ve kapak yapılmadı, paylaşım saati onaylanmadı.
+Durum: ONAYLANDI, Nil ile SESLENDİRİLDİ, VİDEO + KAPAK + KAPAKLI sürümler HAZIR (25 Ara). Paylaşım saati ONAYLANMADI, planlanmadı.
+Dosyalar: <ad>/GTA6_*.mp4 (YT) + *_kapakli.mp4 (TT/IG) + kapak_neon.jpg. Kurgu üretici: spec_uret.py
 
 Ses dosyaları: thrax/, hayvan/, kursun/, silah/ (ses_nil_raw.mp3 + words_raw.json). Thrax'ta "WAiNK" cümlesi "Veynk" okunuşuyla yenilendi (ilk hali thrax/yama/).
 

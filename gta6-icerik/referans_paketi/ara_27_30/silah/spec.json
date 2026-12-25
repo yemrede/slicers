@@ -1,0 +1,473 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/ara_27_30/silah/ses_nil_raw.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/ara_27_30/silah/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "t": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/thrax.mp4",
+  "h": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/hayvan.mp4",
+  "k": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/kursun1.mp4",
+  "n": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/tank1.mp4",
+  "z": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/hz.mp4",
+  "g": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/siginak.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/ara/out_silah/GTA6_Efsane_Silahlar.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "n",
+   "t": 0.3,
+   "crop": [
+    0,
+    600,
+    1080
+   ],
+   "end": 2.9
+  },
+  {
+   "s": "n",
+   "t": 10.6,
+   "crop": [
+    0,
+    720,
+    1080
+   ],
+   "end": 5.5
+  },
+  {
+   "s": "g",
+   "t": 4.0,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 6.75,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "g",
+   "t": 80.15,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 7.9
+  },
+  {
+   "s": "n",
+   "t": 17.6,
+   "crop": [
+    0,
+    560,
+    1080
+   ],
+   "end": 9.15,
+   "eq": "setpts=1.3*PTS,fps=30"
+  },
+  {
+   "s": "g",
+   "t": 64.6,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 10.85,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "n",
+   "t": 1.6,
+   "crop": [
+    0,
+    600,
+    1080
+   ],
+   "end": 13.4
+  },
+  {
+   "s": "n",
+   "t": 19.85,
+   "crop": [
+    0,
+    460,
+    1080
+   ],
+   "end": 15.78
+  },
+  {
+   "s": "n",
+   "t": 11.2,
+   "crop": [
+    0,
+    720,
+    1080
+   ],
+   "end": 17.35
+  },
+  {
+   "s": "n",
+   "t": 14.6,
+   "crop": [
+    0,
+    720,
+    1080
+   ],
+   "end": 19.33
+  },
+  {
+   "s": "z",
+   "t": 350.1,
+   "crop": [
+    200,
+    60,
+    860
+   ],
+   "end": 20.3
+  },
+  {
+   "s": "z",
+   "t": 351.35,
+   "crop": [
+    60,
+    40,
+    690
+   ],
+   "end": 22.4,
+   "eq": "eq=gamma=1.8:contrast=1.05:saturation=1.1,setpts=1.7*PTS,fps=30"
+  },
+  {
+   "s": "z",
+   "t": 353.0,
+   "crop": [
+    200,
+    60,
+    690
+   ],
+   "end": 24.2,
+   "eq": "eq=gamma=2.0:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "z",
+   "t": 355.4,
+   "crop": [
+    330,
+    60,
+    690
+   ],
+   "end": 26.44,
+   "eq": "eq=gamma=2.0:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "z",
+   "t": 363.4,
+   "crop": [
+    300,
+    60,
+    690
+   ],
+   "end": 28.2,
+   "eq": "eq=gamma=2.0:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "z",
+   "t": 358.2,
+   "crop": [
+    60,
+    20,
+    690
+   ],
+   "end": 29.55,
+   "eq": "eq=gamma=2.0:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "h",
+   "t": 232.5,
+   "crop": [
+    240,
+    52,
+    804
+   ],
+   "end": 30.92,
+   "eq": "eq=gamma=1.4:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "z",
+   "t": 178.0,
+   "crop": [
+    0,
+    0,
+    690
+   ],
+   "end": 32.35,
+   "eq": "eq=gamma=1.7:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "z",
+   "t": 161.0,
+   "crop": [
+    330,
+    100,
+    690
+   ],
+   "end": 33.56,
+   "eq": "eq=gamma=1.9:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "z",
+   "t": 162.6,
+   "crop": [
+    330,
+    60,
+    690
+   ],
+   "end": 34.5,
+   "eq": "eq=gamma=1.5:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "z",
+   "t": 167.4,
+   "crop": [
+    330,
+    0,
+    690
+   ],
+   "end": 36.18,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "z",
+   "t": 176.6,
+   "crop": [
+    60,
+    190,
+    690
+   ],
+   "end": 38.28,
+   "eq": "eq=gamma=1.4:contrast=1.05:saturation=1.1,setpts=2*PTS,fps=30"
+  },
+  {
+   "s": "z",
+   "t": 175.75,
+   "crop": [
+    0,
+    190,
+    690
+   ],
+   "end": 40.52,
+   "eq": "eq=gamma=1.5:contrast=1.05:saturation=1.1,setpts=2*PTS,fps=30"
+  },
+  {
+   "s": "g",
+   "t": 36.0,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 42.36,
+   "eq": "eq=gamma=1.5:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "g",
+   "t": 16.6,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 44.0
+  },
+  {
+   "s": "g",
+   "t": 21.0,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 46.1
+  },
+  {
+   "s": "g",
+   "t": 23.65,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 48.3,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1,setpts=1.4*PTS,fps=30"
+  },
+  {
+   "s": "g",
+   "t": 33.4,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 50.18
+  },
+  {
+   "s": "g",
+   "t": 63.5,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 52.6,
+   "eq": "eq=gamma=1.25:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "g",
+   "t": 57.2,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 53.75,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "g",
+   "t": 81.3,
+   "crop": [
+    0,
+    330,
+    1080
+   ],
+   "end": 55.28
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "KIYIDAKİ BATIK TANK",
+   "l2": "KAPAĞINI AÇ!",
+   "pill": "İÇİNDE EFSANE VAR"
+  },
+  {
+   "from": 5.6,
+   "l1": "EFSANE SİLAHLAR",
+   "l2": "4 YERDE BEDAVA",
+   "pill": "ÖLSEN DE KAYBOLMUYOR"
+  },
+  {
+   "from": 11.28,
+   "l1": "1/4 · BATIK TANK",
+   "l2": "BOBCAT BIGHT",
+   "pill": "BOBCAT KEY SAHİLİ"
+  },
+  {
+   "from": 15.92,
+   "l1": "1/4 · KAPAĞIN ALTINDA",
+   "l2": "COMBAT KNIFE",
+   "pill": "SOLDIER'S · EFSANE"
+  },
+  {
+   "from": 19.44,
+   "l1": "2/4 · PELICAN VALLEY",
+   "l2": "BATAKLIK KULÜBESİ",
+   "pill": "2 SİLAH BİRDEN"
+  },
+  {
+   "from": 24.32,
+   "l1": "2/4 · VERANDADA",
+   "l2": "KESKİN NİŞANCI",
+   "pill": "İÇERİDE AĞIR TABANCA"
+  },
+  {
+   "from": 28.32,
+   "l1": "2/4 · DİKKAT",
+   "l2": "TİMSAH DOLU",
+   "pill": "PELICAN VALLEY",
+   "red": true
+  },
+  {
+   "from": 30.96,
+   "l1": "3/4 · TEQUESTA",
+   "l2": "SUNRISE MOTEL",
+   "pill": "DEPOSUNA GİR"
+  },
+  {
+   "from": 33.6,
+   "l1": "3/4 · DEPODA",
+   "l2": "TUVALET KÂĞIDI",
+   "pill": "ARKASINA BAK"
+  },
+  {
+   "from": 36.2,
+   "l1": "3/4 · SUSTURUCULU",
+   "l2": "TÜFEK + BOMBAATAR",
+   "pill": "AYNI ODADA"
+  },
+  {
+   "from": 40.56,
+   "l1": "4/4 · EN DOLUSU",
+   "l2": "BALSERO",
+   "pill": "GRIFFIN ATIŞ ALANI"
+  },
+  {
+   "from": 46.12,
+   "l1": "4/4 · HURDALIKTA",
+   "l2": "KARAVANI BUL",
+   "pill": "ÇATISI ANTENLE KAPLI"
+  },
+  {
+   "from": 48.36,
+   "l1": "4/4 · KARAVANIN ALTI",
+   "l2": "GİZLİ SIĞINAK",
+   "pill": "KAPAKTAN İN"
+  },
+  {
+   "from": 50.2,
+   "l1": "4/4 · İÇERİDE",
+   "l2": "HAFİF MAKİNELİ",
+   "pill": "EFSANE"
+  },
+  {
+   "from": 52.64,
+   "l1": "4/4 · YANINDA",
+   "l2": "ROKETATAR",
+   "pill": "TAMAMEN BEDAVA"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 3.9,
+   "type": "boom",
+   "g": 0.22
+  },
+  {
+   "t": 8.4,
+   "type": "ding",
+   "g": 0.25
+  },
+  {
+   "t": 17.4,
+   "type": "ding",
+   "g": 0.28
+  },
+  {
+   "t": 28.5,
+   "type": "beep",
+   "g": 0.16
+  },
+  {
+   "t": 49.3,
+   "type": "boom",
+   "g": 0.24
+  },
+  {
+   "t": 53.8,
+   "type": "boom",
+   "g": 0.26
+  }
+ ]
+}

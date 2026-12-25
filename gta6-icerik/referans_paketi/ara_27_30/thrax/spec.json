@@ -1,0 +1,433 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/ara_27_30/thrax/ses_nil_raw.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/ara_27_30/thrax/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "t": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/thrax.mp4",
+  "h": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/hayvan.mp4",
+  "k": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/kursun1.mp4",
+  "n": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/tank1.mp4",
+  "z": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/hz.mp4",
+  "g": "/tmp/claude-0/s/794347308147/scratchpad/ara/src/siginak.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/ara/out_thrax/GTA6_Thrax_Bedava.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "t",
+   "t": 318.9,
+   "crop": [
+    600,
+    0,
+    1313
+   ],
+   "end": 1.9,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 326.3,
+   "crop": [
+    300,
+    0,
+    1313
+   ],
+   "end": 3.4
+  },
+  {
+   "s": "t",
+   "t": 330.2,
+   "crop": [
+    300,
+    0,
+    1313
+   ],
+   "end": 6.4,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 297,
+   "crop": [
+    386,
+    125,
+    1146
+   ],
+   "end": 8.6
+  },
+  {
+   "s": "t",
+   "t": 303,
+   "crop": [
+    386,
+    125,
+    1146
+   ],
+   "end": 10.5
+  },
+  {
+   "s": "t",
+   "t": 88.3,
+   "crop": [
+    370,
+    80,
+    1206
+   ],
+   "end": 12.9,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 153.3,
+   "crop": [
+    300,
+    80,
+    1206
+   ],
+   "end": 14.88
+  },
+  {
+   "s": "t",
+   "t": 203,
+   "crop": [
+    350,
+    80,
+    1206
+   ],
+   "end": 16.3,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 129.3,
+   "crop": [
+    300,
+    80,
+    1206
+   ],
+   "end": 18.95,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 236,
+   "crop": [
+    700,
+    125,
+    1146
+   ],
+   "end": 20.6
+  },
+  {
+   "s": "t",
+   "t": 243,
+   "crop": [
+    386,
+    125,
+    1146
+   ],
+   "end": 21.9,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 247,
+   "crop": [
+    386,
+    125,
+    1146
+   ],
+   "end": 23.9,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 252.4,
+   "crop": [
+    386,
+    125,
+    1146
+   ],
+   "end": 25.95,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 255.0,
+   "crop": [
+    740,
+    240,
+    700
+   ],
+   "end": 27.97,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 278.3,
+   "crop": [
+    300,
+    0,
+    1313
+   ],
+   "end": 30.3,
+   "eq": "eq=gamma=1.3:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 287.6,
+   "crop": [
+    400,
+    125,
+    1146
+   ],
+   "end": 31.85
+  },
+  {
+   "s": "t",
+   "t": 299,
+   "crop": [
+    386,
+    125,
+    1146
+   ],
+   "end": 33.0,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 303.6,
+   "crop": [
+    386,
+    125,
+    1146
+   ],
+   "end": 34.6
+  },
+  {
+   "s": "t",
+   "t": 320.4,
+   "crop": [
+    400,
+    0,
+    1313
+   ],
+   "end": 36.03,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 323.2,
+   "crop": [
+    200,
+    0,
+    1313
+   ],
+   "end": 37.55,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 318.4,
+   "crop": [
+    300,
+    0,
+    1313
+   ],
+   "end": 39.85,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 327.7,
+   "crop": [
+    300,
+    0,
+    1313
+   ],
+   "end": 42.62
+  },
+  {
+   "s": "t",
+   "t": 331.4,
+   "crop": [
+    300,
+    0,
+    1313
+   ],
+   "end": 44.95,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 334.0,
+   "crop": [
+    300,
+    0,
+    1313
+   ],
+   "end": 47.55,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 326.2,
+   "crop": [
+    300,
+    0,
+    1313
+   ],
+   "end": 49.0
+  },
+  {
+   "s": "t",
+   "t": 329.6,
+   "crop": [
+    300,
+    0,
+    1313
+   ],
+   "end": 50.43,
+   "eq": "eq=gamma=1.15:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "t",
+   "t": 150.2,
+   "crop": [
+    660,
+    80,
+    1206
+   ],
+   "end": 52.58
+  },
+  {
+   "s": "t",
+   "t": 320.0,
+   "crop": [
+    500,
+    0,
+    1313
+   ],
+   "end": 53.55,
+   "eq": "eq=gamma=1.2:contrast=1.05:saturation=1.1"
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "EN HIZLI ARABA",
+   "l2": "BEDAVA!",
+   "pill": "AMA TEK HATA 70.000$"
+  },
+  {
+   "from": 3.44,
+   "l1": "TEK BİR HATA",
+   "l2": "70.000$ GİDER",
+   "pill": "SONUNDA AÇIKLIYORUM",
+   "red": true
+  },
+  {
+   "from": 6.56,
+   "l1": "ANDREW NODE'UN",
+   "l2": "THRAX'I",
+   "pill": "STARFISH ISLAND"
+  },
+  {
+   "from": 10.64,
+   "l1": "1/4 · VICE BEACH",
+   "l2": "MAVİ İŞARETLER",
+   "pill": "15 TANE VAR"
+  },
+  {
+   "from": 16.34,
+   "l1": "1/4 · WAiNK İLE",
+   "l2": "10 TANE TARA",
+   "pill": "TUVALET İŞARETLERİ"
+  },
+  {
+   "from": 18.97,
+   "l1": "2/4 · GARAJA GİT",
+   "l2": "NOTU ÇEVİR",
+   "pill": "KONUM TELEFONUNA GELİYOR"
+  },
+  {
+   "from": 23.93,
+   "l1": "2/4 · KAPI ŞİFRESİ",
+   "l2": "8554013",
+   "pill": "NOTUN ARKASINDA"
+  },
+  {
+   "from": 28.01,
+   "l1": "3/4 · BİLGİSAYARA BAK",
+   "l2": "STARFISH ISLAND",
+   "pill": "MALİKANENİN ADRESİ"
+  },
+  {
+   "from": 31.93,
+   "l1": "3/4 · ÖNCE KAYIT AL",
+   "l2": "ARKADAN DOLAN",
+   "pill": "AYRI BİR SLOTA"
+  },
+  {
+   "from": 34.65,
+   "l1": "3/4 · KAPISI AÇIK",
+   "l2": "TAKİP CİHAZI YOK",
+   "pill": "BİN VE GİT"
+  },
+  {
+   "from": 37.57,
+   "l1": "4/4 · SAKIN",
+   "l2": "MODİFİYE ETME",
+   "pill": "ÖZEL VERSİYON GİDİYOR",
+   "red": true
+  },
+  {
+   "from": 42.65,
+   "l1": "70.000$'LIK HATA",
+   "l2": "KAYIT ÜCRETİ",
+   "pill": "TAM 70.000$",
+   "red": true
+  },
+  {
+   "from": 47.57,
+   "l1": "MOSES İLK ARABANI",
+   "l2": "BEDAVA KAYDEDER",
+   "pill": "TEK SEFERLİK HAK"
+  },
+  {
+   "from": 50.45,
+   "l1": "O HAKKI",
+   "l2": "THRAX'A SAKLA",
+   "pill": "70.000$ CEBİNDE KALIR"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 1.9,
+   "type": "boom",
+   "g": 0.22
+  },
+  {
+   "t": 4.8,
+   "type": "beep",
+   "g": 0.18
+  },
+  {
+   "t": 27.7,
+   "type": "ding",
+   "g": 0.28
+  },
+  {
+   "t": 47.0,
+   "type": "kaching",
+   "g": 0.3
+  },
+  {
+   "t": 52.6,
+   "type": "ding",
+   "g": 0.28
+  }
+ ]
+}
