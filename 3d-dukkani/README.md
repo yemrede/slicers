@@ -23,9 +23,11 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
 - Açıklamalar Türkçe; konunun aranacak adı ilk cümlede geçer, sonunda "Kaydet" çağrısı ve bir soru olur.
 - **En fazla 5 hashtag** (Instagram sınırı): `#3dbaskı #3dyazıcı #3dprinting` + konuya özel 2 etiket.
 
-## Günlük paylaşım (her gün ~16:00, Türkiye saati)
+## Günlük paylaşım (hafta içi ~16:00, hafta sonu ~14:00, Türkiye saati)
 
-3B hikâye filmleri bu akışın dışındadır: ayrı, tek seferlik görevle 20:00'de kapak görseliyle paylaşılır ve plan.json'a paylaşıldıktan sonra yazılır. Aynı gün hem 16:00 gönderisi hem film çıkabilir.
+Zamanlanmış görev her gün 13:56 ve 15:56'da çalışır: hafta içi yalnızca 15:56, hafta sonu yalnızca 13:56 çalışması paylaşır. `ozel: true` kayıtlar atlanır.
+
+3B hikâye filmleri bu akışın dışındadır: ayrı, tek seferlik görevle 20:00'de kapak görseliyle paylaşılır ve plan.json'a paylaşıldıktan sonra yazılır. Aynı gün hem gündüz gönderisi hem film çıkabilir.
 
 1. `git fetch origin claude/sleepy-planck-kpncdo && git checkout claude/sleepy-planck-kpncdo && git pull`
 2. Bugünün tarihini Türkiye saatine göre bul: `TZ=Europe/Istanbul date +%F`.
