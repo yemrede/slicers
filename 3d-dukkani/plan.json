@@ -116,7 +116,7 @@
       "tur": "reels",
       "konu": "Ayar Kartı #04: İlk katman yapışmıyor",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "kart": {
         "etiket": "Ayar kartı · #04",
         "baslik": "İlk katman<br><em>tablaya yapışmıyor</em> mu?",
@@ -151,7 +151,20 @@
         "not": "Bambu Studio / OrcaSlicer: Filament → Soğutma &nbsp;·&nbsp; Yazıcı → İlk katman hızı"
       },
       "aciklama": "İlk katman tutmuyorsa baskı daha başlamadan bitmiştir. 😩\n\nSırayla kontrol et:\n1️⃣ Z offset: filament hafif ezilmeli\n2️⃣ Tablayı IPA ile temizle\n3️⃣ Tabla sıcaklığı: PLA 55–60°C, PETG 70–80°C\n4️⃣ İlk katman hızı 20–30 mm/s\n5️⃣ İlk 2–3 katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSenin tablan hangisi: PEI, cam, texture? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #ilkkatman #bambulab",
-      "kapak_ms": 14650
+      "kapak_ms": 14650,
+      "medya_id": "17977597623192589"
+    },
+    {
+      "tarih": "2026-12-25",
+      "tur": "reels",
+      "konu": "Işığı Saklayan Değnek filmi (3B, kadın anlatımlı)",
+      "onay": true,
+      "paylasildi": true,
+      "ozel": true,
+      "aciklama": "Harry Potter'ın yeni dizisi başladı, evde değnek isteyen var mı? 🪄 3D yazıcıyla karanlıkta parlayanı basılıyor.\n\nCan karanlıktan korkuyordu. Babasıyla kendi değneğini çizdi, bastı. İlk denemede yanmadı, çünkü önce ışığı içine alması gerekiyordu.\n\nSen de basmak istersen:\n1️⃣ Filament: \"Karanlıkta parlayan\" (glow in the dark) PLA. Pil istemez, ışığı depolar.\n2️⃣ Nozul: Bu filament aşındırır, pirinç nozulu yer. Sertleştirilmiş çelik kullan.\n3️⃣ Yön: Değneği yatık bas, dik basılan ince parça katmandan kolay kırılır.\n4️⃣ Uç: Yuvarlak ve kalın olsun, sivri bırakma.\n5️⃣ Işık: Gün ışığına ya da güçlü LED'e tut. Loş, sarı ampul yavaş doldurur.\n\n💡 İlk dakikalar en parlak hâlidir, sonra yavaş yavaş söner. Işığa tutunca yeniden parlar.\n\n⚠️ Kırılırsa keskin kenar bırakabilir, küçük çocuk yanında büyük olmadan oynamasın.\n\n📌 Kaydet, hafta sonu birlikte basın.\nSen çocuğuna o evrenden ne basmak isterdin: değnek mi, satranç takımı mı, uçan süpürge mi? 👇\n\n🎬 Özgün hikâyemiz, resmî bir Harry Potter içeriği değildir. 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #harrypotter #çocuk",
+      "kapak": "gonderiler/kapak/isigi-saklayan-degnek.jpg",
+      "medya_id": "18108327971405576",
+      "dosya": "videolar/2026-12-25-degnek.mp4"
     },
     {
       "tarih": "2026-12-26",
