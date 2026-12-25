@@ -1,0 +1,365 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/sunset/ses_nil_raw.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/sunset/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "v": "/tmp/claude-0/s/794347308147/scratchpad/sun/src/v.mp4",
+  "q": "/tmp/claude-0/s/794347308147/scratchpad/sun/src/q.mp4",
+  "a": "/tmp/claude-0/s/794347308147/scratchpad/c4/src2/a.mp4",
+  "s": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/s.mp4",
+  "f": "/tmp/claude-0/s/794347308147/scratchpad/c4/src/f.mp4",
+  "b": "/tmp/claude-0/s/794347308147/scratchpad/bt/src/b.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/sun/out/GTA6_Sunset_Notu.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "v",
+   "t": 12.0,
+   "crop": [
+    480,
+    55,
+    706
+   ],
+   "end": 2.7,
+   "eq": "eq=gamma=1.35:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "v",
+   "t": 18.3,
+   "crop": [
+    430,
+    55,
+    706
+   ],
+   "end": 4.4,
+   "eq": "eq=gamma=1.35:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "v",
+   "t": 0.3,
+   "crop": [
+    257,
+    50,
+    706
+   ],
+   "end": 8.0,
+   "eq": "eq=gamma=1.35:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "v",
+   "t": 24.2,
+   "crop": [
+    430,
+    55,
+    706
+   ],
+   "end": 10.1,
+   "eq": "eq=gamma=1.35:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "q",
+   "t": 4.2,
+   "crop": [
+    0,
+    30,
+    440
+   ],
+   "end": 12.5
+  },
+  {
+   "s": "a",
+   "t": 451.0,
+   "crop": [
+    160,
+    40,
+    860
+   ],
+   "end": 14.6
+  },
+  {
+   "s": "a",
+   "t": 284.0,
+   "crop": [
+    260,
+    0,
+    800
+   ],
+   "end": 17.25
+  },
+  {
+   "s": "s",
+   "t": 20.0,
+   "crop": [
+    420,
+    60,
+    1120
+   ],
+   "end": 19.35
+  },
+  {
+   "s": "s",
+   "t": 98.0,
+   "crop": [
+    420,
+    80,
+    1100
+   ],
+   "end": 21.0
+  },
+  {
+   "s": "s",
+   "t": 528.0,
+   "crop": [
+    380,
+    60,
+    1120
+   ],
+   "end": 23.75,
+   "eq": "eq=gamma=1.25"
+  },
+  {
+   "s": "s",
+   "t": 574.5,
+   "crop": [
+    500,
+    60,
+    1100
+   ],
+   "end": 26.0
+  },
+  {
+   "s": "b",
+   "t": 88.5,
+   "crop": [
+    450,
+    60,
+    1100
+   ],
+   "end": 27.9,
+   "eq": "eq=gamma=1.15"
+  },
+  {
+   "s": "a",
+   "t": 390.6,
+   "crop": [
+    440,
+    45,
+    740
+   ],
+   "end": 29.4
+  },
+  {
+   "s": "a",
+   "t": 394.0,
+   "crop": [
+    440,
+    45,
+    740
+   ],
+   "end": 31.1
+  },
+  {
+   "s": "a",
+   "t": 400.2,
+   "crop": [
+    300,
+    20,
+    740
+   ],
+   "end": 33.4
+  },
+  {
+   "s": "v",
+   "t": 27.2,
+   "crop": [
+    400,
+    55,
+    706
+   ],
+   "end": 35.1,
+   "eq": "eq=gamma=1.35:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "a",
+   "t": 454.05,
+   "crop": [
+    0,
+    30,
+    860
+   ],
+   "end": 36.83
+  },
+  {
+   "s": "v",
+   "t": 659.0,
+   "crop": [
+    420,
+    90,
+    780
+   ],
+   "end": 38.85,
+   "eq": "eq=gamma=1.35:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "a",
+   "t": 454.05,
+   "crop": [
+    740,
+    50,
+    520
+   ],
+   "end": 40.5
+  },
+  {
+   "s": "v",
+   "t": 553.5,
+   "crop": [
+    60,
+    90,
+    780
+   ],
+   "end": 42.85,
+   "eq": "eq=gamma=1.35:contrast=1.05:saturation=1.1"
+  },
+  {
+   "s": "a",
+   "t": 175.1,
+   "crop": [
+    250,
+    40,
+    740
+   ],
+   "end": 44.35
+  },
+  {
+   "s": "a",
+   "t": 265.2,
+   "crop": [
+    200,
+    60,
+    700
+   ],
+   "end": 45.9
+  },
+  {
+   "s": "f",
+   "t": 82.2,
+   "crop": [
+    400,
+    100,
+    1100
+   ],
+   "end": 47.4
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "GTA 6 · BÖLÜM 4",
+   "l2": "BU NOTU ALMA!",
+   "pill": "SERBEST DOLAŞIM BİTİYOR",
+   "red": true
+  },
+  {
+   "from": 4.4,
+   "l1": "Y HOTEL RESEPSİYONU",
+   "l2": "SIRADAN BİR NOT?",
+   "pill": "WASHINGTON BEACH"
+  },
+  {
+   "from": 8.0,
+   "l1": "NOTU ALDIĞIN AN",
+   "l2": "SUNSET BAŞLAR",
+   "pill": "YAN İŞLER KAPANIYOR",
+   "red": true
+  },
+  {
+   "from": 12.56,
+   "l1": "NOTU ALMADAN ÖNCE",
+   "l2": "3 ŞEY YAP",
+   "pill": "SONUNCUSU EN ÖNEMLİSİ"
+  },
+  {
+   "from": 14.64,
+   "l1": "1/3 · YARIM KALAN",
+   "l2": "YAN İŞLERİ BİTİR",
+   "pill": "BÖLÜM 4'TE KALIYOR"
+  },
+  {
+   "from": 17.28,
+   "l1": "1/3 · SHAYNA'NIN ÇAĞRISI",
+   "l2": "SADECE LUCIA'YA",
+   "pill": "SÜRELİ GÖREV"
+  },
+  {
+   "from": 21.12,
+   "l1": "1/3 · SHAYNA'NIN ÇAĞRISI",
+   "l2": "6.500$'A KADAR",
+   "pill": "KAÇIRIRSAN GELMİYOR"
+  },
+  {
+   "from": 26.08,
+   "l1": "2/3 · HARCAMAYACAĞIN PARA",
+   "l2": "AİLE BİRİKİMİNE",
+   "pill": "TELEFON › BUCKME"
+  },
+  {
+   "from": 29.44,
+   "l1": "2/3 · GERİ ÇEKEMİYORSUN",
+   "l2": "SONU ETKİLİYOR",
+   "pill": "AİLE BİRİKİMİ"
+  },
+  {
+   "from": 33.44,
+   "l1": "3/3 · EN ÖNEMLİSİ",
+   "l2": "MANUEL KAYIT AL",
+   "pill": "AYRI BİR SLOTA"
+  },
+  {
+   "from": 36.84,
+   "l1": "3/3 · OYUNDA",
+   "l2": "GÖREV TEKRARI YOK",
+   "pill": "KAYDIN YOKSA DÖNÜŞ YOK",
+   "red": true
+  },
+  {
+   "from": 38.88,
+   "l1": "3/3 · DİKKAT",
+   "l2": "ESKİYİ KURTARMAZ",
+   "pill": "KAÇIRDIKLARIN GERİ GELMEZ",
+   "red": true
+  },
+  {
+   "from": 42.88,
+   "l1": "3/3 · FELIPE'NİN GÖREVİ",
+   "l2": "ÇOKTAN KAPANDI",
+   "pill": "POWER PLAY BAŞLAYINCA",
+   "red": true
+  }
+ ],
+ "sfx": [
+  {
+   "t": 2.7,
+   "type": "boom",
+   "g": 0.25
+  },
+  {
+   "t": 21.3,
+   "type": "kaching",
+   "g": 0.3
+  },
+  {
+   "t": 36.1,
+   "type": "ding",
+   "g": 0.3
+  },
+  {
+   "t": 44.4,
+   "type": "boom",
+   "g": 0.22
+  }
+ ]
+}

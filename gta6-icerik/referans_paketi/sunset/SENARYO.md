@@ -1,4 +1,4 @@
-# Sunset Kapısı: Bu Notu Almadan Önce 3 Şey Yap (Nil, hedef 50–55 sn) — ONAY BEKLİYOR
+# Sunset Kapısı: Bu Notu Almadan Önce 3 Şey Yap (Nil, hedef 50–55 sn) — ONAYLANDI 25 Ara, VİDEO YAPILDI (48 sn)
 Hedef yayın: 25 Ara 14:00 (kullanıcı isteği), TT + IG + YT.
 
 ## Senaryo
@@ -37,3 +37,7 @@ Y Hotel'deki notu aldığın an serbest dolaşım bitiyor 👇
 Sen notu almadan önce kayıt aldın mı? 👇
 
 #gta6 #shorts #gta6türkiye #gtavi #gta6gameplay #gaming #oyun #keşfet #gta6chapter4 #gta6sunset #gta6rehber #gta6ipuçları #gta6kayıt (+ #fyp TT / #reels IG; YT: etiket alanı)
+
+## Üretim (25 Ara)
+- Ses: Nil, eleven_v4, 1 deneme, 358 kredi, flow 4IdPRCiDmzptstCU4Rm5, 47,3 sn.
+- Görüntü: v = YT VkwshmkS64o (not sahnesi, Sunset), q = qfcLC2BB9gQ (harita, 360p), a = uIHxgm7RF1s (birikim ekranı, kayıt menüsü, Felipe), s = Shayna, b = z5tsv71B-gQ (kasa), f = Felipe'nin arabası. Yazı ve logolar kırpıldı.
