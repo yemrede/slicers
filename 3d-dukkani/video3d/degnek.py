@@ -195,7 +195,7 @@ c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.denoising_quality = '
 c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 3; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'Khronos PBR Neutral'
 sc.render.resolution_x, sc.render.resolution_y = 720, 1280; sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 96
 sc.render.resolution_percentage = int(os.environ.get('RD_OLCEK', 100)); os.makedirs(OUT, exist_ok=True)
-for i in ([int(k) for k in sys.argv[3].split(',')] if len(sys.argv) > 3 else range(N)):
+for i in ([int(k) for k in sys.argv[3].split(',')] if len(sys.argv) > 3 else range(N)[::-1 if os.environ.get('RD_TERS') else 1]):
     y = os.path.join(OUT, f'{i:05d}.jpg')
     if len(sys.argv) <= 3 and os.path.exists(y): continue
     durum(i); sc.render.filepath = y; bpy.ops.render.render(write_still=True)
