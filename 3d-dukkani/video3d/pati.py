@@ -44,7 +44,7 @@ PY['kapali'] = birles([boru(SIYAH, [(s*.42-.19+.0475*i, -1.24-.03*math.sin(PI*i/
 PY['agiz'] = birles([boru(SIYAH, [(s*(.02+.3*k/8), -1.58+.17*(k/8)**2, .16-.1*math.sin(PI*k/8)) for k in range(9)], .028) for s in (-1, 1)] + [boru(SIYAH, [(0,-1.6,.36),(0,-1.6,.16)], .026)], 'p_agiz', BS)
 PY['dil'] = birles([kure(AGIZ, .24, (0,-1.44,.05), (1.05,.5,.72), seg=20), kure(DIL, .19, (0,-1.56,-.06), (.9,.42,1.25), seg=20)], 'p_dil', BS)
 PY['uz'] = birles([boru(KR, [(s*.24,-1.2,1.1),(s*.44,-1.19,1.02),(s*.62,-1.1,.88)], .055) for s in (-1, 1)], 'p_uz', BS)
-TAS = bos('tasma', GV_, (0,-.36,.62)); TAS.rotation_euler.x = .55; birles([tor(TUR, .74, .13, (0,0,0)), koni(ALTIN, .27, .27, .09, (0,-.9,-.26), (PI/2-.2,0,0), 28)], 'tasma_g', TAS)
+TAS = bos('tasma', GV_, (0,-.36,.62)); TAS.rotation_euler.x = .55; birles([tor(TUR, .74, .13, (0,0,0)), koni(ALTIN, .27, .27, .1, (0,-1.02,-.3), (PI/2-.75,0,0), 28), kure(TUR, .1, (0,-1.05,-.33), (1.2,1,1), seg=12)], 'tasma_g', TAS)
 KB_ = bos('p_kar', BS); birles([kure(BEYAZ, .42, (0,-.2,1.5), (1.3,1.2,.42), seg=24), kure(BEYAZ, .2, (-.35,-.5,1.42), (1.2,1,.5), seg=16)], 'p_kar_g', KB_)     # başındaki kar
 
 # ---------- YÜRÜTEÇ: ayarlanabilir tekerlek açıklığı
