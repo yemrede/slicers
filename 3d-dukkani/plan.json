@@ -170,7 +170,7 @@
       "tarih": "2026-12-26",
       "tur": "gorsel",
       "konu": "Ayar Kartı #03: Yarı saydam yıldız",
-      "onay": true,
+      "onay": false,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #03",
@@ -201,7 +201,8 @@
         ],
         "not": "Şeffaf (translucent) PLA ya da PETG kullan. İçine yalnızca LED mum koy: PLA 60°C civarında yumuşar."
       },
-      "aciklama": "Şeffaf filament aldın ama baskı süt gibi bulanık mı çıktı? 🌟\n\nSebep: katmanların arasında kalan minik hava boşlukları ışığı dağıtıyor. 4 ayarla düzelir:\n1️⃣ Nozul sıcaklığını 10–15°C artır\n2️⃣ Dolguyu %100 ve hizalı yap\n3️⃣ Hızı yarıya indir\n4️⃣ Soğutma fanını %20–40'a düşür\n\n⚠️ İçine sadece LED mum koy, PLA sıcakta yumuşar.\n\n📌 Kaydet, yılbaşı yıldızın ışıl ışıl olsun.\n\n#3dbaskı #3dyazıcı #3dprinting #şeffaffilament #yılbaşı"
+      "aciklama": "Şeffaf filament aldın ama baskı süt gibi bulanık mı çıktı? 🌟\n\nSebep: katmanların arasında kalan minik hava boşlukları ışığı dağıtıyor. 4 ayarla düzelir:\n1️⃣ Nozul sıcaklığını 10–15°C artır\n2️⃣ Dolguyu %100 ve hizalı yap\n3️⃣ Hızı yarıya indir\n4️⃣ Soğutma fanını %20–40'a düşür\n\n⚠️ İçine sadece LED mum koy, PLA sıcakta yumuşar.\n\n📌 Kaydet, yılbaşı yıldızın ışıl ışıl olsun.\n\n#3dbaskı #3dyazıcı #3dprinting #şeffaffilament #yılbaşı",
+      "not": "Kullanıcı onaylı; 26 Aralık 20:00'ye alındı, ayrı zamanlanmış görev paylaşır. onay yalnızca 15:56 günlük görevi paylaşmasın diye false (16:00 yeri Anahtar Evi videosunun)."
     },
     {
       "tarih": "2026-12-27",
