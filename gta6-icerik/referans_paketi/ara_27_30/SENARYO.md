@@ -1,6 +1,10 @@
 # 27–30 Aralık rehber serisi: 4 senaryo (Nil, v2 kuralları)
 
-Durum: ONAY BEKLİYOR (25 Ara). Seslendirme yapılmadı.
+Durum: ONAYLANDI ve Nil ile SESLENDİRİLDİ (25 Ara). Video ve kapak yapılmadı, paylaşım saati onaylanmadı.
+
+Ses dosyaları: thrax/, hayvan/, kursun/, silah/ (ses_nil_raw.mp3 + words_raw.json). Thrax'ta "WAiNK" cümlesi "Veynk" okunuşuyla yenilendi (ilk hali thrax/yama/).
+
+Görüntü kaynakları (YouTube kimliği, kırpılarak): Thrax kIKTEqfTn70 · Hayvanlar W2Y1M3qieFc · Kurşun geçirmez PLOvwz1axhc · Tank u_2MR0gttwQ · Kulübe ve motel deposu xM9Q6bARbxw (kulübe sahnesi karanlık, açılacak) · Sığınak xRiJZOrxV6Y
 
 ## 1) 27 Ara · En hızlı araba bedava: Andrew Node'un Thrax'ı (~55 sn)
 **Teknikler:** kayıp korkusu + rakam (70.000$), açık döngü (hata en sonda söyleniyor), sayaç 1/4–4/4, şifre = kaydetme sebebi.
