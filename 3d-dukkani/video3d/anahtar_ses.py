@@ -1,5 +1,5 @@
-# Anahtar Evi: özgün, neşeli müzik (marimba + pizzicato + parmak şıklatma) ve efektler; anlatım yok.
-# Kullanım: python3 anahtar_ses.py   (-> marka/ses-anahtar.wav)
+# Anahtar Evi: özgün, neşeli müzik (marimba + pizzicato + parmak şıklatma) efektler ve anlatım.
+# Kullanım: python3 anahtar_ses.py   (marka/anlatim-anahtar.mp3 -> marka/ses-anahtar.wav)   Anlatım: ElevenLabs eleven_v4, "Elif - Gentle and Melodic"
 import subprocess, os
 import numpy as np
 M = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'marka'); SR = 48000; SURE = 23.0; N = int(SR*SURE); rng = np.random.default_rng(7)
@@ -52,5 +52,15 @@ for a in (1.35,2.85): vis(8.8+a,.6,.13,500,3000)
 x = T(3.4); f = 330+110*np.sign(np.sin(2*np.pi*1.9*x))+60*np.sin(2*np.pi*.9*x); ek(FX, (np.sin(2*np.pi*np.cumsum(f)/SR)+.4*np.sin(4*np.pi*np.cumsum(f)/SR))*np.minimum(1,x/.2)*np.minimum(1,(3.4-x)/.2)*(.7+.3*np.sin(2*np.pi*13*x)), 13.4, .02); tak(16.8,.2,900)
 cin(17.45,.06,-.3); cin(17.8,.05,.3)
 for d, g in ((.029,.14),(.043,.11),(.079,.08),(.127,.05)): k = int(d*SR); MU[:,k:] += MU[:,:-k]*g
-MU *= 10**(-16/20)/np.sqrt((MU[:,int(5*SR):int(20*SR)]**2).mean()); mix = MU+FX; q = int(.7*SR); mix[:,-q:] *= np.linspace(1,0,q)**1.3
+MU *= 10**(-19/20)/np.sqrt((MU[:,int(5*SR):int(20*SR)]**2).mean()); q = int(.7*SR); MU[:,-q:] *= np.linspace(1,0,q)**1.3
+# anlatım: (kaynakta başlangıç, bitiş, videoda yeri); konuşurken müzik kısılır
+ses = np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',os.path.join(M,'anlatim-anahtar.mp3'),'-af','highpass=f=80,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).astype(float)
+C = [(.0,1.70,.35),(2.98,4.68,2.65),(5.46,8.26,4.7),(8.84,11.14,9.15),(11.70,14.82,13.6),(15.38,18.50,17.65),(18.96,20.56,21.0)]
+an = np.zeros(N); acik = np.zeros(N)
+for a, b, q in C:
+    x = ses[int(a*SR):int(b*SR)].copy(); x *= .08/np.sqrt((x[np.abs(x)>.01]**2).mean()); f = int(.03*SR); x[:f] *= np.linspace(0,1,f); x[-f:] *= np.linspace(1,0,f); i = int(q*SR); an[i:i+len(x)] += x; acik[max(0,i-int(.12*SR)):i+len(x)] = 1
+k = 250; z = np.convolve(np.pad(acik[::48],(k,k),'edge'), np.ones(k)/k, 'same')[k:-k]; z = np.interp(np.arange(N), np.arange(len(z))*48, z); an *= 10**(-15/20)/np.sqrt((an[np.abs(an)>.01]**2).mean())
+rms = lambda x: 20*np.log10(np.sqrt((x**2).mean())+1e-9)
+for a, b, q in C: i, j = int(q*SR), int((q+b-a)*SR); print(f'{q:5.2f}-{q+b-a:5.2f} ses {rms(an[i:j]):.1f}  müzik {rms((MU*(1-z*.6))[:,i:j]):.1f}  efekt {rms((FX*(1-z*.5))[:,i:j]):.1f}')
+mix = MU*(1-z*.6)+FX*.8*(1-z*.5)+an
 subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar',str(SR),os.path.join(M,'ses-anahtar.wav')],input=np.tanh(mix).T.astype(np.float32).tobytes(),check=True)
