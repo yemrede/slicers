@@ -131,6 +131,7 @@ HEP = [CAN[0], BABA[0], ELA[0], YAZ, BSD, DGN, DAL, EV, ODA, KOR, DEF, EK, HAL]+
 def goster(*L):
     for o in HEP: gorunur(o, False)
     for o in L: gorunur(o, True)
+    for o in (DAL, DGN): gorunur(o, o in L)                 # kola bağlı nesneler karakterle birlikte açılmasın
 def otur(P, x, y, t, bas=(0,0,0), k=(-1.12,-1.12), z=0., rz=0., kz=0., eg=0.):
     P[0].location = (x, y, z); P[0].rotation_euler = (eg, .012*math.sin(t*1.9+x), rz); P[1].rotation_euler = bas
     for q, a in zip((-1,1), k): P[2][q].rotation_euler = (a, -q*.12, -q*kz)
