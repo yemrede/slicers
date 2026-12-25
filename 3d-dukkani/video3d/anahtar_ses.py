@@ -1,0 +1,56 @@
+# Anahtar Evi: özgün, neşeli müzik (marimba + pizzicato + parmak şıklatma) ve efektler; anlatım yok.
+# Kullanım: python3 anahtar_ses.py   (-> marka/ses-anahtar.wav)
+import subprocess, os
+import numpy as np
+M = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'marka'); SR = 48000; SURE = 23.0; N = int(SR*SURE); rng = np.random.default_rng(7)
+hz = lambda m: 440*2**((m-69)/12); T = lambda d: np.arange(int(SR*d))/SR; MU = np.zeros((2,N)); FX = np.zeros((2,N)); t = np.arange(N)/SR
+def ek(H, s, t0, g=1., pan=0.):
+    i = int(t0*SR); j = min(N, i+len(s))
+    if 0 <= i < N: H[0,i:j] += s[:j-i]*g*np.sqrt((1-pan)/2); H[1,i:j] += s[:j-i]*g*np.sqrt((1+pan)/2)
+def bant(x, lo, hi): F = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1/SR); return np.fft.irfft(F/(1+(lo/np.maximum(f,1))**6)/(1+(f/hi)**6), len(x))
+def mar(m, d=.9): x = T(d); f = hz(m); return (np.sin(2*np.pi*f*x)*np.exp(-x*5)+.3*np.sin(2*np.pi*f*3.98*x)*np.exp(-x*15)+.1*np.sin(2*np.pi*f*9.9*x)*np.exp(-x*40))*np.minimum(1,x/.002)*np.minimum(1,(d-x)/.05)
+def pizz(m, d=.6): x = T(d); f = hz(m); return sum(np.sin(2*np.pi*f*k*x)/k*np.exp(-x*(5+3*k)) for k in range(1,7))*np.minimum(1,x/.003)*np.minimum(1,(d-x)/.05)
+def bas(m, d=.42): x = T(d); f = hz(m); return (np.sin(2*np.pi*f*x)+.35*np.sin(4*np.pi*f*x)+.12*np.sin(6*np.pi*f*x))*np.exp(-x*4)*np.minimum(1,x/.005)*np.minimum(1,(d-x)/.05)
+def yay(m, d): x = T(d); f = hz(m); return sum(np.sin(2*np.pi*f*k*q*x)/k**1.6 for k in range(1,6) for q in (.997,1.003))*np.minimum(1,x/.25)*np.minimum(1,(d-x)/.25)
+def sik(t0, g): x = T(.12); ek(MU, bant(rng.standard_normal(len(x)), 1400, 4200)*np.exp(-x*55)*np.minimum(1,x/.001), t0, g, .25)
+def vur(t0, g): x = T(.22); ek(MU, np.sin(2*np.pi*(52*x+38*(1-np.exp(-x*32))/32*1.6))*np.exp(-x*15), t0, g)
+def sel(t0, g): x = T(.05); ek(MU, bant(rng.standard_normal(len(x)), 6000, 14000)*np.exp(-x*70), t0, g, -.3)
+# 1) arayış (0-4.2): kararsız, durup dinleyen pizzicato
+for q, m in ((.10,57),(.35,60),(.60,63),(1.0,56),(1.25,59),(1.5,62),(1.85,57),(2.1,60),(2.35,63)): ek(MU, pizz(m), q, .26, -.15); ek(MU, mar(m+12,.5), q, .10, .2)
+for k in range(10): sel(.1+k*.25, .10)
+for k, m in enumerate((67,72,76,79,84)): ek(MU, mar(m, 1.1), 2.9+k*.07, .17, -.3+.15*k)              # bulundu!
+for k, m in enumerate((67,69,71,72,74,76,77,79)): ek(MU, mar(m), 3.7+k*.0625, .06+.012*k, -.3+.08*k)
+# 2) ana bölüm: 120 vuruş, do majör, dört ölçülük döngü
+V = .5; q0 = 4.2; AK = [(48,(60,64,67)),(45,(57,60,64)),(41,(57,60,65)),(43,(59,62,67))]
+EZ = [(0,76),(.5,79),(1.5,84),(2,83),(2.5,79),(3.5,76),(4,72),(4.5,76),(5.5,81),(6,79),(6.5,76),(8,77),(8.5,81),(9.5,84),(10,81),(10.5,77),(11.5,79),(12,74),(12.5,79),(13.5,83),(14,86),(15,83)]
+for o in range(9):
+    b, A = AK[o%4]; q = q0+o*4*V
+    if q > 20.8: break
+    for r_, m in ((0,b),(1.5,b),(2,b+7),(3,b+12)): ek(MU, bas(m-0), q+r_*V, .30)
+    for r_ in (.5,1,1.5,2.5,3,3.5): [ek(MU, pizz(m, .35), q+r_*V, .075, p) for m, p in zip(A, (-.5,-.35,-.2))]
+    for m in A: ek(MU, yay(m, 4*V+.2), q, .012 if o < 6 else .02, .4)
+    for r_ in range(4):
+        vur(q+r_*V, .42 if r_%2 == 0 else .2); sel(q+(r_+.5)*V, .13); sel(q+r_*V, .06)
+        if r_%2: sik(q+r_*V, .55)
+for tur in range(3):
+    for b, m in EZ:
+        q = q0+tur*8+b*V
+        if q < 20.6 and not (13.4 <= q < 15.4 and b*2 % 2): ek(MU, mar(m, 1.0), q, .20, .12); ek(MU, mar(m-12, .8), q, .07, -.2)
+for k, m in enumerate((60,64,67,72,76,79,84)): ek(MU, mar(m, 2.0), 20.7+k*.045, .16, -.4+.13*k)
+for m in (48,60,64,67): ek(MU, yay(m, 2.1), 20.7, .02, .2)
+ek(MU, bas(36, 1.4), 20.7, .4); vur(20.7, .5)
+# efektler
+def vis(t0, d=.3, g=.06, a=500, b=2600): x = T(d); ek(FX, bant(rng.standard_normal(len(x)), a, b)*np.sin(np.pi*x/d)**2, t0, g)
+def cin(t0, g, pan=0):                                       # anahtar şıngırtısı
+    for q in (0,.035,.085,.15): x = T(.5); f = rng.uniform(3200,6800); ek(FX, sum(np.sin(2*np.pi*f*k*x)*np.exp(-x*(13+7*k))/k for k in (1,1.47,2.09))*np.minimum(1,x/.001), t0+q, g*(1-q*4), pan)
+def tak(t0, g=.3, f=300): x = T(.1); ek(FX, np.sin(2*np.pi*f*x)*np.exp(-x*45)+.4*rng.standard_normal(len(x))*np.exp(-x*300), t0, g)
+for a in (.7,1.55): vis(a,.45,.10,700,3500); tak(a+.93,.22,190)
+vis(2.45,.5,.12); cin(3.2,.11); vis(3.75,.45,.13,800,4000); cin(3.85,.06)
+vis(4.2,.3,.08); tak(4.62,.4,150)
+for k in range(4): vis(4.95+.55*k,.45,.05,900,4000); cin(4.2+1.3+.55*k,.10,-.45+.3*k); tak(4.2+1.3+.55*k,.16,420)
+for a in (1.35,2.85): vis(8.8+a,.6,.13,500,3000)
+x = T(3.4); f = 330+110*np.sign(np.sin(2*np.pi*1.9*x))+60*np.sin(2*np.pi*.9*x); ek(FX, (np.sin(2*np.pi*np.cumsum(f)/SR)+.4*np.sin(4*np.pi*np.cumsum(f)/SR))*np.minimum(1,x/.2)*np.minimum(1,(3.4-x)/.2)*(.7+.3*np.sin(2*np.pi*13*x)), 13.4, .02); tak(16.8,.2,900)
+cin(17.45,.06,-.3); cin(17.8,.05,.3)
+for d, g in ((.029,.14),(.043,.11),(.079,.08),(.127,.05)): k = int(d*SR); MU[:,k:] += MU[:,:-k]*g
+MU *= 10**(-16/20)/np.sqrt((MU[:,int(5*SR):int(20*SR)]**2).mean()); mix = MU+FX; q = int(.7*SR); mix[:,-q:] *= np.linspace(1,0,q)**1.3
+subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar',str(SR),os.path.join(M,'ses-anahtar.wav')],input=np.tanh(mix).T.astype(np.float32).tobytes(),check=True)
