@@ -1,6 +1,6 @@
-# 28 Ara · Lucia'nın Sırrı: 4 gizli an (Nil, ~50–55 sn, TikTok öncelikli)
+# 28 Ara · Lucia'nın Sırrı: 4 gizli an (Nil, 58 sn, TikTok öncelikli)
 
-Durum: ONAY BEKLİYOR. Seslendirme yapılmadı.
+Durum: METİN ONAYLANDI (26 Ara), Nil ile SESLENDİRİLDİ (58,3 sn, Lucia_Sir_Nil.mp3). Video HAZIRLANMADI.
 Fikir: 134 binlik "Lucia'yı İhmal Edersen" videosunun devamı/tersi (ilişki açısı), TT verisine göre seçildi.
 
 **Teknikler:** ilk cümlede sır + "tek tuş" kayıp korkusu, açık döngü (tuş dördüncüde açıklanıyor), sayaç 1/4–4/4, duygusal final sonda, kapanış cümlesi yok.
