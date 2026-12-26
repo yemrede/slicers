@@ -1,0 +1,528 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/lucia_sir/Lucia_Sir_Nil.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/lucia_sir/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "c1": "/tmp/claude-0/s/794347308147/scratchpad/ask2/src/c1.mp4",
+  "c2": "/tmp/claude-0/s/794347308147/scratchpad/ask2/src/c2.mp4",
+  "l2": "/tmp/claude-0/s/794347308147/scratchpad/ask2/src/l2.mp4",
+  "t1": "/tmp/claude-0/s/794347308147/scratchpad/ask2/src/t1.mp4",
+  "w1": "/tmp/claude-0/s/794347308147/scratchpad/ask2/src/w1.mp4",
+  "w2": "/tmp/claude-0/s/794347308147/scratchpad/ask2/src/w2.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/ask2/out/GTA6_Lucia_Sirri.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "w1",
+   "t": 149.5,
+   "crop": [
+    640,
+    150,
+    1000
+   ],
+   "end": 2.3,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "c2",
+   "t": 315.0,
+   "crop": [
+    600,
+    60,
+    640
+   ],
+   "end": 4.0
+  },
+  {
+   "s": "w1",
+   "t": 164.5,
+   "crop": [
+    560,
+    130,
+    1040
+   ],
+   "end": 5.65,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 44.0,
+   "crop": [
+    760,
+    120,
+    1040
+   ],
+   "end": 7.2,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "l2",
+   "t": 218.0,
+   "crop": [
+    180,
+    60,
+    1100
+   ],
+   "end": 8.8
+  },
+  {
+   "s": "c1",
+   "t": 0.8,
+   "crop": [
+    300,
+    120,
+    1080
+   ],
+   "end": 10.8
+  },
+  {
+   "s": "c1",
+   "t": 4.6,
+   "crop": [
+    800,
+    180,
+    1120
+   ],
+   "end": 13.75
+  },
+  {
+   "s": "c1",
+   "t": 11.0,
+   "crop": [
+    560,
+    120,
+    1100
+   ],
+   "end": 16.3
+  },
+  {
+   "s": "c1",
+   "t": 20.6,
+   "crop": [
+    800,
+    200,
+    900
+   ],
+   "end": 17.7
+  },
+  {
+   "s": "c1",
+   "t": 80.5,
+   "crop": [
+    430,
+    80,
+    1140
+   ],
+   "end": 19.0
+  },
+  {
+   "s": "c1",
+   "t": 87.5,
+   "crop": [
+    420,
+    80,
+    1140
+   ],
+   "end": 21.1
+  },
+  {
+   "s": "l2",
+   "t": 55.5,
+   "crop": [
+    380,
+    80,
+    1140
+   ],
+   "end": 23.95,
+   "eq": "eq=gamma=1.15:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "l2",
+   "t": 74.0,
+   "crop": [
+    560,
+    60,
+    1160
+   ],
+   "end": 26.0,
+   "eq": "eq=gamma=1.2:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "l2",
+   "t": 199.0,
+   "crop": [
+    350,
+    0,
+    1200
+   ],
+   "end": 27.95
+  },
+  {
+   "s": "l2",
+   "t": 230.0,
+   "crop": [
+    180,
+    60,
+    1100
+   ],
+   "end": 29.2
+  },
+  {
+   "s": "l2",
+   "t": 219.0,
+   "crop": [
+    180,
+    40,
+    960
+   ],
+   "end": 30.5
+  },
+  {
+   "s": "t1",
+   "t": 18.0,
+   "crop": [
+    500,
+    0,
+    1200
+   ],
+   "end": 32.2,
+   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+  },
+  {
+   "s": "t1",
+   "t": 22.5,
+   "crop": [
+    500,
+    0,
+    1200
+   ],
+   "end": 33.8,
+   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+  },
+  {
+   "s": "t1",
+   "t": 57.9,
+   "crop": [
+    500,
+    40,
+    1150
+   ],
+   "end": 35.2,
+   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+  },
+  {
+   "s": "t1",
+   "t": 59.4,
+   "crop": [
+    500,
+    40,
+    1150
+   ],
+   "end": 36.8,
+   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+  },
+  {
+   "s": "t1",
+   "t": 75.0,
+   "crop": [
+    500,
+    120,
+    1000
+   ],
+   "end": 38.2,
+   "eq": "colorlevels=rimax=0.5:gimax=0.5:bimax=0.5,eq=gamma=1.15:saturation=1.15"
+  },
+  {
+   "s": "t1",
+   "t": 91.0,
+   "crop": [
+    380,
+    60,
+    1140
+   ],
+   "end": 39.55,
+   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+  },
+  {
+   "s": "t1",
+   "t": 93.2,
+   "crop": [
+    380,
+    60,
+    1140
+   ],
+   "end": 41.2,
+   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 0.6,
+   "crop": [
+    420,
+    60,
+    1100
+   ],
+   "end": 43.8,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 89.0,
+   "crop": [
+    560,
+    130,
+    1040
+   ],
+   "end": 45.6,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 101.0,
+   "crop": [
+    500,
+    60,
+    1140
+   ],
+   "end": 46.5,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 112.0,
+   "crop": [
+    440,
+    80,
+    1100
+   ],
+   "end": 48.55,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 52.0,
+   "crop": [
+    760,
+    120,
+    1040
+   ],
+   "end": 50.9,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 60.0,
+   "crop": [
+    640,
+    100,
+    1080
+   ],
+   "end": 52.2,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 84.6,
+   "crop": [
+    300,
+    40,
+    1160
+   ],
+   "end": 54.2,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 117.5,
+   "crop": [
+    440,
+    80,
+    1100
+   ],
+   "end": 55.3,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 122.0,
+   "crop": [
+    640,
+    130,
+    920
+   ],
+   "end": 56.9,
+   "eq": "eq=gamma=1.15:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "w1",
+   "t": 152.8,
+   "crop": [
+    840,
+    170,
+    920
+   ],
+   "end": 58.45,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "LUCIA SENDEN",
+   "l2": "SIR SAKLIYOR",
+   "pill": "GTA 6 · 4 GİZLİ AN"
+  },
+  {
+   "from": 4.04,
+   "l1": "SAKIN",
+   "l2": "TUŞA BASMA!",
+   "pill": "YOKSA HİÇ DUYMAZSIN",
+   "red": true
+  },
+  {
+   "from": 7.4,
+   "l1": "KAÇIRMA",
+   "l2": "4 GİZLİ AN",
+   "pill": "SIR SONUNCUDA"
+  },
+  {
+   "from": 8.9,
+   "l1": "1/4 · BÖLÜM 1",
+   "l2": "LUCIA ARIYOR",
+   "pill": "DAY RELEASE'TEN SONRA"
+  },
+  {
+   "from": 13.9,
+   "l1": "1/4 · REDDEDERSEN",
+   "l2": "BİR DAHA YOK",
+   "pill": "TEK SEFERLİK GÖREV",
+   "red": true
+  },
+  {
+   "from": 16.5,
+   "l1": "1/4 · GEÇ KALMA",
+   "l2": "16:00'DAN ÖNCE",
+   "pill": "ARABAYLA GİT"
+  },
+  {
+   "from": 21.1,
+   "l1": "2/4 · MOUNT KALAGA",
+   "l2": "LOVERS LOOKOUT",
+   "pill": "İKİSİYLE BİRLİKTE GİT"
+  },
+  {
+   "from": 24.2,
+   "l1": "2/4 · YOLU TAKİP ET",
+   "l2": "KIRMIZI KORKULUK",
+   "pill": "SONUNDA KEMER VAR"
+  },
+  {
+   "from": 28.1,
+   "l1": "2/4 · KEMERDE",
+   "l2": "ÖZEL SAHNE",
+   "pill": "LOVERS LOOKOUT"
+  },
+  {
+   "from": 30.5,
+   "l1": "3/4 · AMBROSIA",
+   "l2": "OLD GOLIATH",
+   "pill": "SİLAHÇININ YANINDA"
+  },
+  {
+   "from": 33.9,
+   "l1": "3/4 · BIÇAK ŞART",
+   "l2": "J+L KAZI",
+   "pill": "İLİŞKİYİ YÜKSELTİYOR"
+  },
+  {
+   "from": 38.2,
+   "l1": "3/4 · DİKKAT",
+   "l2": "TEK HAKKIN VAR",
+   "pill": "ARANIZ BOZULUNCA KULLAN",
+   "red": true
+  },
+  {
+   "from": 41.25,
+   "l1": "4/4 · VICE CITY",
+   "l2": "DÖNME DOLAP",
+   "pill": "DOCK RING"
+  },
+  {
+   "from": 44.0,
+   "l1": "4/4 · ÖNCE İLİŞKİ",
+   "l2": "EN ÜST SEVİYE",
+   "pill": "SONRA BİRLİKTE BİNİN"
+  },
+  {
+   "from": 46.5,
+   "l1": "4/4 · OTUR VE BEKLE",
+   "l2": "TUŞA BASMA!",
+   "pill": "KENDİLERİ KONUŞACAK",
+   "red": true
+  },
+  {
+   "from": 48.7,
+   "l1": "4/4 · JASON ANLATIYOR",
+   "l2": "GELMEDİĞİN GÜN",
+   "pill": "İKİ BİLET ALMIŞTI"
+  },
+  {
+   "from": 52.35,
+   "l1": "4/4 · O GÜN",
+   "l2": "TEK BAŞINA",
+   "pill": "DOLABA BİNMİŞ"
+  },
+  {
+   "from": 54.3,
+   "l1": "LUCIA'NIN SIRRI",
+   "l2": "\"ÖZÜR DİLERİM\"",
+   "pill": "4/4 · DOCK RING"
+  },
+  {
+   "from": 56.9,
+   "l1": "LUCIA'NIN SIRRI",
+   "l2": "ÖZLEMİŞ",
+   "pill": "4/4 · DOCK RING"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 3.95,
+   "type": "boom",
+   "g": 0.22
+  },
+  {
+   "t": 9.6,
+   "type": "beep",
+   "g": 0.18
+  },
+  {
+   "t": 13.9,
+   "type": "boom",
+   "g": 0.16
+  },
+  {
+   "t": 28.6,
+   "type": "ding",
+   "g": 0.25
+  },
+  {
+   "t": 37.0,
+   "type": "ding",
+   "g": 0.25
+  },
+  {
+   "t": 46.8,
+   "type": "boom",
+   "g": 0.22
+  },
+  {
+   "t": 57.7,
+   "type": "ding",
+   "g": 0.25
+  }
+ ]
+}
