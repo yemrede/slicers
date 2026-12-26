@@ -170,8 +170,8 @@
       "tarih": "2026-12-26",
       "tur": "gorsel",
       "konu": "Ayar Kartı #03: Yarı saydam yıldız",
-      "onay": false,
-      "paylasildi": false,
+      "onay": true,
+      "paylasildi": true,
       "kart": {
         "etiket": "Ayar kartı · #03",
         "baslik": "Yarı saydam baskın<br><em>bulanık</em> mı çıkıyor?",
@@ -202,7 +202,7 @@
         "not": "Şeffaf (translucent) PLA ya da PETG kullan. İçine yalnızca LED mum koy: PLA 60°C civarında yumuşar."
       },
       "aciklama": "Şeffaf filament aldın ama baskı süt gibi bulanık mı çıktı? 🌟\n\nSebep: katmanların arasında kalan minik hava boşlukları ışığı dağıtıyor. 4 ayarla düzelir:\n1️⃣ Nozul sıcaklığını 10–15°C artır\n2️⃣ Dolguyu %100 ve hizalı yap\n3️⃣ Hızı yarıya indir\n4️⃣ Soğutma fanını %20–40'a düşür\n\n⚠️ İçine sadece LED mum koy, PLA sıcakta yumuşar.\n\n📌 Kaydet, yılbaşı yıldızın ışıl ışıl olsun.\n\n#3dbaskı #3dyazıcı #3dprinting #şeffaffilament #yılbaşı",
-      "not": "Kullanıcı onaylı; 26 Aralık 20:00'ye alındı, ayrı zamanlanmış görev paylaşır. onay yalnızca günlük görev paylaşmasın diye false (14:00 yeri Anahtar Evi videosunun)."
+      "medya_id": "18000740090841406"
     },
     {
       "tarih": "2026-12-26",
@@ -215,6 +215,18 @@
       "kapak": "gonderiler/kapak/anahtar-evi.jpg",
       "medya_id": "18049363631841872",
       "dosya": "videolar/anahtar-evi.mp4"
+    },
+    {
+      "tarih": "2026-12-26",
+      "tur": "reels",
+      "konu": "Pati'nin Tekerlekleri filmi (3B, kadın anlatımlı)",
+      "onay": true,
+      "paylasildi": true,
+      "ozel": true,
+      "aciklama": "3D yazıcıyla köpek yürüteci yapılır mı? Yapılır. Pati de böyle koştu. 🐾\n\nMert onu karda buldu, arka ayakları tutmuyordu. Babasıyla ölçtüler, çizdiler, bastılar. İlk deneme devrildi. Tekerlekleri biraz daha açtılar ve Pati koştu.\n\nSen de bir dosta yardım etmek istersen:\n1️⃣ Önce veteriner: Yürüteç ona uygun mu, ölçüsü nasıl alınmalı, birlikte bakın.\n2️⃣ Sıfırdan çizmek zorunda değilsin. \"dog wheelchair\" diye arayınca ücretsiz, ölçüye göre ayarlanan modeller çıkıyor.\n3️⃣ Gövdeyi PETG gibi dayanıklı, lastikleri TPU gibi esnek filamentle bas.\n4️⃣ Kayışı ve kemeri hazır al, tene değen yerleri yumuşak malzemeyle kapla.\n5️⃣ Evde, birkaç dakikalık denemelerle başla. Yanından ayrılma.\n\n💡 Devriliyorsa tekerlek aralığına bak: Aralık açıldıkça yana devrilmesi zorlaşır.\n\n⚠️ Bu bir canlandırma, tıbbi tarif değil. Arka ayaklarda ani güçsüzlük acildir, hemen veterinere götür.\n\n📌 Kaydet, belki bir dost için lazım olur.\nSenin dostunun adı ne? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #köpek #engellidostlar",
+      "kapak": "gonderiler/kapak/patinin-tekerlekleri.jpg",
+      "medya_id": "18109094579567683",
+      "dosya": "videolar/2026-12-26-pati.mp4"
     },
     {
       "tarih": "2026-12-27",
