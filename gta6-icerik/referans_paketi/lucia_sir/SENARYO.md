@@ -1,6 +1,6 @@
 # 28 Ara · Lucia'nın Sırrı: 4 gizli an (Nil, 58 sn, TikTok öncelikli)
 
-Durum: METİN ONAYLANDI (26 Ara), Nil ile SESLENDİRİLDİ (58,3 sn, Lucia_Sir_Nil.mp3). Video HAZIRLANMADI.
+Durum: METİN ONAYLANDI (26 Ara), Nil ile SESLENDİRİLDİ (58,3 sn, Lucia_Sir_Nil.mp3). VİDEO + KAPAK + KAPAKLI sürüm HAZIR (GTA6_Lucia_Sirri.mp4 YT, *_kapakli.mp4 TT/IG). Paylaşım saati ONAYLANMADI (hedef 28 Ara).
 Fikir: 134 binlik "Lucia'yı İhmal Edersen" videosunun devamı/tersi (ilişki açısı), TT verisine göre seçildi.
 
 **Teknikler:** ilk cümlede sır + "tek tuş" kayıp korkusu, açık döngü (tuş dördüncüde açıklanıyor), sayaç 1/4–4/4, duygusal final sonda, kapanış cümlesi yok.
@@ -32,4 +32,6 @@ Etiketler: #gta6 #shorts #gta6türkiye #gtavi #gta6gameplay #gaming #oyun #keşf
 **Kaynaklar:** Clock Out: PowerPyx, gta.guide, GTABase · Lovers Lookout: GameSpot'un metni (Battle Royale Fanatics), ShowGamer, XboxPlay · Old Goliath: GTA Playbook, Power Up Gaming · Dönme dolap: GTA Playbook, Gamers Heroes, Power Up Gaming, ShowGamer, XboxPlay.
 **Dikkat:** Clock Out araması her oyunda gelmeyebiliyor ("arayabilir"). Dolap için gereken seviye kaynaklarda 3/4 ya da 4/4; güvenli olan 4/4 yazıldı. Jason'ın kaç kez tek bindiği çelişkili (1 / 2), sayı söylenmedi.
 **Bilerek konmadı:** yatak odası ve direk dansı sahneleri (platform kısıtlaması riski), eş dövme (16 Ara'da ayrı video oldu).
-**Görüntü adayları (henüz izlenmedi):** YT NziTjsOxuRA (tüm randevular), WewJdkLqGjw, sSuJK4XkzMQ (dönme dolap), k23aAGfsOfM. Onaydan sonra kontrol edilecek.
+**Görüntü kaynakları (YT, kırpılarak):** 7k5prQEp1kc + PiJbh7Geqo8 (Clock Out) · DBxAp_FX638 (Lovers Lookout) · 58UPDnCVo54 (ağaç) · IaMeyWfwb_o (dönme dolap).
+**Sahnede doğrulandı (A-2-Zzd6-Ss alt yazıları):** Jason iki bilet almış ve iki tur binmiş; Lucia "Sorry I ghosted you" ve "Missed you having my back" diyor.
+**Teknik not:** colorlevels filtresi görüntüyü bozdu, yerine eq (contrast+brightness) kullanıldı.
