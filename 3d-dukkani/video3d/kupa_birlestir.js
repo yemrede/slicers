@@ -5,7 +5,7 @@ const { execFileSync } = require('child_process'); const { chromium } = require(
 const [,, KARE, CIKTI, ONIZLE] = process.argv, MARKA = path.join(__dirname, '..', 'marka'), fps = 24, n = 624, DUR = 26;
 const S = [
   { a: 0, b: 4.2, k: 1, h: 'Karne hediyesi<br><em>hazır mı?</em>' },
-  { a: 5.0, b: 8.6, h: 'Adını taşıyan <em>bir kupa</em>', p: 'Dünyada bir tane' },
+  { a: 5.0, b: 8.6, h: 'Adını taşıyan <em>bir kupa</em>' },
   { a: 9.0, b: 12.8, h: 'Adını yaz,<br><em>rengini seç</em>' },
   { a: 13.3, b: 16.6, h: '<em>Katman katman</em> basılır', p: 'Sadece onun için' },
   { a: 17.0, b: 20.6, h: 'Notu ne olursa olsun<br><em>o sizin kahramanınız</em>' },
