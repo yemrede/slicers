@@ -217,18 +217,6 @@
       "dosya": "videolar/anahtar-evi.mp4"
     },
     {
-      "tarih": "2026-12-26",
-      "tur": "reels",
-      "konu": "Pati'nin Tekerlekleri filmi (3B, kadın anlatımlı)",
-      "onay": true,
-      "paylasildi": true,
-      "ozel": true,
-      "aciklama": "3D yazıcıyla köpek yürüteci yapılır mı? Yapılır. Pati de böyle koştu. 🐾\n\nMert onu karda buldu, arka ayakları tutmuyordu. Babasıyla ölçtüler, çizdiler, bastılar. İlk deneme devrildi. Tekerlekleri biraz daha açtılar ve Pati koştu.\n\nSen de bir dosta yardım etmek istersen:\n1️⃣ Önce veteriner: Yürüteç ona uygun mu, ölçüsü nasıl alınmalı, birlikte bakın.\n2️⃣ Sıfırdan çizmek zorunda değilsin. \"dog wheelchair\" diye arayınca ücretsiz, ölçüye göre ayarlanan modeller çıkıyor.\n3️⃣ Gövdeyi PETG gibi dayanıklı, lastikleri TPU gibi esnek filamentle bas.\n4️⃣ Kayışı ve kemeri hazır al, tene değen yerleri yumuşak malzemeyle kapla.\n5️⃣ Evde, birkaç dakikalık denemelerle başla. Yanından ayrılma.\n\n💡 Devriliyorsa tekerlek aralığına bak: Aralık açıldıkça yana devrilmesi zorlaşır.\n\n⚠️ Bu bir canlandırma, tıbbi tarif değil. Arka ayaklarda ani güçsüzlük acildir, hemen veterinere götür.\n\n📌 Kaydet, belki bir dost için lazım olur.\nSenin dostunun adı ne? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #köpek #engellidostlar",
-      "kapak": "gonderiler/kapak/patinin-tekerlekleri.jpg",
-      "medya_id": "18109094579567683",
-      "dosya": "videolar/2026-12-26-pati.mp4"
-    },
-    {
       "tarih": "2026-12-27",
       "tur": "reels",
       "konu": "Dolgu deseni rehberi",
@@ -300,6 +288,18 @@
         "not": "Bambu Studio / OrcaSlicer: Kalibrasyon → Akış oranı &nbsp;·&nbsp; Filament → Maks. hacimsel hız"
       },
       "aciklama": "Katmanlarda boşluklar, kopuk ince çizgiler mi var? 🧵 Bu eksik ekstrüzyon.\n\nSırayla kontrol et:\n1️⃣ Nozul kısmen tıkalı olabilir: cold pull yap\n2️⃣ Akış oranını kalibre et\n3️⃣ Hacimsel akış limitini aşacak kadar hızlı basma\n4️⃣ Makaranın serbest döndüğünden emin ol\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende sebep hangisi çıktı? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #underextrusion #nozul"
+    },
+    {
+      "tarih": "2026-12-29",
+      "tur": "reels",
+      "konu": "Pati'nin Tekerlekleri filmi (3B, kadın anlatımlı)",
+      "onay": true,
+      "paylasildi": false,
+      "ozel": true,
+      "aciklama": "3D yazıcıyla köpek yürüteci yapılır mı? Yapılır. Pati de böyle koştu. 🐾\n\nMert onu karda buldu, arka ayakları tutmuyordu. Babasıyla ölçtüler, çizdiler, bastılar. İlk deneme devrildi. Tekerlekleri biraz daha açtılar ve Pati koştu.\n\nSen de bir dosta yardım etmek istersen:\n1️⃣ Önce veteriner: Yürüteç ona uygun mu, ölçüsü nasıl alınmalı, birlikte bakın.\n2️⃣ Sıfırdan çizmek zorunda değilsin. \"dog wheelchair\" diye arayınca ücretsiz, ölçüye göre ayarlanan modeller çıkıyor.\n3️⃣ Gövdeyi PETG gibi dayanıklı, lastikleri TPU gibi esnek filamentle bas.\n4️⃣ Kayışı ve kemeri hazır al, tene değen yerleri yumuşak malzemeyle kapla.\n5️⃣ Evde, birkaç dakikalık denemelerle başla. Yanından ayrılma.\n\n💡 Devriliyorsa tekerlek aralığına bak: Aralık açıldıkça yana devrilmesi zorlaşır.\n\n⚠️ Bu bir canlandırma, tıbbi tarif değil. Arka ayaklarda ani güçsüzlük acildir, hemen veterinere götür.\n\n📌 Kaydet, belki bir dost için lazım olur.\nSenin dostunun adı ne? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #köpek #engellidostlar",
+      "kapak": "gonderiler/kapak/patinin-tekerlekleri.jpg",
+      "dosya": "videolar/2026-12-26-pati.mp4",
+      "not": "26 Aralık 20:02 paylaşımı hesaptan kalktı; 29 Aralık 20:00 ayrı zamanlanmış görev yeniden paylaşır."
     },
     {
       "tarih": "2026-12-29",
