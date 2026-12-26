@@ -189,7 +189,7 @@
     1200
    ],
    "end": 32.2,
-   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.25"
   },
   {
    "s": "t1",
@@ -200,7 +200,7 @@
     1200
    ],
    "end": 33.8,
-   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.25"
   },
   {
    "s": "t1",
@@ -211,7 +211,7 @@
     1150
    ],
    "end": 35.2,
-   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.25"
   },
   {
    "s": "t1",
@@ -222,18 +222,18 @@
     1150
    ],
    "end": 36.8,
-   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.25"
   },
   {
    "s": "t1",
    "t": 75.0,
    "crop": [
-    500,
-    120,
-    1000
+    440,
+    60,
+    1220
    ],
    "end": 38.2,
-   "eq": "colorlevels=rimax=0.5:gimax=0.5:bimax=0.5,eq=gamma=1.15:saturation=1.15"
+   "eq": "eq=contrast=2.00:brightness=0.500:gamma=1.15:saturation=1.25"
   },
   {
    "s": "t1",
@@ -244,7 +244,7 @@
     1140
    ],
    "end": 39.55,
-   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.25"
   },
   {
    "s": "t1",
@@ -255,7 +255,7 @@
     1140
    ],
    "end": 41.2,
-   "eq": "colorlevels=rimax=0.62:gimax=0.62:bimax=0.62,eq=gamma=1.15:saturation=1.15"
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.25"
   },
   {
    "s": "w1",
@@ -466,7 +466,7 @@
   {
    "from": 48.7,
    "l1": "4/4 · JASON ANLATIYOR",
-   "l2": "GELMEDİĞİN GÜN",
+   "l2": "GELMEDİĞİ GÜN",
    "pill": "İKİ BİLET ALMIŞTI"
   },
   {
@@ -484,7 +484,7 @@
   {
    "from": 56.9,
    "l1": "LUCIA'NIN SIRRI",
-   "l2": "ÖZLEMİŞ",
+   "l2": "JASON'I ÖZLEMİŞ",
    "pill": "4/4 · DOCK RING"
   }
  ],
