@@ -1,0 +1,1894 @@
+{
+ "voice": "/tmp/claude-0/s/794347308147/scratchpad/kasa/out/ses.wav",
+ "words": "/tmp/claude-0/s/794347308147/scratchpad/kasa/out/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.22,
+ "lufs": -14,
+ "src": {
+  "L": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/L.mp4",
+  "N": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/N.mp4",
+  "T": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/T.mp4",
+  "W": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/W.mp4",
+  "X": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/X.mp4",
+  "C": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/C.mp4",
+  "V": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/V.mp4",
+  "Q": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/Q.mp4",
+  "E": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/E.mp4",
+  "G": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/G.mp4",
+  "B": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/B.mp4",
+  "M": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/M.mp4",
+  "P": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/P.mp4",
+  "R": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/R.mp4",
+  "H": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/H.mp4",
+  "Y": "/tmp/claude-0/s/794347308147/scratchpad/kasa/src/Y.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/kasa/out/GTA6_Kasa_Sifreleri_Yatay.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "L",
+   "t": 18.2,
+   "end": 2.36,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "N",
+   "t": 19.5,
+   "end": 4.64,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 285.5,
+   "end": 7.8,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "C",
+   "t": 194.5,
+   "end": 9.44,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 44.5,
+   "end": 10.4,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 0.5,
+   "end": 12.48,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "Q",
+   "t": 30.3,
+   "end": 14.56,
+   "crop": [
+    0,
+    0,
+    1640
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "G",
+   "t": 217,
+   "end": 18.48,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "W",
+   "t": 27,
+   "end": 20.84,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "V",
+   "t": 89,
+   "end": 23.84,
+   "crop": [
+    0,
+    0,
+    1160
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "W",
+   "t": 142,
+   "end": 24.96,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "P",
+   "t": 107.5,
+   "end": 26.88,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "P",
+   "t": 143,
+   "end": 28.36,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "P",
+   "t": 150,
+   "end": 30.16,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "V",
+   "t": 8,
+   "end": 32.12,
+   "crop": [
+    0,
+    0,
+    1160
+   ]
+  },
+  {
+   "s": "V",
+   "t": 45,
+   "end": 33.76,
+   "crop": [
+    0,
+    0,
+    1160
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "W",
+   "t": 21,
+   "end": 34.88,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "W",
+   "t": 55,
+   "end": 36.24,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "W",
+   "t": 224,
+   "end": 38.32,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "N",
+   "t": 14.5,
+   "end": 39.6,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=gamma=1.3:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "N",
+   "t": 18.5,
+   "end": 42.12,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=gamma=1.3:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "N",
+   "t": 26.5,
+   "end": 43.68,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=gamma=1.3:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "V",
+   "t": 27,
+   "end": 44.8,
+   "crop": [
+    0,
+    0,
+    1160
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 101,
+   "end": 46.16,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "V",
+   "t": 134,
+   "end": 47.36,
+   "crop": [
+    0,
+    0,
+    1160
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "N",
+   "t": 47.3,
+   "end": 48.88,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "N",
+   "t": 52.5,
+   "end": 51.24,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "V",
+   "t": 67,
+   "end": 53.76,
+   "crop": [
+    0,
+    0,
+    1160
+   ],
+   "eq": "eq=gamma=1.7:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 117,
+   "end": 55.76,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 151.5,
+   "end": 56.8,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 156.5,
+   "end": 58.16,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 161.5,
+   "end": 60.24,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "N",
+   "t": 77.2,
+   "end": 62.48,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "N",
+   "t": 82.6,
+   "end": 65.264,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 2.5,
+   "end": 66.604,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 5.5,
+   "end": 68.684,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 9.2,
+   "end": 71.186,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 11.6,
+   "end": 72.164,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 17,
+   "end": 75.124,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "X",
+   "t": 5,
+   "end": 76.424,
+   "crop": [
+    0,
+    0,
+    1740
+   ]
+  },
+  {
+   "s": "X",
+   "t": 47,
+   "end": 80.024,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "X",
+   "t": 34,
+   "end": 81.484,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 57,
+   "end": 83.404,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "N",
+   "t": 471.3,
+   "end": 85.244,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 62.5,
+   "end": 87.81,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 77,
+   "end": 88.784,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 80,
+   "end": 91.024,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 83.5,
+   "end": 93.004,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 88.7,
+   "end": 95.104,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 26.5,
+   "end": 96.654,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 29.3,
+   "end": 98.284,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 32.5,
+   "end": 99.484,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.3:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 35.2,
+   "end": 101.564,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 41.5,
+   "end": 104.584,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "N",
+   "t": 403,
+   "end": 107.424,
+   "crop": [
+    180,
+    115,
+    1490
+   ]
+  },
+  {
+   "s": "T",
+   "t": 3,
+   "end": 108.724,
+   "crop": [
+    180,
+    115,
+    1490
+   ]
+  },
+  {
+   "s": "T",
+   "t": 12.3,
+   "end": 109.784,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "T",
+   "t": 33,
+   "end": 111.484,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "T",
+   "t": 78.5,
+   "end": 113.564,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "T",
+   "t": 71.5,
+   "end": 116.144,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "T",
+   "t": 88,
+   "end": 118.224,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 343.5,
+   "end": 119.404,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 346,
+   "end": 122.424,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "N",
+   "t": 177.4,
+   "end": 123.964,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "N",
+   "t": 181.7,
+   "end": 125.844,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 292.3,
+   "end": 127.964,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 294.3,
+   "end": 129.784,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 268,
+   "end": 130.824,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 270,
+   "end": 133.224,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 283,
+   "end": 134.984,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 286.8,
+   "end": 137.544,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 236.8,
+   "end": 139.384,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 239.5,
+   "end": 141.444,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 242.7,
+   "end": 143.264,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 245.7,
+   "end": 144.724,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 247.6,
+   "end": 146.504,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 259.2,
+   "end": 148.544,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 261.8,
+   "end": 151.009,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 212.5,
+   "end": 151.809,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "N",
+   "t": 225,
+   "end": 153.349,
+   "crop": [
+    180,
+    115,
+    1490
+   ]
+  },
+  {
+   "s": "L",
+   "t": 218.3,
+   "end": 154.329,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 222.5,
+   "end": 156.748,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 316,
+   "end": 157.889,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 318.5,
+   "end": 159.389,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 324,
+   "end": 161.489,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 329.6,
+   "end": 163.809,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "Y",
+   "t": 223,
+   "end": 166.189,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "L",
+   "t": 294.2,
+   "end": 167.669,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "L",
+   "t": 296.2,
+   "end": 170.349,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "N",
+   "t": 291.3,
+   "end": 172.369,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 301.8,
+   "end": 173.069,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 303.8,
+   "end": 175.304,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 185,
+   "end": 176.509,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "N",
+   "t": 256,
+   "end": 177.969,
+   "crop": [
+    180,
+    115,
+    1490
+   ]
+  },
+  {
+   "s": "L",
+   "t": 188,
+   "end": 179.809,
+   "crop": [
+    0,
+    90,
+    1740
+   ]
+  },
+  {
+   "s": "N",
+   "t": 267.2,
+   "end": 182.689,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 195.5,
+   "end": 184.675,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "C",
+   "t": 6.8,
+   "end": 185.889,
+   "crop": [
+    0,
+    0,
+    1740
+   ]
+  },
+  {
+   "s": "C",
+   "t": 75.5,
+   "end": 188.769,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "C",
+   "t": 194.8,
+   "end": 191.049,
+   "crop": [
+    0,
+    0,
+    1740
+   ],
+   "eq": "eq=contrast=1.92:brightness=0.462:gamma=1.05:saturation=1.2"
+  },
+  {
+   "s": "P",
+   "t": 0.5,
+   "end": 193.289,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "M",
+   "t": 95,
+   "end": 195.009,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "M",
+   "t": 149.5,
+   "end": 197.089,
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 3,
+   "end": 199.549,
+   "crop": [
+    0,
+    0,
+    1300
+   ],
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "M",
+   "t": 94,
+   "end": 200.529,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "P",
+   "t": 46.5,
+   "end": 202.629,
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "N",
+   "t": 95,
+   "end": 204.789,
+   "crop": [
+    180,
+    115,
+    1490
+   ]
+  },
+  {
+   "s": "N",
+   "t": 106.8,
+   "end": 206.75,
+   "crop": [
+    180,
+    115,
+    1490
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "L",
+   "t": 18,
+   "end": 212.169,
+   "crop": [
+    0,
+    90,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "Q",
+   "t": 0.3,
+   "end": 213.729,
+   "crop": [
+    0,
+    0,
+    1640
+   ]
+  },
+  {
+   "s": "Q",
+   "t": 2.5,
+   "end": 215.689,
+   "crop": [
+    0,
+    0,
+    1640
+   ]
+  },
+  {
+   "s": "Q",
+   "t": 10.6,
+   "end": 217.769,
+   "crop": [
+    0,
+    0,
+    1640
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "Q",
+   "t": 17,
+   "end": 219.569,
+   "crop": [
+    0,
+    0,
+    1640
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "Q",
+   "t": 23.5,
+   "end": 222.209,
+   "crop": [
+    0,
+    0,
+    1640
+   ],
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "Q",
+   "t": 44.5,
+   "end": 224.089,
+   "crop": [
+    0,
+    0,
+    1640
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "Q",
+   "t": 40.5,
+   "end": 224.969,
+   "crop": [
+    0,
+    0,
+    1640
+   ],
+   "eq": "eq=gamma=1.3:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "Q",
+   "t": 58.5,
+   "end": 226.049,
+   "crop": [
+    0,
+    0,
+    1640
+   ],
+   "eq": "eq=gamma=1.3:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "R",
+   "t": 24.5,
+   "end": 227.809
+  },
+  {
+   "s": "R",
+   "t": 42,
+   "end": 230.029,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "R",
+   "t": 50.5,
+   "end": 231.949,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "R",
+   "t": 151.5,
+   "end": 233.532,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "R",
+   "t": 154.2,
+   "end": 235.169,
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "R",
+   "t": 13,
+   "end": 236.829,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "R",
+   "t": 177,
+   "end": 239.569,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "G",
+   "t": 4,
+   "end": 240.709,
+   "crop": [
+    0,
+    100,
+    1740
+   ]
+  },
+  {
+   "s": "G",
+   "t": 8.5,
+   "end": 241.549,
+   "crop": [
+    0,
+    100,
+    1740
+   ]
+  },
+  {
+   "s": "G",
+   "t": 159.5,
+   "end": 245.129,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=gamma=1.3:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "G",
+   "t": 179.5,
+   "end": 247.689,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "E",
+   "t": 38.8,
+   "end": 249.389,
+   "crop": [
+    0,
+    100,
+    1690
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "E",
+   "t": 113,
+   "end": 252.709,
+   "crop": [
+    300,
+    180,
+    1340
+   ]
+  },
+  {
+   "s": "G",
+   "t": 103.3,
+   "end": 254.607,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "G",
+   "t": 109,
+   "end": 256.409,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "G",
+   "t": 53,
+   "end": 257.829,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "G",
+   "t": 71.8,
+   "end": 259.289,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=gamma=1.3:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "G",
+   "t": 83,
+   "end": 260.929,
+   "crop": [
+    0,
+    100,
+    1740
+   ]
+  },
+  {
+   "s": "E",
+   "t": 114.4,
+   "end": 262.149,
+   "crop": [
+    300,
+    180,
+    1340
+   ]
+  },
+  {
+   "s": "G",
+   "t": 174.8,
+   "end": 263.889,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=gamma=1.5:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "G",
+   "t": 183,
+   "end": 265.709,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=contrast=1.61:brightness=0.306:gamma=1.15:saturation=1.2"
+  },
+  {
+   "s": "G",
+   "t": 199.3,
+   "end": 267.809,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=gamma=1.5:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "G",
+   "t": 205,
+   "end": 269.069,
+   "crop": [
+    0,
+    100,
+    1740
+   ],
+   "eq": "eq=gamma=1.5:contrast=1.06:saturation=1.12"
+  },
+  {
+   "s": "H",
+   "t": 131,
+   "end": 271.969,
+   "eq": "eq=contrast=2.22:brightness=0.611:gamma=1.4:saturation=1.2"
+  }
+ ],
+ "heads": [
+  {
+   "l1": "GTA 6",
+   "l2": "16 KASA ŞİFRESİ",
+   "pill": "+ 3 GİZLİ KAPI",
+   "from": 0
+  },
+  {
+   "l1": "GTA 6",
+   "l2": "60.000$ MÜCEVHER",
+   "pill": "SONDA",
+   "from": 12.48
+  },
+  {
+   "l1": "BAŞLAMADAN",
+   "l2": "SESSİZ GİR",
+   "pill": "KURAL 1",
+   "from": 18.48
+  },
+  {
+   "l1": "BAŞLAMADAN",
+   "l2": "KASAYI PATLATMA!",
+   "pill": "KURAL 2",
+   "red": true,
+   "from": 24.96
+  },
+  {
+   "l1": "PORT GELLHORN",
+   "l2": "3 KASA",
+   "pill": "KOLT ÇETESİ",
+   "from": 30.16
+  },
+  {
+   "l1": "KINGPIN BOWLING",
+   "l2": "ARKA OFİSTE",
+   "pill": "PORT GELLHORN",
+   "badge": "1/16",
+   "code": "0300",
+   "reveal": 39.95,
+   "from": 33.76
+  },
+  {
+   "l1": "BROOKS BOATWORKS",
+   "l2": "BİLARDOLU ODADA",
+   "pill": "PORT GELLHORN",
+   "badge": "2/16",
+   "code": "6823",
+   "reveal": 49.230000000000004,
+   "from": 43.68
+  },
+  {
+   "l1": "LA CASCARA MOTEL",
+   "l2": "ÜST KAT: \"KEEP OUT\"",
+   "pill": "PORT GELLHORN",
+   "badge": "3/16",
+   "code": "6969",
+   "reveal": 62.83,
+   "from": 55.76
+  },
+  {
+   "l1": "NOVA AUTO",
+   "l2": "OFİSTE",
+   "pill": "HAMLET",
+   "badge": "4/16",
+   "code": "7777",
+   "reveal": 71.536,
+   "from": 65.264
+  },
+  {
+   "l1": "SUNRISE RV PARK",
+   "l2": "İSKELEDEKİ DEPODA",
+   "pill": "COTTONMOUTH GÖLÜ",
+   "badge": "5/16",
+   "code": "6769",
+   "reveal": 85.594,
+   "from": 75.124
+  },
+  {
+   "l1": "WATSON BAY EVİ",
+   "l2": "MUTFAKTA",
+   "pill": "WATSON BAY",
+   "badge": "6/16",
+   "code": "1819",
+   "reveal": 93.354,
+   "from": 87.81
+  },
+  {
+   "l1": "PALMER BALIK DEPOSU",
+   "l2": "ÜST KATTA",
+   "pill": "WATSON BAY YAKINI",
+   "badge": "7/16",
+   "code": "1886",
+   "reveal": 99.83399999999999,
+   "from": 95.104
+  },
+  {
+   "l1": "THIRSTY WOLF",
+   "l2": "MOTORCU BARI",
+   "pill": "BELVILLE",
+   "badge": "8/16",
+   "code": "1982",
+   "reveal": 111.83399999999999,
+   "from": 107.424
+  },
+  {
+   "l1": "FARM FIX",
+   "l2": "ÜST KATTAKİ OFİS",
+   "pill": "BELVILLE KUZEYİ",
+   "badge": "9/16",
+   "code": "2121",
+   "reveal": 124.314,
+   "from": 118.224
+  },
+  {
+   "l1": "EN KALABALIK BÖLGE",
+   "l2": "VICE CITY",
+   "pill": "7 KASA",
+   "from": 125.844
+  },
+  {
+   "l1": "JANJAK'IN GARAJI",
+   "l2": "GARAJIN İÇİNDE",
+   "pill": "LA PERLE",
+   "badge": "10/16",
+   "code": "4444",
+   "reveal": 133.57399999999998,
+   "from": 129.784
+  },
+  {
+   "l1": "KAÇAK AYAKKABI",
+   "l2": "SARI BİNA, DAİRE 12",
+   "pill": "LA PERLE",
+   "badge": "11/16",
+   "code": "4124",
+   "reveal": 148.894,
+   "from": 137.544
+  },
+  {
+   "l1": "CASA GUARDIA",
+   "l2": "ESKİ BİNADA",
+   "pill": "LITTLE CUBA",
+   "badge": "12/16",
+   "code": "1965",
+   "reveal": 154.679,
+   "from": 151.009
+  },
+  {
+   "l1": "SABER SHIPPING YARD",
+   "l2": "NEHİR KENARINDA",
+   "pill": "LITTLE CUBA",
+   "badge": "13/16",
+   "code": "8046",
+   "reveal": 161.839,
+   "from": 156.748
+  },
+  {
+   "l1": "SABER SHIPPING FACILITY",
+   "l2": "BAŞKA BİR YER!",
+   "pill": "BALSERO",
+   "badge": "14/16",
+   "code": "1122",
+   "reveal": 173.41899999999998,
+   "from": 166.189
+  },
+  {
+   "l1": "LEONIDA CARRIER",
+   "l2": "ARKA OFİSTE",
+   "pill": "BALSERO",
+   "badge": "15/16",
+   "code": "9256",
+   "reveal": 183.039,
+   "from": 175.304
+  },
+  {
+   "l1": "CHATFIELD DEPOSU",
+   "l2": "OFİSTE",
+   "pill": "WAXMAN ADASI",
+   "badge": "16/16",
+   "code": "5800",
+   "reveal": 189.119,
+   "from": 184.675
+  },
+  {
+   "l1": "DÜKKAN VE BANKALAR",
+   "l2": "ŞİFRE DEĞİŞİYOR",
+   "pill": "EZBER İŞE YARAMAZ",
+   "red": true,
+   "from": 191.049
+  },
+  {
+   "l1": "CARTER MINING",
+   "l2": "YEŞİL NOTA BAK",
+   "pill": "KAYIKHANE",
+   "from": 202.629
+  },
+  {
+   "l1": "GTA 6",
+   "l2": "3 GİZLİ KAPI",
+   "pill": "SONUNCUSU EN BÜYÜĞÜ",
+   "from": 212.169
+  },
+  {
+   "l1": "DOLPHIN DRIVE",
+   "l2": "ÖRÜMCEK COQUETTE",
+   "pill": "KEY LENTO",
+   "badge": "KAPI 1/3",
+   "code": "092319",
+   "reveal": 219.569,
+   "from": 213.729
+  },
+  {
+   "l1": "RED APPLE BAHÇESİ",
+   "l2": "KLASİK KAMYONET",
+   "pill": "PORT GELLHORN KUZEYİ",
+   "badge": "KAPI 2/3",
+   "code": "360782",
+   "reveal": 231.949,
+   "from": 226.049
+  },
+  {
+   "l1": "EVERGREEN KULÜBESİ",
+   "l2": "EN BÜYÜK ÖDÜL",
+   "pill": "TALLALOKO GÖLÜ",
+   "badge": "KAPI 3/3",
+   "code": "7304",
+   "reveal": 264.309,
+   "from": 239.569
+  },
+  {
+   "l1": "EVERGREEN KULÜBESİ",
+   "l2": "2 FOTOĞRAF ŞART",
+   "pill": "ÖNCE 2. BÖLÜMÜ BİTİR",
+   "badge": "KAPI 3/3",
+   "code": "7304",
+   "reveal": 264.309,
+   "red": true,
+   "from": 247.689
+  },
+  {
+   "l1": "EVERGREEN KULÜBESİ",
+   "l2": "60.000$+ MÜCEVHER",
+   "pill": "DEĞER HİKÂYEYE GÖRE DEĞİŞİR",
+   "badge": "KAPI 3/3",
+   "code": "7304",
+   "reveal": 264.309,
+   "from": 265.709
+  }
+ ],
+ "table": {
+  "from": 206.75,
+  "until": 212.119,
+  "l1": "16 KASA ŞİFRESİ",
+  "l2": "DURDUR, EKRAN GÖRÜNTÜSÜ AL",
+  "items": [
+   [
+    1,
+    "KINGPIN BOWLING",
+    "0300"
+   ],
+   [
+    2,
+    "BROOKS BOATWORKS",
+    "6823"
+   ],
+   [
+    3,
+    "LA CASCARA MOTEL",
+    "6969"
+   ],
+   [
+    4,
+    "NOVA AUTO",
+    "7777"
+   ],
+   [
+    5,
+    "SUNRISE RV PARK",
+    "6769"
+   ],
+   [
+    6,
+    "WATSON BAY EVİ",
+    "1819"
+   ],
+   [
+    7,
+    "PALMER BALIK DEPOSU",
+    "1886"
+   ],
+   [
+    8,
+    "THIRSTY WOLF",
+    "1982"
+   ],
+   [
+    9,
+    "FARM FIX",
+    "2121"
+   ],
+   [
+    10,
+    "JANJAK'IN GARAJI",
+    "4444"
+   ],
+   [
+    11,
+    "KAÇAK AYAKKABI, DAİRE 12",
+    "4124"
+   ],
+   [
+    12,
+    "CASA GUARDIA",
+    "1965"
+   ],
+   [
+    13,
+    "SABER SHIPPING YARD",
+    "8046"
+   ],
+   [
+    14,
+    "SABER SHIPPING FACILITY",
+    "1122"
+   ],
+   [
+    15,
+    "LEONIDA CARRIER",
+    "9256"
+   ],
+   [
+    16,
+    "CHATFIELD DEPOSU",
+    "5800"
+   ]
+  ]
+ },
+ "sfx": [
+  {
+   "t": 39.95,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 49.230000000000004,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 62.83,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 71.536,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 85.594,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 93.354,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 99.83399999999999,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 111.83399999999999,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 124.314,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 133.57399999999998,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 148.894,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 154.679,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 161.839,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 173.41899999999998,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 183.039,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 189.119,
+   "type": "ding",
+   "g": 0.16
+  },
+  {
+   "t": 206.75,
+   "type": "boom",
+   "g": 0.25
+  },
+  {
+   "t": 219.569,
+   "type": "kaching",
+   "g": 0.18
+  },
+  {
+   "t": 231.949,
+   "type": "kaching",
+   "g": 0.18
+  },
+  {
+   "t": 264.309,
+   "type": "kaching",
+   "g": 0.18
+  }
+ ]
+}

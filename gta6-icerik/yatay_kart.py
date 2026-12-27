@@ -1,5 +1,7 @@
 # YATAY (16:9) kart şablonu — sablon_kart.py'den türetildi (20 Ara).
 #  Tam ekran video, üst-sol başlık + hap, karaoke altyazı alt orta, logo ALT ORTA, opsiyonel bölüm kartı
+#  heads: "code": "6823", "reveal": <ham zaman> -> sağ üstte şifre kutuları (reveal'e kadar "?")
+#  "table": {"from","until","l1","l2","items":[[no,ad,kod],...]} -> tam ekran tablo.  JOBS=3 -> paralel render
 #  spec'e ek: "card": {"until": t, "l1": "...", "l2": "..."} , "lufs": -16
 # Kart şablonu v2 (20 Ara kullanıcı kararı, referans: McQueen videosu):
 #  - Üst sol: Anton başlık, 1. satır beyaz, 2. satır turuncu-sarı; altında turuncu çerçeveli koyu hap (pill).
@@ -56,6 +58,36 @@ def draw_head(d, h, k):
         d.rounded_rectangle([W - bw - 120, 40, W - 56, 150], 24, fill=ORANGE)
         d.text((W - bw - 88, 46), h["badge"], font=fb, fill=(20, 10, 20))
 
+def draw_code(d, h, t, T):
+    """Sağ üstte şifre kutuları; reveal anına kadar soru işareti."""
+    code = h["code"]; n = len(code); tr = T(h["reveal"]); on = t >= tr
+    k = min(1, max(0, (t - tr) / 0.15)) if on else 1
+    tw, th, gap = (104, 136, 12) if n <= 4 else (84, 112, 8)
+    y = 176; xr = W - 56; x0 = xr - (n * tw + (n - 1) * gap)
+    f = A(int((100 if n <= 4 else 82) * ((1.25 - 0.25 * k) if on else 1)))
+    d.rounded_rectangle([x0 - 18, y - 6, xr + 18, y + th + 74], 26, fill=(20, 10, 24), outline=ORANGE if on else (120, 110, 130), width=5)
+    fl = e.font(e.FONT_BLACK, 34); lb = "ŞİFRE"; lw = d.textbbox((0, 0), lb, font=fl)[2]
+    d.text(((x0 + xr - lw) // 2, y + 4), lb, font=fl, fill=WHITE)
+    for i, c in enumerate(code):
+        x = x0 + i * (tw + gap); yy = y + 54
+        d.rounded_rectangle([x, yy, x + tw, yy + th], 16, fill=ORANGE if on else (70, 60, 80))
+        d.text((x + tw / 2, yy + th / 2), c if on else "?", font=f, fill=(20, 10, 20) if on else (200, 195, 210), anchor="mm")
+
+def draw_table(fr, tb):
+    fr = Image.blend(fr.filter(ImageFilter.GaussianBlur(14)), Image.new("RGB", (W, H), (22, 10, 30)), 0.78); d = ImageDraw.Draw(fr)
+    f1, f2 = A(86), e.font(e.FONT_BLACK, 34)
+    d.text((W / 2, 74), tb["l1"], font=f1, fill=ORANGE, anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+    d.text((W / 2, 146), tb["l2"], font=f2, fill=WHITE, anchor="mm")
+    it = tb["items"]; rows = (len(it) + 1) // 2; rh = 90; fn, fc = e.font(e.FONT_BLACK, 38), A(58)
+    for i, (no, ad, kod) in enumerate(it):
+        x = 90 + (i // rows) * 890; y = 190 + (i % rows) * (rh + 6)
+        d.rounded_rectangle([x, y, x + 850, y + rh], 18, fill=(48, 26, 60))
+        d.text((x + 46, y + rh / 2), str(no), font=fn, fill=ORANGE, anchor="mm")
+        fa = fit_font(d, ad, lambda z: e.font(e.FONT_BLACK, z), 38, 540)
+        d.text((x + 88, y + rh / 2), ad, font=fa, fill=WHITE, anchor="lm")
+        d.text((x + 822, y + rh / 2), kod, font=fc, fill=YEL, anchor="rm")
+    return fr
+
 def main(spec_path):
     sp = json.load(open(spec_path))
     tempo = sp.get("tempo", 1.0)
@@ -66,7 +98,7 @@ def main(spec_path):
     O = os.path.dirname(os.path.abspath(sp["out"])); os.makedirs(O, exist_ok=True)
     # sesi tempo ile hazırla
     vo = os.path.join(O, "_vo.wav")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", sp["voice"], "-af", f"atempo={tempo}", "-ar", "44100", vo], check=True)
+    if not os.environ.get("PART"): subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", sp["voice"], "-af", f"atempo={tempo}", "-ar", "44100", vo], check=True)
     # altyazı parçaları: en fazla 3 kelime, cümle sonunda kır
     chunks, cur = [], []
     for w in words:
@@ -81,12 +113,27 @@ def main(spec_path):
     grad2 = Image.new("L", (1, H)); [grad2.putpixel((0, y), int(190 * max(0, (y - 760) / 320))) for y in range(H)]
     shade2 = Image.new("RGBA", (W, H), (10, 4, 16, 255)); shade2.putalpha(grad2.resize((W, H)))
     card = sp.get("card")
-    ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", os.path.join(O, "_v.mp4")], stdin=subprocess.PIPE)
+    # paralel render: JOBS=n ana süreç n parça başlatır, PART=k/n yalnız kendi planlarını çizer
+    jobs = int(os.environ.get("JOBS", "1")); part = os.environ.get("PART"); NS = len(sp["shots"]); lo, hi_ = 0, NS; vout = "_v.mp4"
+    if part:
+        pk, pn = map(int, part.split("/")); ends = [T(s["end"]) for s in sp["shots"]]
+        cutp = [0] + [next(i + 1 for i, x in enumerate(ends) if x >= ends[-1] * j / pn) for j in range(1, pn)] + [NS]
+        lo, hi_ = cutp[pk], cutp[pk + 1]; vout = f"_v{pk}.mp4"
+    elif jobs > 1:
+        ps = [subprocess.Popen([sys.executable, os.path.abspath(__file__), spec_path], env={**os.environ, "PART": f"{k}/{jobs}"}) for k in range(jobs) if str(k) in os.environ.get("ONLY", "0123456789")]  # ONLY=2 -> yalnız o parça yenilenir
+        assert not any([p.wait() for p in ps]), "parça render hatası"
+        open(os.path.join(O, "_l.txt"), "w").write("".join(f"file '_v{k}.mp4'\n" for k in range(jobs)))
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(O, "_l.txt"), "-c", "copy", os.path.join(O, "_v.mp4")], check=True)
+        lo = hi_ = NS; vout = "_bos.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-loglevel", "error" if hi_ > lo else "quiet", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-threads", "2" if part else "0", os.path.join(O, vout)], stdin=subprocess.PIPE)
     t0 = 0.0; cuts = []
     heads = sorted(sp["heads"], key=lambda h: h["from"])
     for si, sh in enumerate(sp["shots"]):
         t1 = T(sh["end"]); n = int(round(t1 * FPS)) - int(round(t0 * FPS))
+        if not lo <= si < hi_:
+            if si > 0: cuts.append(t0)
+            t0 = t1; continue
         src = sp["src"][sh["s"]]
         crop = sh.get("crop")
         vf = f"fps={FPS},"
@@ -111,9 +158,13 @@ def main(spec_path):
                 fr = fr.convert("RGBA"); fr.alpha_composite(logo, (LX, LY)); ff.stdin.write(fr.convert("RGB").tobytes()); continue
             if si > 0 and i < 3:
                 fr = Image.blend(fr, Image.new("RGB", (W, H), WHITE), 0.45 * (1 - i / 3)); d = ImageDraw.Draw(fr)
+            tb = sp.get("table")
+            if tb and T(tb["from"]) <= t < T(tb["until"]):
+                fr = draw_table(fr, tb).convert("RGBA"); fr.alpha_composite(logo, (LX, H - logo.height - 6)); ff.stdin.write(fr.convert("RGB").tobytes()); continue
             # başlık
             hi = max([j for j, h in enumerate(heads) if T(h["from"]) <= t + 1e-6] or [0]); h = heads[hi]
             draw_head(d, h, min(1, (t - T(h["from"])) / 0.15) if hi > 0 or t > 0.15 else min(1, t / 0.15))
+            if h.get("code"): draw_code(d, h, t, T)
             # ilerleme çubuğu
             d.rectangle([0, 0, int(W * t / total), 7], fill=ORANGE)
             # altyazı
@@ -138,6 +189,7 @@ def main(spec_path):
         t0 = t1
     # kuyruk
     ff.stdin.close(); ff.wait()
+    if part: return
     # SFX
     SR = 44100; buf = np.zeros(int((total + 1) * SR))
     def add(t, x, g):
