@@ -1,0 +1,538 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/polis_tuzak/Polis_Tuzak_Nil.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/polis_tuzak/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "b": "/tmp/claude-0/s/794347308147/scratchpad/polis/src/b.mp4",
+  "g": "/tmp/claude-0/s/794347308147/scratchpad/polis/src/g.mp4",
+  "h": "/tmp/claude-0/s/794347308147/scratchpad/polis/src/h.mp4",
+  "k": "/tmp/claude-0/s/794347308147/scratchpad/polis/src/k.mp4",
+  "o": "/tmp/claude-0/s/794347308147/scratchpad/polis/src/o.mp4",
+  "p": "/tmp/claude-0/s/794347308147/scratchpad/polis/src/p.mp4",
+  "q": "/tmp/claude-0/s/794347308147/scratchpad/polis/src/q.mp4",
+  "z": "/tmp/claude-0/s/794347308147/scratchpad/polis/src/z.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/polis/out/GTA6_Polis_Tuzak.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "z",
+   "t": 225.0,
+   "crop": [
+    160,
+    0,
+    900
+   ],
+   "end": 1.9
+  },
+  {
+   "s": "z",
+   "t": 228.0,
+   "crop": [
+    290,
+    80,
+    760
+   ],
+   "end": 2.9,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "z",
+   "t": 229.15,
+   "crop": [
+    230,
+    90,
+    740
+   ],
+   "end": 3.95,
+   "eq": "eq=gamma=1.2:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "z",
+   "t": 264.4,
+   "crop": [
+    230,
+    80,
+    760
+   ],
+   "end": 5.75,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "o",
+   "t": 5.6,
+   "crop": [
+    400,
+    60,
+    780
+   ],
+   "end": 6.6
+  },
+  {
+   "s": "g",
+   "t": 0.5,
+   "crop": [
+    300,
+    60,
+    1300
+   ],
+   "end": 7.4
+  },
+  {
+   "s": "p",
+   "t": 0.5,
+   "crop": [
+    300,
+    60,
+    1300
+   ],
+   "end": 8.45
+  },
+  {
+   "s": "z",
+   "t": 218.1,
+   "crop": [
+    200,
+    0,
+    920
+   ],
+   "end": 10.4
+  },
+  {
+   "s": "k",
+   "t": 27.3,
+   "crop": [
+    780,
+    0,
+    1080
+   ],
+   "end": 12.45,
+   "eq": "eq=gamma=1.15:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "z",
+   "t": 221.45,
+   "crop": [
+    240,
+    0,
+    860
+   ],
+   "end": 14.1,
+   "eq": "eq=gamma=1.2:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "z",
+   "t": 262.0,
+   "crop": [
+    270,
+    80,
+    740
+   ],
+   "end": 16.2,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "o",
+   "t": 15.0,
+   "crop": [
+    200,
+    60,
+    880
+   ],
+   "end": 17.9
+  },
+  {
+   "s": "o",
+   "t": 34.6,
+   "crop": [
+    250,
+    40,
+    900
+   ],
+   "end": 19.65
+  },
+  {
+   "s": "o",
+   "t": 228.6,
+   "crop": [
+    240,
+    0,
+    930
+   ],
+   "end": 21.1,
+   "eq": "eq=gamma=1.15:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "o",
+   "t": 432.6,
+   "crop": [
+    400,
+    130,
+    560
+   ],
+   "end": 23.5,
+   "eq": "eq=contrast=1.82:brightness=0.409:gamma=1.15:saturation=1.25"
+  },
+  {
+   "s": "o",
+   "t": 384.6,
+   "crop": [
+    260,
+    20,
+    900
+   ],
+   "end": 25.45,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "g",
+   "t": 8.3,
+   "crop": [
+    250,
+    120,
+    1150
+   ],
+   "end": 26.9
+  },
+  {
+   "s": "g",
+   "t": 31.0,
+   "crop": [
+    400,
+    60,
+    1300
+   ],
+   "end": 28.4
+  },
+  {
+   "s": "g",
+   "t": 47.5,
+   "crop": [
+    300,
+    60,
+    1300
+   ],
+   "end": 30.2
+  },
+  {
+   "s": "k",
+   "t": 103.0,
+   "crop": [
+    600,
+    100,
+    1200
+   ],
+   "end": 31.95
+  },
+  {
+   "s": "q",
+   "t": 68.1,
+   "crop": [
+    200,
+    0,
+    920
+   ],
+   "end": 33.9
+  },
+  {
+   "s": "g",
+   "t": 222.0,
+   "crop": [
+    300,
+    40,
+    1200
+   ],
+   "end": 35.0,
+   "eq": "eq=gamma=1.1:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "g",
+   "t": 10.3,
+   "crop": [
+    930,
+    290,
+    760
+   ],
+   "end": 36.6
+  },
+  {
+   "s": "p",
+   "t": 33.0,
+   "crop": [
+    300,
+    60,
+    1300
+   ],
+   "end": 38.1
+  },
+  {
+   "s": "p",
+   "t": 6.25,
+   "crop": [
+    700,
+    180,
+    1000
+   ],
+   "end": 39.4
+  },
+  {
+   "s": "p",
+   "t": 49.0,
+   "crop": [
+    300,
+    60,
+    1300
+   ],
+   "end": 40.65
+  },
+  {
+   "s": "p",
+   "t": 259.5,
+   "crop": [
+    300,
+    60,
+    1300
+   ],
+   "end": 42.2
+  },
+  {
+   "s": "h",
+   "t": 797.4,
+   "crop": [
+    0,
+    0,
+    470
+   ],
+   "end": 44.45
+  },
+  {
+   "s": "h",
+   "t": 780.0,
+   "crop": [
+    150,
+    35,
+    420
+   ],
+   "end": 45.6
+  },
+  {
+   "s": "h",
+   "t": 900.0,
+   "crop": [
+    140,
+    20,
+    440
+   ],
+   "end": 47.0,
+   "eq": "eq=gamma=1.2:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "z",
+   "t": 462.9,
+   "crop": [
+    410,
+    40,
+    720
+   ],
+   "end": 48.95
+  },
+  {
+   "s": "p",
+   "t": 177.6,
+   "crop": [
+    500,
+    0,
+    900
+   ],
+   "end": 50.4,
+   "eq": "eq=contrast=2.00:brightness=0.500:gamma=1.15:saturation=1.25"
+  },
+  {
+   "s": "p",
+   "t": 7.95,
+   "crop": [
+    900,
+    250,
+    780
+   ],
+   "end": 51.5
+  },
+  {
+   "s": "p",
+   "t": 181.4,
+   "crop": [
+    450,
+    0,
+    1130
+   ],
+   "end": 53.4,
+   "eq": "eq=contrast=1.67:brightness=0.333:gamma=1.15:saturation=1.25"
+  },
+  {
+   "s": "p",
+   "t": 185.6,
+   "crop": [
+    450,
+    0,
+    1130
+   ],
+   "end": 55.4,
+   "eq": "eq=contrast=1.67:brightness=0.333:gamma=1.15:saturation=1.25"
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "TEK KURŞUN",
+   "l2": "SIKMA!",
+   "pill": "GTA 6 · İŞİ POLİSE YAPTIR",
+   "red": true
+  },
+  {
+   "from": 5.8,
+   "l1": "3 MEKANDAN",
+   "l2": "BİRİ TUZAK",
+   "pill": "SONUNCUYA DİKKAT",
+   "red": true
+  },
+  {
+   "from": 8.5,
+   "l1": "YÖNTEM · 1. ADIM",
+   "l2": "EL BOMBASI AT",
+   "pill": "KİMSEYİ VURMA"
+  },
+  {
+   "from": 12.35,
+   "l1": "YÖNTEM · 2. ADIM",
+   "l2": "ÇALILARA SAKLAN",
+   "pill": "HEMEN UZAKLAŞ"
+  },
+  {
+   "from": 14.15,
+   "l1": "YÖNTEM · 3. ADIM",
+   "l2": "POLİSİ BEKLE",
+   "pill": "ÇETEYİ ONLAR DAĞITSIN"
+  },
+  {
+   "from": 16.25,
+   "l1": "1/3 · AMBROSIA",
+   "l2": "THIRSTY WOLF",
+   "pill": "MOTORCU BARI"
+  },
+  {
+   "from": 21.15,
+   "l1": "1/3 · KASA ŞİFRESİ",
+   "l2": "1982",
+   "pill": "THIRSTY WOLF"
+  },
+  {
+   "from": 23.55,
+   "l1": "1/3 · UNUTMA",
+   "l2": "ÖZEL TABANCA",
+   "pill": "KASANIN YANINDA"
+  },
+  {
+   "from": 25.5,
+   "l1": "2/3 · LITTLE CUBA",
+   "l2": "CASA GUARDIA",
+   "pill": "HARİTADAN BUL"
+  },
+  {
+   "from": 28.45,
+   "l1": "2/3 · ANONS YOKSA",
+   "l2": "POLİS GELMEZ",
+   "pill": "TELSİZİ DİNLE",
+   "red": true
+  },
+  {
+   "from": 32.0,
+   "l1": "2/3 · ÇÖZÜM",
+   "l2": "BİR BOMBA DAHA",
+   "pill": "BAŞKA YERDEN AT"
+  },
+  {
+   "from": 33.95,
+   "l1": "2/3 · KASA ŞİFRESİ",
+   "l2": "1965",
+   "pill": "CASA GUARDIA"
+  },
+  {
+   "from": 36.65,
+   "l1": "3/3 · TUZAK",
+   "l2": "PALMER DEPOSU",
+   "pill": "BOBCAT KEY",
+   "red": true
+  },
+  {
+   "from": 40.7,
+   "l1": "3/3 · TUZAK",
+   "l2": "SAHİLE KAÇIYORLAR",
+   "pill": "ALAN ÇOK BÜYÜK",
+   "red": true
+  },
+  {
+   "from": 44.5,
+   "l1": "3/3 · TUZAK",
+   "l2": "POLİS GİTMİYOR",
+   "pill": "ARAMA SÜRÜYOR",
+   "red": true
+  },
+  {
+   "from": 45.65,
+   "l1": "3/3 · SAKIN",
+   "l2": "KASAYI PATLATMA!",
+   "pill": "HEPSİ ÜSTÜNE GELİR",
+   "red": true
+  },
+  {
+   "from": 49.0,
+   "l1": "3/3 · KASA ŞİFRESİ",
+   "l2": "1886",
+   "pill": "PALMER DEPOSU"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.85,
+   "type": "boom",
+   "g": 0.28
+  },
+  {
+   "t": 7.4,
+   "type": "boom",
+   "g": 0.18
+  },
+  {
+   "t": 11.4,
+   "type": "boom",
+   "g": 0.22
+  },
+  {
+   "t": 22.2,
+   "type": "ding",
+   "g": 0.25
+  },
+  {
+   "t": 35.05,
+   "type": "ding",
+   "g": 0.25
+  },
+  {
+   "t": 36.65,
+   "type": "boom",
+   "g": 0.22
+  },
+  {
+   "t": 45.7,
+   "type": "beep",
+   "g": 0.18
+  },
+  {
+   "t": 50.5,
+   "type": "ding",
+   "g": 0.28
+  }
+ ]
+}

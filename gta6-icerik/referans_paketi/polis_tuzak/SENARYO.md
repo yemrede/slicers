@@ -1,6 +1,6 @@
 # 28 Ara · Polise Soydur: 3 Mekan, Biri Tuzak (Nil, 55 sn, TikTok öncelikli)
 
-Durum: METİN ONAYLANDI (27 Ara), Nil ile SESLENDİRİLDİ (54,7 sn, Polis_Tuzak_Nil.mp3). Video yok. Hedef: 28 Ara TT 13:00, IG/YT 21:00 (saat onayı yok).
+Durum: METİN ONAYLANDI (27 Ara), Nil ile SESLENDİRİLDİ (54,7 sn, Polis_Tuzak_Nil.mp3). VİDEO + KAPAK HAZIR (27 Ara, 55,9 sn). Paylaşım zamanı onaylanmadı. Hedef: 28 Ara TT 13:00, IG/YT 21:00 (saat onayı yok).
 Fikir: TikTok'un önerdiği "polisleri stratejik kullanma" trendi (72 gönderi, 372 bin izlenme, 25 Ara). Farkımız: yöntemin ters teptiği yer + üç kasa şifresi.
 
 **Teknikler:** ilk cümlede kazanç ("tek kurşun sıkma"), açık döngü (hangisi tuzak?), sayaç 1/3–3/3, her maddede somut ödül (şifre), en güçlü madde ve çözüm sonda, kapanış cümlesi yok.
@@ -32,3 +32,7 @@ Etiketler: #gta6 #shorts #gta6türkiye #gtavi #gta6gameplay #gaming #oyun #keşf
 **Kaynaklar:** Yöntem ve üç deneme: Holy13 (YT 08Z5-4aTZeQ, tam döküm okundu; 1965 kasada girilirken görüldü), GAMINGbible, GameBrief, MMOexp · 1982: Magic Game World, gta6.house, Outputlag, VGC · 1965: op.gg, VICE, Space4Games, Outputlag · 1886: Magic Game World, games.gg, GTA6Heists, Outputlag (bir kaynak 1887 diyor).
 **Dikkat:** Palmer'da polisin gitmemesi tek kayıtlı denemeden; sonuç her oyunda aynı olmayabilir. Kazanç tutarları kaynaklarda çelişkili, söylenmedi. Emerald Springs benzinliği yerine Palmer seçildi: kayıtlı görüntüsü ve net çözümü var.
 **Görüntü:** Holy13 kaydı 640x360 ve sahnelerin çoğu karanlık/çalı içi; daha net kaynak da bulunacak (fDekj_8uOO0, RQT4IeTH3wg içe aktarıldı).
+
+## Görüntü kaynakları (YouTube)
+aKCF_06Gexk, pVqpBjkidcw, FsJA36k9Wd0, 1OWpU_U4ZwY, RQT4IeTH3wg, QtIDJqvEkMw, 08Z5-4aTZeQ.
+Yöntem sahneleri (patlama, polis araçları, garaja giren polis) başka çete mekanlarından temsili görüntü; mekan, harita ve kasa sahneleri ilgili mekanın kendisi.
