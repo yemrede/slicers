@@ -1,5 +1,6 @@
 // Hikâye filmlerinin başına ~3 sn'lik vurucu açılış koyar, gereksiz yerleri keser, kapanışı kısaltır.
 // Kullanım: NODE_PATH=$(npm root -g) node acilis.js <pati|pitir|ada> <kare_klasörü> <film.mp4> <çıktı.mp4 | önizleme_klasörü> [önizle]
+// Pati, Pıtır ve Ada'nın açılışsız asılları 2726f13 kaydında (videolar/2026-12-26-pati, 2026-12-27-pitir, 2026-12-25-ada). Açılışlı dosyaya yeniden uygulama.
 // cek: [ilk kare, süre sn, hız]; ses: anlatim-acilis.mp3 aralığı; muzik: filmin anlatımsız yerleri; at: filmden çıkarılan aralık; bit: filmin yeni sonu
 const F = {
   pati: { cek: [[848, 1.875, 1], [1046, 1.5, 1]], yaz: [[0, 1.875, ['Bu köpek', '*yürüyemiyordu.']], [1.875, 9, ['Şimdi', '*ona bakın!']]], ses: [.08, 3.2], muzik: [[35.7, 39.4]], at: [16.12, 18.92], bit: 51.6 },

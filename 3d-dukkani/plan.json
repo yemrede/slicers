@@ -251,7 +251,8 @@
         "ipucu": "Oran: dekor %10–15, fonksiyonel parça %20–40. Dayanım için dolgudan önce duvar sayısını artır."
       },
       "aciklama": "Hangi dolgu desenini seçmelisin? 🧩\n\n⚡ Grid / Rectilinear: hızlı, günlük baskılar için\n🌀 Gyroid: her yöne sağlam\n🧊 Cubic: az malzemeyle dengeli dayanım\n⚡ Lightning: en hızlı, sadece dekor için\n\nOran: dekor %10–15, fonksiyonel parça %20–40.\nDayanım lazımsa önce duvar sayısını artır, sonra dolguyu.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen hangisini kullanıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #gyroid #infill",
-      "kapak_ms": 13950
+      "kapak_ms": 1500,
+      "sesli": true
     },
     {
       "tarih": "2026-12-28",
@@ -336,7 +337,8 @@
         "not": "İpucu: Kalan ince ipleri saç kurutma makinesiyle birkaç saniye ısıtıp temizleyebilirsin."
       },
       "aciklama": "Parçaların arasında örümcek ağı gibi iplikler mi var? 🕸️ Buna stringing deniyor.\n\n4 adımda çöz:\n1️⃣ Geri çekme: direct drive 0,5–1 mm, bowden 4–6 mm\n2️⃣ Geri çekme hızı 35–45 mm/s\n3️⃣ Nozul sıcaklığını 5–10°C düşür\n4️⃣ Filamenti kurut (PLA 45–50°C, 4–6 saat)\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende en çok ip çeken filament hangisi? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #stringing #filament",
-      "kapak_ms": 12550
+      "kapak_ms": 1500,
+      "sesli": true
     },
     {
       "tarih": "2026-12-30",
@@ -373,7 +375,8 @@
         "ipucu": "Kural: Katman yüksekliği nozul çapının %75'ini geçmesin (0,4 mm nozulda en fazla 0,3 mm)."
       },
       "aciklama": "Hangi nozul çapını kullanmalısın? 🔩\n\n🔹 0,2 mm: ince detay, minyatür, çok yavaş\n🔹 0,4 mm: standart, hız ve detay dengesi\n🔹 0,6 mm: hızlı ve daha sağlam parçalar\n🔹 0,8 mm: büyük parçalar ve vazo modu\n\nKural: katman yüksekliği nozul çapının %75'ini geçmesin.\n\n📌 Kaydet, nozul alırken lazım olacak.\nSenin yazıcında hangisi takılı? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #nozul #nozzle",
-      "kapak_ms": 13950
+      "kapak_ms": 1500,
+      "sesli": true
     },
     {
       "tarih": "2026-12-31",
@@ -446,7 +449,8 @@
         ]
       },
       "aciklama": "İyi yıllar! 🎉 Yılbaşında 3D yazıcı mı hediye geldi?\n\nİlk haftanın 5 altın kuralı:\n1️⃣ PLA ile başla\n2️⃣ Tablayı temiz tut (IPA)\n3️⃣ Filamenti kuru sakla\n4️⃣ İlk katmanı izle\n5️⃣ Önce hazır profillerle bas\n\n📌 Kaydet, yazıcısı yeni gelen birine gönder.\nİlk baskın ne olacak? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #yenibaşlayanlar #bambulab",
-      "kapak_ms": 13450
+      "kapak_ms": 1500,
+      "sesli": true
     },
     {
       "tarih": "2027-01-02",
@@ -488,7 +492,8 @@
         "not": "Bambu Studio / OrcaSlicer: Diğer → Brim tipi &nbsp;·&nbsp; Cura: Yapı levhası yapışması → Brim"
       },
       "aciklama": "Baskının köşeleri tabladan kalkıyor mu? 📐 Buna warping deniyor.\n\n5 çözüm:\n1️⃣ 5–8 mm brim ekle\n2️⃣ Tabla sıcaklığını sabit tut\n3️⃣ Cereyandan koru\n4️⃣ İnce bir kat glue stick\n5️⃣ İlk katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen en çok hangi filamentte yaşıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #warping #filament",
-      "kapak_ms": 14650
+      "kapak_ms": 1500,
+      "sesli": true
     },
     {
       "tarih": "2027-01-03",
@@ -558,7 +563,8 @@
         "ipucu": "Kural: Fiyat = maliyet × 2,5–3. Altına inersen tasarım ve emek bedava gider."
       },
       "aciklama": "3D baskını kaça satmalısın? 💸\n\n3 yöntem:\n⚖️ Gram başı: basit ama hafif ve uzun baskılarda zarar ettirir\n⏱️ Saat başı: adil ama müşteriye anlatması zor\n📦 Adet başı: maliyet + emek + kâr, seri üretimde en kârlısı\n\nKısa kural: Fiyat = maliyet × 2,5–3\n\n📌 Kaydet, ilk siparişinde lazım olacak.\nSen hangi yöntemi kullanıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #3dbaskısatış #küçükişletme",
-      "kapak_ms": 11850
+      "kapak_ms": 1500,
+      "sesli": true
     },
     {
       "tarih": "2027-01-05",

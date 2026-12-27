@@ -5,6 +5,7 @@
 - `plan.json`: Gönderi planı. Her gün tek gönderi: `tur` ya `gorsel` ya `reels`. Her gönderinin tarihi, kart içeriği, Instagram açıklaması, `onay`, `paylasildi` ve (Reels için) `kapak_ms` bilgisi.
 - `uret.js`: `gorsel` gönderileri üretir: `node 3d-dukkani/uret.js [YYYY-AA-GG]` → `gonderiler/<tarih>.jpg` (1080×1350, 4:5).
 - `video.js`: `reels` gönderileri infografik video olarak üretir: `node 3d-dukkani/video.js [YYYY-AA-GG]` → `videolar/<tarih>.mp4` (1080×1920, 30 fps, müzikli). Kapak karesini `kapak_ms` olarak plan.json'a yazar.
+- `bilgi.js` + `bilgi_ses.py`: Sesli, tam ekran bilgi Reels'i (19-21 sn, ilk karede dev soru): `node 3d-dukkani/bilgi.js <tarih> 3d-dukkani/videolar/<tarih>.mp4`. Metin ve kelime zamanları betikteki `V` içinde, anlatım `marka/anlatim-<tarih>.mp3`. Bu kayıtlar plan.json'da `sesli: true` taşır; `video.js` onları atlar, üstlerine yazma.
 - `muzik.py`: Markanın özgün arka plan müziğini sentezler → `marka/muzik.wav`.
 - `marka/`: Logo, gönderi logosu, Outfit fontu (OFL lisanslı) ve müzik.
 - `gonderiler/`, `videolar/`: Paylaşılacak dosyalar. Repo herkese açık olduğu için Instagram dosyayı buradan çeker.
@@ -38,7 +39,7 @@ Zamanlanmış görev her gün 13:56 ve 15:56'da çalışır: hafta içi yalnızc
    `curl -sI` ile 200 döndüğünü doğrula. Dönmüyorsa paylaşma, raporla.
 5. Paylaş (hesap `17841471210828710`, @3dukkanimiz):
    - `gorsel`: Windsor `instagram_create_image_post` → `image_url`, `caption` = `aciklama`, `alt_text` = `konu`.
-   - `reels`: Windsor `instagram_create_video_post` → `video_url`, `caption` = `aciklama`, `thumb_offset` = `kapak_ms`, `share_to_feed` = true.
+   - `reels`: Windsor `instagram_create_video_post` → `video_url`, `caption` = `aciklama`, `thumb_offset` = `kapak_ms`, `share_to_feed` = true. Kayıtta `sesli: true` varsa `is_ai_generated` = true da ver (anlatım yapay zekâ sesi).
 6. Başarılıysa `paylasildi: true` ve dönen medya kimliğini `medya_id` olarak yaz, commit et ve dala push et.
    Başarısızsa tekrar deneme; hatayı raporla.
 
