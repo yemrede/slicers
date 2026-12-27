@@ -1,6 +1,6 @@
 # GTA 6: 16 Çete Kasasının Şifresi + 3 Gizli Kapı (YATAY 16:9, ~5 dk)
 
-Durum: METİN ONAYLANDI (27 Ara), Nil ile SESLENDİRİLDİ (Kasa_Sifreleri_Nil.mp3, 3 parça birleştirildi, words.json = kelime zamanları). VİDEO ve KAPAK HAZIR (27 Ara): GTA6_Kasa_Sifreleri_Yatay.mp4 (4:32), kapak_yatay.jpg, youtube_metni.md. PAYLAŞILMADI. Seste "Ar Vi Park" ve "Burg" yazıldı, ekranda "RV Park" ve "BURG".
+Durum: METİN ONAYLANDI (27 Ara), Nil ile SESLENDİRİLDİ (Kasa_Sifreleri_Nil.mp3, 3 parça birleştirildi, words.json = kelime zamanları). VİDEO ve KAPAK HAZIR (27 Ara): GTA6_Kasa_Sifreleri_Yatay.mp4 (4:32), kapak_yatay.jpg, youtube_metni.md. YOUTUBE YAYINDA (27 Ara 20.23): https://www.youtube.com/watch?v=Yth8p-toe5s Seste "Ar Vi Park" ve "Burg" yazıldı, ekranda "RV Park" ve "BURG".
 
 **Teknikler:** somut ödülle açılış, 60.000 dolarlık kasa için açık döngü, 1/16–16/16 sayacı, bölge bölge YouTube bölümleri, her maddede harita + tuş takımı + kasanın açılışı, şifre ekranda büyük ve en az 3 sn, en güçlü ödül sonda, kapanış cümlesi yok.
 
