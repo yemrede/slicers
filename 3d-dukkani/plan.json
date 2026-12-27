@@ -257,6 +257,18 @@
       "not": "Pıtır filmiyle saat değiştirdi: 27 Aralık 20:00'de ayrı zamanlanmış görev paylaşır (Pıtır 14:00'te)."
     },
     {
+      "tarih": "2026-12-27",
+      "tur": "reels",
+      "konu": "Pıtır'ın Yaması filmi (3B, kadın anlatımlı)",
+      "onay": true,
+      "paylasildi": true,
+      "ozel": true,
+      "aciklama": "Fotoğraftan 3D baskı yapılır mı? Yapılır. Bazen de kaybolan bir arkadaş geri gelir. 🧡\n\nPıtır otobüste unutuldu, geriye tek bir fotoğraf kaldı. Yapay zekâ onu yeniden çizdi ama sırtındaki yamayı bilemedi. Onu annesi hatırladı.\n\nSen de denemek istersen:\n1️⃣ Fotoğraf: tek nesne, sade arka plan, yumuşak ışık.\n2️⃣ Fotoğraftan 3B model üreten bir yapay zekâ aracına yükle.\n3️⃣ Modeli çevirip arkasına bak. Fotoğrafta görünmeyen yeri yapay zekâ tahmin eder.\n4️⃣ Eksik parçayı Claude'a tarif et: ölçüsünü ve ayrıntısını yaz.\n5️⃣ STL'yi dilimle, ince yerleri kontrol et, bas.\n\n💡 Claude'un 3D Builds özelliği şu an ücretli planlarda ve beta. Ücretsiz yol: Claude'dan OpenSCAD kodu iste, ücretsiz OpenSCAD programında açıp STL olarak kaydet.\n\n🔒 Çocuğunun değil, oyuncağın fotoğrafını yükle. Aracın gizlilik ve indirme koşullarına da bak.\n\n📌 Kaydet, bir gün lazım olur.\nSen hangi fotoğrafı elinde tutmak isterdin? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #yapayzeka #oyuncak",
+      "kapak": "gonderiler/kapak/pitirin-yamasi.jpg",
+      "medya_id": "17951863983377856",
+      "dosya": "videolar/2026-12-27-pitir.mp4"
+    },
+    {
       "tarih": "2026-12-28",
       "tur": "gorsel",
       "konu": "Ayar Kartı #08: Eksik ekstrüzyon",
