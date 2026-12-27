@@ -252,7 +252,9 @@
       },
       "aciklama": "Hangi dolgu desenini seçmelisin? 🧩\n\n⚡ Grid / Rectilinear: hızlı, günlük baskılar için\n🌀 Gyroid: her yöne sağlam\n🧊 Cubic: az malzemeyle dengeli dayanım\n⚡ Lightning: en hızlı, sadece dekor için\n\nOran: dekor %10–15, fonksiyonel parça %20–40.\nDayanım lazımsa önce duvar sayısını artır, sonra dolguyu.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen hangisini kullanıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #gyroid #infill",
       "kapak_ms": 1500,
-      "sesli": true
+      "sesli": true,
+      "ozel": true,
+      "not": "Pıtır filmiyle saat değiştirdi: 27 Aralık 20:00'de ayrı zamanlanmış görev paylaşır (Pıtır 14:00'te)."
     },
     {
       "tarih": "2026-12-28",
