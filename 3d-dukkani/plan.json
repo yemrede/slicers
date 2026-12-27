@@ -221,7 +221,7 @@
       "tur": "reels",
       "konu": "Dolgu deseni rehberi",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "kart": {
         "etiket": "Dilimleyici rehberi",
         "baslik": "Hangi <em>dolgu deseni</em>?",
@@ -254,7 +254,7 @@
       "kapak_ms": 1500,
       "sesli": true,
       "ozel": true,
-      "not": "Pıtır filmiyle saat değiştirdi: 27 Aralık 20:00'de ayrı zamanlanmış görev paylaşır (Pıtır 14:00'te)."
+      "medya_id": "18621078637065928"
     },
     {
       "tarih": "2026-12-27",
