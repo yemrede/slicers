@@ -1,6 +1,6 @@
 # Uçakla Çete Silme (Nil, ~45-50 sn, TikTok öncelikli)
 
-Durum: METİN ONAY BEKLİYOR (27 Ara). Ses yok, video yok. Önerilen: 28 Ara TT 13:00, IG/YT 21:00 (saat onayı yok).
+Durum: METİN ONAYLANDI (27 Ara), Nil ile SESLENDİRİLDİ (51,6 sn, Ucak_Cete_Nil.mp3). Video yok. Önerilen: 28 Ara TT 13:00, IG/YT 21:00 (saat onayı yok).
 
 **Teknikler:** ilk cümlede olay, "sonunu kimse söylemiyor" açık döngüsü, deneme sayacı 1/6–6/6, ortada somut ödül (kasa şifresi), en güçlü an sonda, kapanış cümlesi yok.
 
