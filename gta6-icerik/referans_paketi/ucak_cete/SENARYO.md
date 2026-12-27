@@ -1,6 +1,6 @@
 # Uçakla Çete Silme (Nil, ~45-50 sn, TikTok öncelikli)
 
-Durum: METİN ONAYLANDI (27 Ara), Nil ile SESLENDİRİLDİ (51,6 sn, Ucak_Cete_Nil.mp3). Video yok. Önerilen: 28 Ara TT 13:00, IG/YT 21:00 (saat onayı yok).
+Durum: METİN ONAYLANDI (27 Ara), Nil ile SESLENDİRİLDİ (51,6 sn, Ucak_Cete_Nil.mp3). VİDEO + KAPAK HAZIR (27 Ara, 52 sn). Paylaşılmadı. Önerilen: 28 Ara TT 13:00, IG/YT 21:00 (saat onayı yok).
 
 **Teknikler:** ilk cümlede olay, "sonunu kimse söylemiyor" açık döngüsü, deneme sayacı 1/6–6/6, ortada somut ödül (kasa şifresi), en güçlü an sonda, kapanış cümlesi yok.
 
@@ -31,3 +31,4 @@ Etiketler: #gta6 #shorts #gta6türkiye #gtavi #gta6gameplay #gaming #oyun #keşf
 **Kaynaklar:** Nimbzo GTA, YT u2MQb3WPno8 (tam döküm okundu, sahneler gözle doğrulandı: 4 yıldız, 8-0-4-6 tuşlaması, kasadan 2.810 + 6.819 = 9.629$, arabanın parçalanması). "Polis gelmiyor" iddiası: GTAVICentre (X, 19 Ara), Game Rant. Şifre 8046 ve konum: gtaboom, space4games, sixstarbase, gtadb.
 **Dikkat:** Tek oyuncunun denemeleri; sonuç her oyunda aynı olmayabilir. Game Rant değerli araçların muhtemelen yok olacağını yazıyor, bu kayıtta araba çalıştı. Viral klipte polisin gelmediği söyleniyor ama uçağın çalındığı anı da "polisi atlattıktan sonra" diye anlatan haber var (kocpc).
 **Görüntü:** ana kayıt 640x360 indi (polis/src/u.mp4), Nimbzoid abone kutuları 20. ve 562. saniyelerde; daha net uçak görüntüsü aranacak.
+**Videoda kullanılan ek kaynaklar:** GameV (KUDVhy5KFIQ: Drift Air uçağı, havalimanı, savaş uçakları), Perfect Score (iCWUkpq8dzE: Saber deposu, harita, kasa, araba), Champs Network (Ui5eAdG6a-I: 1 sn savaş uçağı), HiPE 2 (J3D7FC_7UI4: atlayış). Altı deneme, patlamalar ve kaçış Nimbzo kaydından.

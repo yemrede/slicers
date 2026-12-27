@@ -1,0 +1,565 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/ucak_cete/Ucak_Cete_Nil.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/ucak_cete/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "u": "/tmp/claude-0/s/794347308147/scratchpad/ucak/src/u.mp4",
+  "J": "/tmp/claude-0/s/794347308147/scratchpad/ucak/src/J.mp4",
+  "A": "/tmp/claude-0/s/794347308147/scratchpad/ucak/src/A.mp4",
+  "Y": "/tmp/claude-0/s/794347308147/scratchpad/ucak/src/Y.mp4",
+  "H": "/tmp/claude-0/s/794347308147/scratchpad/ucak/src/H.mp4",
+  "C": "/tmp/claude-0/s/794347308147/scratchpad/ucak/src/C.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/ucak/out/GTA6_Ucak_Cete.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "u",
+   "t": 282.4,
+   "crop": [
+    160,
+    12,
+    440
+   ],
+   "end": 1.9
+  },
+  {
+   "s": "u",
+   "t": 577.6,
+   "crop": [
+    225,
+    12,
+    410
+   ],
+   "end": 3.4
+  },
+  {
+   "s": "J",
+   "t": 14.1,
+   "crop": [
+    250,
+    0,
+    960
+   ],
+   "end": 5.0
+  },
+  {
+   "s": "J",
+   "t": 128.6,
+   "crop": [
+    380,
+    0,
+    900
+   ],
+   "end": 7.4
+  },
+  {
+   "s": "H",
+   "t": 234.2,
+   "crop": [
+    330,
+    0,
+    900
+   ],
+   "end": 9.55
+  },
+  {
+   "s": "J",
+   "t": 8.3,
+   "crop": [
+    300,
+    100,
+    800
+   ],
+   "end": 10.75
+  },
+  {
+   "s": "J",
+   "t": 19.0,
+   "crop": [
+    300,
+    60,
+    860
+   ],
+   "end": 12.0
+  },
+  {
+   "s": "J",
+   "t": 44.5,
+   "crop": [
+    300,
+    40,
+    880
+   ],
+   "end": 12.7
+  },
+  {
+   "s": "Y",
+   "t": 8.4,
+   "crop": [
+    375,
+    180,
+    1000
+   ],
+   "end": 13.8
+  },
+  {
+   "s": "Y",
+   "t": 0.2,
+   "crop": [
+    1000,
+    100,
+    900
+   ],
+   "end": 15.3,
+   "eq": "eq=gamma=1.3:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "u",
+   "t": 37.5,
+   "crop": [
+    150,
+    12,
+    460
+   ],
+   "end": 16.9
+  },
+  {
+   "s": "u",
+   "t": 45.8,
+   "crop": [
+    140,
+    60,
+    340
+   ],
+   "end": 18.2
+  },
+  {
+   "s": "u",
+   "t": 123.8,
+   "crop": [
+    120,
+    12,
+    330
+   ],
+   "end": 20.15,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "u",
+   "t": 102.3,
+   "crop": [
+    120,
+    0,
+    480
+   ],
+   "end": 22.1
+  },
+  {
+   "s": "u",
+   "t": 214.8,
+   "crop": [
+    150,
+    12,
+    460
+   ],
+   "end": 23.5
+  },
+  {
+   "s": "u",
+   "t": 256.3,
+   "crop": [
+    150,
+    12,
+    440
+   ],
+   "end": 24.9
+  },
+  {
+   "s": "u",
+   "t": 223.1,
+   "crop": [
+    0,
+    12,
+    340
+   ],
+   "end": 26.1
+  },
+  {
+   "s": "u",
+   "t": 280.2,
+   "crop": [
+    130,
+    0,
+    480
+   ],
+   "end": 27.0
+  },
+  {
+   "s": "u",
+   "t": 282.85,
+   "crop": [
+    170,
+    12,
+    420
+   ],
+   "end": 27.8
+  },
+  {
+   "s": "u",
+   "t": 362.95,
+   "crop": [
+    200,
+    12,
+    430
+   ],
+   "end": 29.4
+  },
+  {
+   "s": "u",
+   "t": 512.0,
+   "crop": [
+    140,
+    0,
+    480
+   ],
+   "end": 30.9
+  },
+  {
+   "s": "u",
+   "t": 519.5,
+   "crop": [
+    140,
+    0,
+    480
+   ],
+   "end": 32.0
+  },
+  {
+   "s": "u",
+   "t": 523.1,
+   "crop": [
+    120,
+    0,
+    480
+   ],
+   "end": 32.8
+  },
+  {
+   "s": "u",
+   "t": 525.85,
+   "crop": [
+    130,
+    12,
+    460
+   ],
+   "end": 34.4
+  },
+  {
+   "s": "Y",
+   "t": 191.2,
+   "crop": [
+    300,
+    0,
+    1000
+   ],
+   "end": 36.8,
+   "eq": "eq=contrast=2.22:brightness=0.611:gamma=1.15:saturation=1.25"
+  },
+  {
+   "s": "Y",
+   "t": 197.6,
+   "crop": [
+    350,
+    60,
+    1200
+   ],
+   "end": 38.2,
+   "eq": "eq=gamma=1.35:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "Y",
+   "t": 199.4,
+   "crop": [
+    350,
+    60,
+    1200
+   ],
+   "end": 39.35,
+   "eq": "eq=gamma=1.35:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "Y",
+   "t": 222.8,
+   "crop": [
+    350,
+    60,
+    1200
+   ],
+   "end": 40.8,
+   "eq": "eq=gamma=1.15:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "u",
+   "t": 710.2,
+   "crop": [
+    130,
+    30,
+    440
+   ],
+   "end": 41.8
+  },
+  {
+   "s": "C",
+   "t": 413.9,
+   "crop": [
+    440,
+    0,
+    840
+   ],
+   "end": 42.8,
+   "eq": "eq=gamma=1.15:contrast=1.08:saturation=1.15"
+  },
+  {
+   "s": "J",
+   "t": 47.6,
+   "crop": [
+    400,
+    0,
+    880
+   ],
+   "end": 44.85
+  },
+  {
+   "s": "J",
+   "t": 329.0,
+   "crop": [
+    350,
+    20,
+    930
+   ],
+   "end": 46.5
+  },
+  {
+   "s": "u",
+   "t": 716.0,
+   "crop": [
+    170,
+    12,
+    460
+   ],
+   "end": 47.8
+  },
+  {
+   "s": "u",
+   "t": 779.1,
+   "crop": [
+    150,
+    12,
+    440
+   ],
+   "end": 49.2
+  },
+  {
+   "s": "u",
+   "t": 786.3,
+   "crop": [
+    130,
+    12,
+    380
+   ],
+   "end": 50.3
+  },
+  {
+   "s": "u",
+   "t": 805.0,
+   "crop": [
+    140,
+    12,
+    440
+   ],
+   "end": 51.2
+  },
+  {
+   "s": "u",
+   "t": 809.6,
+   "crop": [
+    150,
+    12,
+    440
+   ],
+   "end": 52.2
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "ÇETEYİ UÇAKLA",
+   "l2": "SİLDİ!",
+   "pill": "GTA 6 · 6 DENEME",
+   "red": true
+  },
+  {
+   "from": 5.05,
+   "l1": "POLİS",
+   "l2": "GELMEDİ Mİ?",
+   "pill": "SONUNU KİMSE ANLATMIYOR",
+   "red": true
+  },
+  {
+   "from": 9.6,
+   "l1": "HAVALİMANI",
+   "l2": "JETİ ÇALIYOR",
+   "pill": "YOLCU UÇAĞI"
+  },
+  {
+   "from": 12.05,
+   "l1": "HEDEF · LITTLE CUBA",
+   "l2": "SABER YARD",
+   "pill": "ÇETE DEPOSU"
+  },
+  {
+   "from": 15.35,
+   "l1": "DENEME 1/6",
+   "l2": "ISKALADI",
+   "pill": "HEDEF KAÇTI"
+  },
+  {
+   "from": 18.3,
+   "l1": "DENEME 2/6",
+   "l2": "KAPI AÇILMADI",
+   "pill": "UÇAKLA ÇAKILDI",
+   "red": true
+  },
+  {
+   "from": 22.12,
+   "l1": "DENEME 3/6 · 4/6",
+   "l2": "PATLAMADI",
+   "pill": "UÇAK DEPOYA SAPLANDI"
+  },
+  {
+   "from": 26.15,
+   "l1": "DENEME 5/6",
+   "l2": "PATLADI AMA...",
+   "pill": "1 KİŞİ SAĞ KALDI"
+  },
+  {
+   "from": 29.45,
+   "l1": "DENEME 6/6",
+   "l2": "2 MİL GERİDEN",
+   "pill": "HİZALA VE ATLA"
+  },
+  {
+   "from": 32.85,
+   "l1": "DENEME 6/6",
+   "l2": "ÇETE SİLİNDİ!",
+   "pill": "HEPSİ BİRDEN",
+   "red": true
+  },
+  {
+   "from": 34.45,
+   "l1": "KASA ŞİFRESİ",
+   "l2": "8046",
+   "pill": "SABER SHIPPING YARD"
+  },
+  {
+   "from": 36.8,
+   "l1": "KASADAN ÇIKAN",
+   "l2": "9.600 $",
+   "pill": "NAKİT"
+  },
+  {
+   "from": 39.4,
+   "l1": "AVLUDAKİ KLASİK",
+   "l2": "ARABA SAĞLAM",
+   "pill": "CHERRY BOMB CHINO"
+  },
+  {
+   "from": 41.82,
+   "l1": "PEKİ YA",
+   "l2": "POLİS?",
+   "pill": "CEVAP GELİYOR",
+   "red": true
+  },
+  {
+   "from": 42.85,
+   "l1": "UÇAĞI ÇALDIĞIN AN",
+   "l2": "4 YILDIZ",
+   "pill": "SAVAŞ UÇAKLARI PEŞİNDE",
+   "red": true
+  },
+  {
+   "from": 46.55,
+   "l1": "KAÇIŞ",
+   "l2": "HELİKOPTER",
+   "pill": "ONU BULUYOR",
+   "red": true
+  },
+  {
+   "from": 49.2,
+   "l1": "GANİMET ARABA",
+   "l2": "PARAMPARÇA",
+   "pill": "SON BU",
+   "red": true
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.6,
+   "type": "boom",
+   "g": 0.3
+  },
+  {
+   "t": 15.35,
+   "type": "beep",
+   "g": 0.15
+  },
+  {
+   "t": 18.3,
+   "type": "beep",
+   "g": 0.15
+  },
+  {
+   "t": 21.0,
+   "type": "boom",
+   "g": 0.2
+  },
+  {
+   "t": 22.12,
+   "type": "beep",
+   "g": 0.15
+  },
+  {
+   "t": 27.1,
+   "type": "boom",
+   "g": 0.28
+  },
+  {
+   "t": 33.0,
+   "type": "boom",
+   "g": 0.32
+  },
+  {
+   "t": 35.4,
+   "type": "ding",
+   "g": 0.28
+  },
+  {
+   "t": 37.45,
+   "type": "ding",
+   "g": 0.25
+  },
+  {
+   "t": 44.1,
+   "type": "beep",
+   "g": 0.18
+  },
+  {
+   "t": 50.3,
+   "type": "boom",
+   "g": 0.24
+  }
+ ]
+}
