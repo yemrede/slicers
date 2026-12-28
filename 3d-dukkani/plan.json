@@ -273,7 +273,7 @@
       "tur": "gorsel",
       "konu": "Ayar Kartı #08: Eksik ekstrüzyon",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "kart": {
         "etiket": "Ayar kartı · #08",
         "baslik": "Katmanlarda<br><em>boşluklar</em> mı var?",
@@ -302,7 +302,8 @@
         ],
         "not": "Bambu Studio / OrcaSlicer: Kalibrasyon → Akış oranı &nbsp;·&nbsp; Filament → Maks. hacimsel hız"
       },
-      "aciklama": "Katmanlarda boşluklar, kopuk ince çizgiler mi var? 🧵 Bu eksik ekstrüzyon.\n\nSırayla kontrol et:\n1️⃣ Nozul kısmen tıkalı olabilir: cold pull yap\n2️⃣ Akış oranını kalibre et\n3️⃣ Hacimsel akış limitini aşacak kadar hızlı basma\n4️⃣ Makaranın serbest döndüğünden emin ol\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende sebep hangisi çıktı? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #underextrusion #nozul"
+      "aciklama": "Katmanlarda boşluklar, kopuk ince çizgiler mi var? 🧵 Bu eksik ekstrüzyon.\n\nSırayla kontrol et:\n1️⃣ Nozul kısmen tıkalı olabilir: cold pull yap\n2️⃣ Akış oranını kalibre et\n3️⃣ Hacimsel akış limitini aşacak kadar hızlı basma\n4️⃣ Makaranın serbest döndüğünden emin ol\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende sebep hangisi çıktı? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #underextrusion #nozul",
+      "medya_id": "18194441551412289"
     },
     {
       "tarih": "2026-12-28",
@@ -408,7 +409,7 @@
       "tarih": "2026-12-31",
       "tur": "gorsel",
       "konu": "Ayar Kartı #02: Destekler sökülmüyor",
-      "onay": true,
+      "onay": false,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #02",
@@ -439,7 +440,9 @@
         "ipucu": "<strong>Bonus:</strong> Çift nozul ya da AMS varsa destek arayüzünü <strong>PETG</strong> ile bas. PLA ile PETG birbirine iyi yapışmaz, destek kendiliğinden ayrılır.",
         "not": "Bambu Studio / OrcaSlicer: Destek sekmesi &nbsp;·&nbsp; Cura: Destek → Destek Üst Mesafesi / Destek Arayüzü"
       },
-      "aciklama": "Destekler modele kaynak yapmış gibi yapışıyorsa sorun yazıcında değil, ayarlarında. 🛠️\n\n4 ayarla desteği tek hamlede ayırabilirsin:\n1️⃣ Üst Z mesafesi: 0,2 mm\n2️⃣ Arayüz katmanı: 2–3\n3️⃣ Destek türü: Ağaç (Tree)\n4️⃣ XY mesafesi: 0,35 mm\n\n💡 Bonus: AMS ya da çift nozulun varsa arayüzü PETG ile bas, PLA'dan kendiliğinden ayrılır.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\n\n#3dbaskı #3dyazıcı #3dprinting #orcaslicer #bambulab"
+      "aciklama": "Destekler modele kaynak yapmış gibi yapışıyorsa sorun yazıcında değil, ayarlarında. 🛠️\n\n4 ayarla desteği tek hamlede ayırabilirsin:\n1️⃣ Üst Z mesafesi: 0,2 mm\n2️⃣ Arayüz katmanı: 2–3\n3️⃣ Destek türü: Ağaç (Tree)\n4️⃣ XY mesafesi: 0,35 mm\n\n💡 Bonus: AMS ya da çift nozulun varsa arayüzü PETG ile bas, PLA'dan kendiliğinden ayrılır.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\n\n#3dbaskı #3dyazıcı #3dprinting #orcaslicer #bambulab",
+      "iptal": true,
+      "not": "28 Aralık: kullanıcı statik (görsel) içerik istemedi, paylaşılmayacak"
     },
     {
       "tarih": "2027-01-01",
@@ -525,7 +528,7 @@
       "tarih": "2027-01-03",
       "tur": "gorsel",
       "konu": "Bu baskı kaç TL'ye mal olur?",
-      "onay": true,
+      "onay": false,
       "paylasildi": false,
       "kart": {
         "etiket": "Dükkân hesabı · #01",
@@ -557,7 +560,9 @@
         "not": "Formüldeki değerleri kendi filament, elektrik ve yazıcı fiyatlarınla doldur.",
         "altSerit": "Kaydet, <b>fiyat verirken</b> lazım olacak."
       },
-      "aciklama": "3D baskı satarken en çok yapılan hata: sadece filament parasını hesaplamak. 💸\n\nGerçek maliyetin 4 parçası var:\n1️⃣ Filament: gram × kg fiyatı ÷ 1000\n2️⃣ Elektrik: yazıcının gücü × baskı süresi × kWh fiyatı\n3️⃣ Makine yıpranması: yazıcı fiyatı ÷ kullanım ömrü (saat)\n4️⃣ Fire payı: +%10\n\nSatış fiyatı = maliyet + emeğin + kârın.\n\nSen fiyatı neye göre belirliyorsun: gram mı, saat mi, adet mi? Yorumlara yaz 👇\n\n#3dbaskı #3dyazıcı #3dprinting #3dbaskısatış #maliyethesaplama"
+      "aciklama": "3D baskı satarken en çok yapılan hata: sadece filament parasını hesaplamak. 💸\n\nGerçek maliyetin 4 parçası var:\n1️⃣ Filament: gram × kg fiyatı ÷ 1000\n2️⃣ Elektrik: yazıcının gücü × baskı süresi × kWh fiyatı\n3️⃣ Makine yıpranması: yazıcı fiyatı ÷ kullanım ömrü (saat)\n4️⃣ Fire payı: +%10\n\nSatış fiyatı = maliyet + emeğin + kârın.\n\nSen fiyatı neye göre belirliyorsun: gram mı, saat mi, adet mi? Yorumlara yaz 👇\n\n#3dbaskı #3dyazıcı #3dprinting #3dbaskısatış #maliyethesaplama",
+      "iptal": true,
+      "not": "28 Aralık: kullanıcı statik (görsel) içerik istemedi, paylaşılmayacak"
     },
     {
       "tarih": "2027-01-04",
@@ -596,7 +601,7 @@
       "tarih": "2027-01-05",
       "tur": "gorsel",
       "konu": "Ayar Kartı #07: Üst yüzeyde delikler",
-      "onay": true,
+      "onay": false,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #07",
@@ -626,7 +631,9 @@
         ],
         "not": "Bambu Studio / OrcaSlicer: Güç → Üst kabuk katmanları &nbsp;·&nbsp; Kalite → Ütüleme"
       },
-      "aciklama": "Baskının üst yüzeyinde delikler ya da kabarcıklar mı var? 🕳️ Buna pillowing deniyor.\n\n4 ayarla çöz:\n1️⃣ Üst katman sayısını 4–6 yap\n2️⃣ Dolguyu %15'in altına düşürme\n3️⃣ Üst yüzeyde fanı %100 çalıştır (PLA)\n4️⃣ Pürüzsüz yüzey için ütülemeyi (ironing) aç\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nÜtülemeyi hiç denedin mi? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #pillowing #orcaslicer"
+      "aciklama": "Baskının üst yüzeyinde delikler ya da kabarcıklar mı var? 🕳️ Buna pillowing deniyor.\n\n4 ayarla çöz:\n1️⃣ Üst katman sayısını 4–6 yap\n2️⃣ Dolguyu %15'in altına düşürme\n3️⃣ Üst yüzeyde fanı %100 çalıştır (PLA)\n4️⃣ Pürüzsüz yüzey için ütülemeyi (ironing) aç\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nÜtülemeyi hiç denedin mi? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #pillowing #orcaslicer",
+      "iptal": true,
+      "not": "28 Aralık: kullanıcı statik (görsel) içerik istemedi, paylaşılmayacak"
     },
     {
       "tarih": "2027-01-05",

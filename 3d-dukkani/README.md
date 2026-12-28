@@ -2,7 +2,7 @@
 
 @3dukkanimiz Instagram hesabının günlük gönderileri burada üretilir ve buradan paylaşılır.
 
-- `plan.json`: Gönderi planı. Her gün tek gönderi: `tur` ya `gorsel` ya `reels`. Her gönderinin tarihi, kart içeriği, Instagram açıklaması, `onay`, `paylasildi` ve (Reels için) `kapak_ms` bilgisi.
+- `plan.json`: Gönderi planı. Her gün en fazla tek gönderi, `tur` yalnızca `reels` (`gorsel` kayıtlar eski; `iptal: true` olanlar paylaşılmaz). Her gönderinin tarihi, kart içeriği, Instagram açıklaması, `onay`, `paylasildi` ve (Reels için) `kapak_ms` bilgisi.
 - `uret.js`: `gorsel` gönderileri üretir: `node 3d-dukkani/uret.js [YYYY-AA-GG]` → `gonderiler/<tarih>.jpg` (1080×1350, 4:5).
 - `video.js`: `reels` gönderileri infografik video olarak üretir: `node 3d-dukkani/video.js [YYYY-AA-GG]` → `videolar/<tarih>.mp4` (1080×1920, 30 fps, müzikli). Kapak karesini `kapak_ms` olarak plan.json'a yazar.
 - `bilgi.js` + `bilgi_ses.py`: Sesli, tam ekran bilgi Reels'i (19-21 sn, ilk karede dev soru): `node 3d-dukkani/bilgi.js <tarih> 3d-dukkani/videolar/<tarih>.mp4`. Metin ve kelime zamanları betikteki `V` içinde, anlatım `marka/anlatim-<tarih>.mp3`. Bu kayıtlar plan.json'da `sesli: true` taşır; `video.js` onları atlar, üstlerine yazma.
@@ -19,6 +19,7 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
 - Renkler: zemin `#EAE9E3`, koyu `#2E2D2B`, turuncu `#F26B2A`, kart `#F7F5F0`.
 - Başlık fontu Outfit (Türkçe karakterleri destekler). Fredoka kullanma: "ş" harfini bozuyor.
 - Kart türleri: Ayar kartı (sorun + 3-5 ayar), Rehber (filament, dolgu, nozul gibi bilgi kartları), Dükkân hesabı (satış/maliyet).
+- **Statik (görsel) gönderi yok** (kullanıcı kararı, 28 Aralık 2026): yalnızca video (`reels`) paylaşılır. `tur: gorsel` kayıtları paylaşma, yenisini ekleme.
 - **Baskı fikri / ürün önerisi içeriği yok.** Elimizde orijinal ürün görseli olmadığı için "şunu bas" tarzı fikir ve hediye listeleri paylaşılmaz; içerik teknik bilgi ve rehber odaklıdır.
 - Her ayar değeri doğru ve dilimleyicide bulunabilir olmalı; menü yolunu `not` alanına yaz.
 - Açıklamalar Türkçe; konunun aranacak adı ilk cümlede geçer, sonunda "Kaydet" çağrısı ve bir soru olur.
@@ -47,10 +48,10 @@ Zamanlanmış görev her gün 13:56 ve 15:56'da çalışır: hafta içi yalnızc
 
 1. Dalı güncelle (yukarıdaki 1. adım).
 2. `plan.json`'daki son tarihe bak. Plan bugünden itibaren en az 9 gün ilerisini kapsıyorsa yeni bir şey hazırlama, bunu raporla ve bitir.
-3. Son planlı tarihten sonraki 7 gün için gönderi ekle (`onay: false`, `paylasildi: false`). Kural: **her gün tek gönderi** ve **her içerik yalnızca bir kez**, ya `gorsel` ya `reels` olarak paylaşılır; aynı içerik iki formatta tekrar edilmez. Haftada 7 yeni içerik olur; türler dönüşümlü gider (yaklaşık yarısı görsel, yarısı Reels).
+3. Son planlı tarihten sonraki 7 gün için gönderi ekle (`onay: false`, `paylasildi: false`). Kural: **her gün tek gönderi** ve **her içerik yalnızca bir kez**, yalnızca `reels` olarak paylaşılır; `gorsel` ekleme. Haftada en fazla 7 yeni içerik olur.
    Karışım: ayar kartları, rehberler, dükkân hesabı. Baskı fikri / hediye listesi ekleme. Tarihe bağlı metinlerin paylaşım gününe uyduğundan emin ol. Daha önce işlenmiş konuları tekrar etme.
-4. `uret.js` ve `video.js` ile dosyaları üret, görsellere ve videolardan alınan karelere bakıp taşma veya bozuk karakter olmadığını kontrol et.
-5. Commit et, push et, kullanıcıya görselleri ve videoları gönder, her günün tarihini, türünü, konusunu ve açıklamasını yaz, onay iste.
+4. `video.js` ile dosyaları üret, videolardan alınan karelere bakıp taşma veya bozuk karakter olmadığını kontrol et.
+5. Commit et, push et, kullanıcıya videoları gönder, her günün tarihini, konusunu ve açıklamasını yaz, onay iste.
 6. Kullanıcı onaylarsa ilgili gönderilerde `onay: true` yap, commit et, push et. Değişiklik isterse düzeltip yeniden sor.
 
 ## 3B animasyon (video3d/)
