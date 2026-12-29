@@ -1,6 +1,6 @@
-# GTA 6'yı Bitirdim: Spoilersız Değerlendirme (v3, 5-6 dakika)
+# GTA 6'yı Bitirdim: Spoilersız Değerlendirme (v4)
 
-Durum: v3 TASLAK, onay bekliyor. Kullanıcı kendi sesiyle çekecek, yatay. Kişisel anların bir kısmı taslak, kullanıcı kendi yaşadığıyla değiştirecek.
+Durum: v4 TASLAK, onay bekliyor. Kullanıcı kendi sesiyle çekecek, yatay. Kişisel anların bir kısmı taslak, kullanıcı kendi yaşadığıyla değiştirecek.
 
 Al sana GTA! Al sana Ci Ti Ey Six! Al sana Getea Altı! (vuuh, nefes al)
 
@@ -10,11 +10,9 @@ Merhaba Leonida'nın sıradan NPC'leri! Bir buçuk ay, 156 saat... ve bitti. İy
 
 İki: ev alamıyorsun. Soygun yap, kasa patlat, o kadar para kazan, bir ev alama! Cebimde servet var, dönüp dolaşıp aynı yatağa yatıyorum. Ama son günlerde bir söylenti var. Oyunun içinde Airbnb gibi evler bulmuşlar, güya böyle bir sistem varmış, sonradan çıkarmışlar. Doğru mu bilmem, gelirse ilk ben kiralarım. İki gece Vice Beach, deniz manzaralı, kahvaltı dahil.
 
-Üç: oyun yavaş açılıyor. Bunu da söyleyeyim, sonra "niye demedin" deme. İlk saatlerde git şunu al, gel bunu tamir et... Abi ben araba kaçırmaya geldim, tadilata gelmedim! Orada bırakan varsa bırakma, devam et. Oyun bir yerden sonra gaza basıyor, bir daha da kolay kolay bırakmıyor.
-
-Bir de kontroller. Karakter ağır, dar yerde döneyim derken masaya, sandalyeye, duvara giriyorsun. Kaç kere yanlış tuşa basıp hiç alakası olmayan adama silah çektim, sayısını bilmiyorum. Adam markette süt alıyordu ya! Senin de taktığın bir şey varsa yaz, Vice'lı dostum, beraber söylenelim.
-
 Tamam, dert yanma bitti. Şimdi işin güzel tarafı.
+
+Abi açılışı Key Lento'da yapıyoruz ya... Nasıl anlatsam. Hani ülkesinden mecburen ayrılmış insanlar olur, yıllar geçer, toprağının özlemini çeker. Bu resmen o! Key Lento bir kasabadan öte, sanki doğup büyüdüğümüz köy gibi. Ne kadar zengin olursak olalım, hep dönmek istediğimiz yer. Vice City'de cebin para dolu geziyorsun, aklın hâlâ orada. Anlatılmaz bu duygu, ama oynayanlar beni çoktan anladı.
 
 Harita! İnanılmaz detaylı. İnanılmaz! Abi yan görevden yan görev çıkıyor. Daha oyunun başında papağan görevi var, o görevin de yan görevi var. Ne alaka abi, papağan bu! Diyorsun ki "şunu yapayım, sonra ana göreve geçerim". Geçemiyorsun. Yolda gidiyorsun, adam dükkân soyuyor. Duruyorsun, bakıyorsun, karışıyorsun, polis geliyor, kaçıyorsun, ormana giriyorsun, orada da çete saldırıyor. Ben sadece benzinliğin oradan geçiyordum!
 
@@ -30,7 +28,7 @@ Hikâye nasıl dersen... Güldüm, gerildim, bir iki yerde de "yok artık" diye 
 
 Yeni başlayacaklara üç şey söyleyeyim. Bir, acele etme. Görevden göreve koşarsan oyunun yarısını görmeden bitirirsin. İki, sık kayıt al, bazı şeylerin dönüşü yok. Üç, sosyal medyada GTA kelimesini sessize al. Çünkü o sonu birinden duyarsan yazık olur, çok ciddiyim.
 
-Peki kime göre değil? Aç, on dakika ortalığı dağıt, kapat diyorsan ilk saatler sana ağır gelir. Ama bir dünyaya girip kaybolmayı seviyorsan, geçmiş olsun, sosyal hayatın bitti.
+Peki kime göre değil? Aç, on dakika ortalığı dağıt, kapat diyorsan bu oyun sana fazla gelir. Ama bir dünyaya girip kaybolmayı seviyorsan, geçmiş olsun, sosyal hayatın bitti.
 
 Bu arada 156 saatte bitirdim dedim ya, yalan. Hikâyeyi bitirdim. Haritada hâlâ gitmediğim yer var, açmadığım kapı var, yarım bıraktığım görev var. O papağanın işi bile tam bitmedi bende! Bu oyunun net 300 saati var abi.
 
