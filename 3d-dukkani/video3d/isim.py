@@ -49,7 +49,7 @@ BEB = bos('bebek', None); KND = mat('kundak', '#FFF1DC', 0, .95); birles([kure(K
     +[boru(SIYAH, [(-.53+s*.27-.11+.0275*i, -.868-.02*math.sin(PI*i/8)+.03*0, .27-.07*math.sin(PI*i/8)) for i in range(9)], .024, 6) for s in (-1, 1)]+[boru(AGIZ, [(-.66+.022*i, -.885, -.08-.05*(1-((i-6)/6)**2)) for i in range(13)], .026, 6)], 'bebek_g', BEB)
 #        t, hedef x,y,z, görüş yüksekliği, azimut, yükselti, f
 YOL = dict(haber=[(0,0,0,4.2,13.4,-4,5,20),(1.7,0,0,4.1,12.6,-1,5,20),(3.9,-.9,-3,3.0,8.2,2,5,10)],
-           soru=[(0,.2,0,4.9,14.6,3,5,30),(3.7,.1,0,4.8,13.4,-2,5,30)],
+           soru=[(0,.1,0,4.9,15.6,3,5,30),(3.7,.05,0,4.8,14.4,-2,5,30)],
            yalniz=[(0,0,-4,2.5,9.2,-8,9,10),(3.1,0,-4,2.5,7.8,-2,8,10)],
            ciz=[(0,0,-7.1,2.5,7.8,0,76,14),(2.8,0,-7.0,2.5,7.0,0,74,14)],
            baski=[(0,0,-6.6,3.7,7.0,-10,13,5),(2.6,0,-6.4,3.8,7.4,-4,11,5),(5.7,.05,-4.8,4.1,11.2,4,8,6)],
@@ -70,9 +70,9 @@ def durum(i):
         otur(BABA, 4.3, 2.3, t, (.12,-.06,-.45), (-.3,-1.0), rz=-.2, z=-.45); yuz(BABA, 'mutlu', 'gul'); otur(MERT, -1.25, -3.0, t, (-.10*(1-e)+.26*e,0,.55*(1-e)-.12*e), (-.75,-.75), rz=.12, z=h-.05); yuz(MERT, 'kapali' if 1.7 < u < 1.85 or 3.1 < u < 3.22 else ('mutlu' if u < 1.1 else 'saskin' if u < 2.0 else 'acik'), 'gul' if u < 1.4 else ('o' if u < 1.95 else 'uz'), 'kas_uz' if u > 2.0 else None)
         for k, (x, y, z, r) in enumerate(((-3.0,-4.6,.5,.3),(.5,-4.7,.5,-.4),(-2.2,-5.3,.5,.9))): serbest(KUL[k], (x,y,z), (0,0,r))
     elif ad == 'soru':
-        mod('gunduz'); goster(SAL, ANNE[0], NINE[0], DEDE[0], BABA[0], MERT[0]); otur(ANNE, 0, 1.0, t, (.05,.05*math.sin(u*2),.25*math.sin(u*1.7)), (-1.0,-1.0), z=-.25); ANNE[2][-1].rotation_euler = (-.75,0,.55); ANNE[2][1].rotation_euler = (-.75,0,-.55); yuz(ANNE, 'mutlu', 'gul')
+        mod('gunduz'); goster(SAL, ANNE[0], NINE[0], DEDE[0], BABA[0], MERT[0]); otur(ANNE, 0, 1.7, t, (.05,.05*math.sin(u*2),.25*math.sin(u*1.7)), (-1.0,-1.0), z=-.25); ANNE[2][-1].rotation_euler = (-.75,0,.55); ANNE[2][1].rotation_euler = (-.75,0,-.55); yuz(ANNE, 'mutlu', 'gul')
         ko = lambda q: 'konus' if (u*3.0+q) % 1 < .55 else 'gul'
-        otur(NINE, -2.75, .4, t, (.10,.08*math.sin(u*3),.55), (-1.3-.2*math.sin(u*4),-1.0), rz=.55, z=-.25); yuz(NINE, 'mutlu' if u > 1.8 else 'acik', ko(0)); otur(DEDE, 2.85, .3, t, (.10,.08*math.sin(u*3+1),-.5), (-1.0,-1.3-.2*math.sin(u*4+1)), rz=-.55, z=-.35); yuz(DEDE, 'mutlu' if u < 1.8 else 'acik', ko(.5) if u > .8 else 'gul'); otur(BABA, 1.7, 3.0, t, (.1,0,-.3), (-.3,-.3), z=.5); yuz(BABA, 'mutlu', 'gul')
+        otur(NINE, -3.0, -.3, t, (.10,.08*math.sin(u*3),.30), (-1.3-.2*math.sin(u*4),-1.0), rz=.45, z=-.25); yuz(NINE, 'mutlu' if u > 1.8 else 'acik', ko(0)); otur(DEDE, 3.1, -.3, t, (.10,.08*math.sin(u*3+1),-.28), (-1.0,-1.3-.2*math.sin(u*4+1)), rz=-.45, z=-.35); yuz(DEDE, 'mutlu' if u < 1.8 else 'acik', ko(.5) if u > .8 else 'gul'); otur(BABA, 1.7, 3.0, t, (.1,0,-.3), (-.3,-.3), z=.5); yuz(BABA, 'mutlu', 'gul')
         otur(MERT, -1.9, -3.6, t, (.10-.1*ys((u-2.2)/.5),0,-.45*math.sin(u*1.4)), (-.3,-.3), rz=PI-.35, z=-1.9); yuz(MERT)
     elif ad == 'yalniz':
         mod('gunduz'); IS['ana'].energy = 2300; goster(SAL, MERT[0], *KUL[:4]); gorunur(PEN, False); e = ys((u-.6)/.7); otur(MERT, 0, -3.2, t, (.24,.03,.12*math.sin(u*1.1)), (-.95,-.95-.15*e*(1-ys((u-1.4)/.5))), rz=.06, z=-.35); yuz(MERT, 'kapali' if kr or 2.1 < u < 2.35 else 'acik', 'uz', 'kas_uz')
@@ -94,8 +94,8 @@ def durum(i):
         g = 1; goster(BOD, EVL, MERT[0]); ev_koy((0,2.9,3.72), 0, 1); gece(1); nk.energy = 0; pl_.energy = 60; IS['ana'].energy += 500; e = ys((u-.3)/.6)*(1-ys((u-1.55)/.5)); otur(MERT, -.6, -3.2, t, (-.04+.26*ys((u-1.7)/.5),.04,.22*math.sin(u*1.2)), (-.35,-.35), rz=.15); yuz(MERT, 'kapali' if 1.0 < u < 1.12 or 2.3 < u < 2.6 else 'acik', 'gul' if .35 < u < 1.65 else 'uz', 'kas_uz'); NOK.location = (-2,-7.5,6); nk.energy = 230
     elif ad == 'yan':
         g = 1; don = 27; goster(BOD, EVL, MERT[0], BABA[0]); ev_koy((0,2.9,3.72), math.radians(27), 1); gece(1); nk.energy = 0; IS['ana'].energy += 700; NOK.location = (-1.5,-8.5,6.5); nk.energy = 300; k2 = .4 < u < 1.0 or 1.35 < u < 2.2 or 2.8 < u < 4.1; sr = ys((u-4.0)/.6)
-        otur(BABA, 1.55-.15*sr, -2.6, t, (.10,-.16*sr,-.40+.15*sr), (-.8,-.4), rz=-.45, z=-2.0); BABA[2][-1].rotation_euler = (-.75-.35*sr,0,-.15+.45*sr); yuz(BABA, 'mutlu' if u > 3.9 else ('kapali' if kp else 'acik'), 'konus' if k2 and (u*3.3) % 1 < .55 else 'gul')
-        otur(MERT, -1.25+.35*sr, -3.7, t, (-.10+.05*sr,.20*sr,.45-.2*sr), (-.35,-.45), rz=.42-.2*sr); MERT[2][1].rotation_euler = (-.45-.6*sr,0,-.1); yuz(MERT, 'mutlu' if u > 3.6 else ('kapali' if kr else ('saskin' if 1.0 < u < 3.2 else 'acik')), 'o' if 1.0 < u < 3.0 else 'gul')
+        otur(BABA, 2.0-.6*sr, -2.6, t, (.10,-.16*sr,-.24), (-.8,-.4), rz=-.42, z=-2.0); BABA[2][-1].rotation_euler = (-.75-.35*sr,0,-.15+.45*sr); yuz(BABA, 'mutlu' if u > 3.9 else ('kapali' if kp else 'acik'), 'konus' if k2 and (u*3.3) % 1 < .55 else 'gul')
+        otur(MERT, -1.55+.65*sr, -3.7, t, (-.10+.05*sr,.20*sr,.38-.13*sr), (-.35,-.45), rz=.42-.2*sr); MERT[2][1].rotation_euler = (-.45-.6*sr,0,-.1); yuz(MERT, 'mutlu' if u > 3.6 else ('kapali' if kr else ('saskin' if 1.0 < u < 3.2 else 'acik')), 'o' if 1.0 < u < 3.0 else 'gul')
     else:
         g = 1; don = 27; goster(BOD, EVL, MERT[0], BSK, BEB); gorunur(KMD, True); ev_koy((0,2.9,3.72), math.radians(27), 1); gece(1); IS['ana'].energy += 500; nk.energy = 260; NOK.location = (1.5,-8.0,6.0); BSK.location = (.5,-3.0,0); nf = .02*math.sin(u*2.2); BEB.location = (.75,-3.45,2.95+nf); BEB.rotation_euler = (.12,.0,.0); BEB.scale = (1+nf*.5,)*3
         otur(MERT, -2.35, -2.2, t, (.24,.12,.55-.75*ys((u-2.2)/.8)), (-1.0,-1.45), rz=.55, z=-.05); yuz(MERT, 'mutlu' if u > 1.2 else 'acik', 'gul')
