@@ -373,7 +373,7 @@
       "tarih": "2026-12-30",
       "tur": "reels",
       "konu": "Nozul çapı rehberi: 0,2 / 0,4 / 0,6 / 0,8",
-      "onay": true,
+      "onay": false,
       "paylasildi": false,
       "kart": {
         "etiket": "Donanım rehberi",
@@ -405,7 +405,21 @@
       },
       "aciklama": "Hangi nozul çapını kullanmalısın? 🔩\n\n🔹 0,2 mm: ince detay, minyatür, çok yavaş\n🔹 0,4 mm: standart, hız ve detay dengesi\n🔹 0,6 mm: hızlı ve daha sağlam parçalar\n🔹 0,8 mm: büyük parçalar ve vazo modu\n\nKural: katman yüksekliği nozul çapının %75'ini geçmesin.\n\n📌 Kaydet, nozul alırken lazım olacak.\nSenin yazıcında hangisi takılı? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #nozul #nozzle",
       "kapak_ms": 1500,
-      "sesli": true
+      "sesli": true,
+      "ertelendi": true,
+      "not": "30 Aralık: kullanıcı bilgi içeriklerini erteledi (öncesinde onaylıydı). Yeni tarih verilmeden paylaşılmaz."
+    },
+    {
+      "tarih": "2026-12-30",
+      "tur": "reels",
+      "konu": "Duvardaki İsim filmi (3B, kadın anlatımlı)",
+      "onay": true,
+      "paylasildi": false,
+      "ozel": true,
+      "kapak": "gonderiler/kapak/duvardaki-isim.jpg",
+      "dosya": "videolar/duvardaki-isim.mp4",
+      "aciklama": "İsmi duvara yansıtan gece lambası 3D yazıcıyla yapılır mı? Yapılır. Mert'inki iki isim birden yazdı. 💛\n\nKardeşi olacağını duyunca Mert sustu. Herkes bebeğin adını soruyordu, kimse ona bir şey sormuyordu. Babası da evi birazcık çevirdi.\n\nİsim yansıtan lambanın püf noktaları:\n1️⃣ Tek ve küçük bir LED kullan. Işık kaynağı ne kadar küçükse yazı o kadar net düşer.\n2️⃣ Harfleri delik olarak çiz. İ, A, O gibi harflerin içi düşmesin diye şablon (stencil) yazı tipi seç.\n3️⃣ Dış kabuğu koyu renk ya da kalın duvarla bas, ışık yalnız harflerden çıksın.\n4️⃣ Duvara uzaklığı değiştirerek yazının boyunu ayarla.\n5️⃣ Bebek odasında düşük voltajlı LED kullan, kabloyu ve küçük parçaları bebeğin uzanamayacağı yerde tut.\n\nBir de şu: Yeni bebeğe hediye alırken, abiye ve ablaya da bir şey götür. 🧡\n\n📌 Kaydet, kardeş bekleyen bir aileye gönder.\nSenin duvarında hangi isim yazsın? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #gecelambası #3dyazıcı #bebekodası #kardeş",
+      "not": "30 Aralık 20:00'de ayrı görevle paylaşılacak"
     },
     {
       "tarih": "2026-12-31",
@@ -462,7 +476,7 @@
       "tarih": "2027-01-01",
       "tur": "reels",
       "konu": "Yılbaşında yazıcı mı geldi? 5 altın kural",
-      "onay": true,
+      "onay": false,
       "paylasildi": false,
       "kart": {
         "etiket": "Yeni başlayanlar",
@@ -493,13 +507,27 @@
       },
       "aciklama": "İyi yıllar! 🎉 Yılbaşında 3D yazıcı mı hediye geldi?\n\nİlk haftanın 5 altın kuralı:\n1️⃣ PLA ile başla\n2️⃣ Tablayı temiz tut (IPA)\n3️⃣ Filamenti kuru sakla\n4️⃣ İlk katmanı izle\n5️⃣ Önce hazır profillerle bas\n\n📌 Kaydet, yazıcısı yeni gelen birine gönder.\nİlk baskın ne olacak? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #yenibaşlayanlar #bambulab",
       "kapak_ms": 1500,
-      "sesli": true
+      "sesli": true,
+      "ertelendi": true,
+      "not": "30 Aralık: kullanıcı bilgi içeriklerini erteledi (öncesinde onaylıydı). Yeni tarih verilmeden paylaşılmaz."
+    },
+    {
+      "tarih": "2027-01-01",
+      "tur": "reels",
+      "konu": "Babaannemin Kurabiyesi filmi (3B, kadın anlatımlı)",
+      "onay": true,
+      "paylasildi": false,
+      "ozel": true,
+      "kapak": "gonderiler/kapak/babaannemin-kurabiyesi.jpg",
+      "dosya": "videolar/babaannemin-kurabiyesi.mp4",
+      "aciklama": "3D baskı kurabiye kalıbı nasıl yapılır? Duru, babaannesinin kaybolan kalıbını eski defterdeki çizimden yeniden bastı. 🍪\n\nBabaannesi artık adını bile unutuyordu. Ama kalıbı avucuna alınca, elleri hamuru kendiliğinden açtı.\n\nSen de eski bir kalıbı geri getirmek istersen:\n1️⃣ Çizimin fotoğrafını tam tepeden çek, dış hattını SVG'ye çevir.\n2️⃣ Hattı 12–15 mm yükselt. Kesen kenarı ince tut (0,8 mm civarı), üst kenarı geniş bırak ki eli acıtmasın.\n3️⃣ Tertemiz bir nozulla, gıdaya uygun olduğu belirtilen filamentle bas.\n4️⃣ Katman aralarında kırıntı kalır ve orada bakteri üreyebilir. Hamurla kalıbın arasına streç film koy, ılık suyla elde yıka, eskitmeden yenile.\n5️⃣ Kalıbı fırına sokma, bulaşık makinesine atma. PLA yumuşar.\n\nTanıdık kokular, müzikler ve hareketler bazen kelimelerden önce geri gelir. Her zaman olmaz, ama birlikte hamur açmak yine de güzeldir. 🧡\n\n📌 Kaydet, bayramdan önce lazım olur.\nSen hangi tadı yeniden bulmak isterdin? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #kurabiyekalıbı #3dyazıcı #babaanne #aile",
+      "not": "1 Ocak 20:00'de ayrı görevle paylaşılacak"
     },
     {
       "tarih": "2027-01-02",
       "tur": "reels",
       "konu": "Ayar Kartı #06: Warping (köşe kalkması)",
-      "onay": true,
+      "onay": false,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #06",
@@ -536,7 +564,21 @@
       },
       "aciklama": "Baskının köşeleri tabladan kalkıyor mu? 📐 Buna warping deniyor.\n\n5 çözüm:\n1️⃣ 5–8 mm brim ekle\n2️⃣ Tabla sıcaklığını sabit tut\n3️⃣ Cereyandan koru\n4️⃣ İnce bir kat glue stick\n5️⃣ İlk katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen en çok hangi filamentte yaşıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #warping #filament",
       "kapak_ms": 1500,
-      "sesli": true
+      "sesli": true,
+      "ertelendi": true,
+      "not": "30 Aralık: kullanıcı bilgi içeriklerini erteledi (öncesinde onaylıydı). Yeni tarih verilmeden paylaşılmaz."
+    },
+    {
+      "tarih": "2027-01-02",
+      "tur": "reels",
+      "konu": "Suçlu Kim? filmi (3B, kadın anlatımlı)",
+      "onay": false,
+      "paylasildi": false,
+      "ozel": true,
+      "kapak": "gonderiler/kapak/suclu-kim.jpg",
+      "dosya": "videolar/suclu-kim.mp4",
+      "aciklama": "3D baskın neden spagettiye dönüyor? Can geceye kamera kurdu ve suçluyu yakaladı. 🐈\n\nPamuk sıcacık tablayı yatak sanmış. Senin suçlun büyük ihtimalle kedi değil, o yüzden önce şunlara bak:\n\n1️⃣ İlk katman: Tablayı temizle, yüksekliği (Z offset) ayarla. Baskı yerinden koparsa sonrası havaya basılır.\n2️⃣ Küçük taban: Dar oturan modellere 5–8 mm brim ekle.\n3️⃣ Destek: Havada başlayan yerleri dilimleyicide katman katman kontrol et.\n4️⃣ Sallanma: Yazıcıyı sağlam bir yere koy, kayışları kontrol et.\n5️⃣ Evde kedi varsa: Kapaklı kabin iyi çözüm. Nozul 200 °C'yi geçer, tabla da yakar. Patileri uzak tut.\n\n⚠️ Kabinde PLA basıyorsan içerisi fazla ısınmasın, kapağı biraz aralık bırak. Elektronik kısım hava alsın.\n\n📌 Kaydet, bir dahaki spagettide aç bak.\nPeki senin baskını kim bozuyor? Suçlunun adını yaz 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #spagetti #kedi #3dprinting",
+      "not": "2 Ocak 20:00 için ayrıldı; film bitince kullanıcı izleyip onaylayacak"
     },
     {
       "tarih": "2027-01-03",
@@ -582,7 +624,7 @@
       "tarih": "2027-01-04",
       "tur": "reels",
       "konu": "Dükkân Hesabı #02: Fiyatlandırma 3 yöntem",
-      "onay": true,
+      "onay": false,
       "paylasildi": false,
       "kart": {
         "etiket": "Dükkân hesabı · #02",
@@ -609,7 +651,9 @@
       },
       "aciklama": "3D baskını kaça satmalısın? 💸\n\n3 yöntem:\n⚖️ Gram başı: basit ama hafif ve uzun baskılarda zarar ettirir\n⏱️ Saat başı: adil ama müşteriye anlatması zor\n📦 Adet başı: maliyet + emek + kâr, seri üretimde en kârlısı\n\nKısa kural: Fiyat = maliyet × 2,5–3\n\n📌 Kaydet, ilk siparişinde lazım olacak.\nSen hangi yöntemi kullanıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #3dbaskısatış #küçükişletme",
       "kapak_ms": 1500,
-      "sesli": true
+      "sesli": true,
+      "ertelendi": true,
+      "not": "30 Aralık: kullanıcı bilgi içeriklerini erteledi (öncesinde onaylıydı). Yeni tarih verilmeden paylaşılmaz."
     },
     {
       "tarih": "2027-01-05",

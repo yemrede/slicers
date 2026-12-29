@@ -27,7 +27,7 @@ Tüm çalışma `claude/sleepy-planck-kpncdo` dalında yapılır.
 
 ## Günlük paylaşım (hafta içi ~16:00, hafta sonu ~14:00, Türkiye saati)
 
-Zamanlanmış görev her gün 13:56 ve 15:56'da çalışır: hafta içi yalnızca 15:56, hafta sonu yalnızca 13:56 çalışması paylaşır. `ozel: true` kayıtlar atlanır.
+Zamanlanmış görev her gün 13:56 ve 15:56'da çalışır: hafta içi yalnızca 15:56, hafta sonu yalnızca 13:56 çalışması paylaşır. `ozel: true` kayıtlar atlanır. **30 Aralık 2026'dan beri kapalı:** kullanıcı bilgi içeriklerini erteledi, her gün bir film paylaşılıyor. `ertelendi: true` kayıtlar yeni tarih verilmeden paylaşılmaz; haftalık hazırlık görevi de kapalı.
 
 3B hikâye filmleri bu akışın dışındadır: ayrı, tek seferlik görevle 20:00'de kapak görseliyle paylaşılır ve plan.json'a paylaşıldıktan sonra yazılır. Aynı gün hem gündüz gönderisi hem film çıkabilir.
 
