@@ -91,7 +91,7 @@ def durum(i):
         mod('yuva'); IS['ana'].energy = 3000; goster(MUT, NINE[0], DUR[0], ILK); k2 = .5 < u < 1.0 or 1.15 < u < 2.35; ta(NINE, 1.6, -2.4, t, bas=(.10,-.05,-.30), k=(-1.15,-.6), rz=-.25, z=.05); yuz(NINE, 'kapali' if kp else ('mutlu' if u > 2.0 else 'acik'), 'konus' if k2 and kon() else 'gul')
         ta(DUR, -1.6, -2.8, t, bas=(-.02,.0,.34), k=(-.7,-1.1), rz=.25, z=0); yuz(DUR, 'saskin' if 1.2 < u < 2.2 else ('kapali' if kr else 'acik'), 'o' if 1.3 < u < 2.1 else 'gul', 'kas_uz' if u > 2.2 else None); serbest(ILK, (-.02,-4.0,2.75+.03*math.sin(u*2)), (1.25,0,.05), .62)
     else:
-        mod('yuva'); IS['ana'].energy = 3100; goster(MUT, NINE[0], DUR[0]); sr = ys((u-.1)/.7); ta(NINE, 1.6, -2.0-.5*sr, t, bas=(.12,-.22*sr,-.30+.20*sr), k=(-1.0,-.4), rz=-.25+.12*sr, z=.05); NINE[2][-1].rotation_euler = (-1.0-.15*sr,0,.45*sr); yuz(NINE, 'mutlu' if u > .5 else 'acik', 'gul')
-        ta(DUR, -1.6+1.2*sr, -2.8-.55*sr, t, bas=(-.02,.22*sr,.34-.22*sr), k=(-.7,-.9), rz=.25-.15*sr, z=.05*sr); DUR[2][1].rotation_euler = (-.9-.2*sr,0,-.35*sr); yuz(DUR, 'mutlu' if u > .5 else 'acik', 'gul'); gorunur(KOL, True); KOL.location = (4.6,2.0,0); KOL.rotation_euler = (0,0,-.5)
+        mod('yuva'); IS['ana'].energy = 3100; goster(MUT, NINE[0], DUR[0]); sr = ys((u-.1)/.7); ta(NINE, 1.6-.3*sr, -2.0-.4*sr, t, bas=(.12,-.22*sr,-.30+.20*sr), k=(-1.0,-.4), rz=-.25+.12*sr, z=.05); NINE[2][-1].rotation_euler = (-1.0-.15*sr,0,.45*sr); yuz(NINE, 'mutlu' if u > .5 else 'acik', 'gul')
+        ta(DUR, -1.6+.47*sr, -2.8-.75*sr, t, bas=(-.02,.22*sr,.34-.22*sr), k=(-.7,-.9), rz=.25-.15*sr, z=.05*sr); DUR[2][1].rotation_euler = (-.9-.2*sr,0,-.35*sr); yuz(DUR, 'mutlu' if u > .5 else 'acik', 'gul'); gorunur(KOL, True); KOL.location = (4.6,2.0,0); KOL.rotation_euler = (0,0,-.5)
     kes('bas', bas); hx, hy, hz_, H, az, el_, fs = ara(u, YOL[ad]); kamera((hx,hy,hz_), H, az, el_, fs, f)
 if __name__ == '__main__': uret(durum, N)
