@@ -11,6 +11,14 @@ elif AD == 'isim':                                           # duvarda iki isim,
         elif 6.5 < z < 9.4: o.hide_render = True
 elif AD == 'kurabiye':                                       # babaanne, Duru ve ilk yıldız
     m.durum(k('duru', 2.75)); m.serbest(m.ILK, (-.05,-4.3,2.45), (1.35,0,.08), .95); m.ta(m.NINE, 1.45, -2.4, 0, bas=(.04,-.08,-.10), k=(-1.1,-.5), rz=-.15, z=.1); m.yuz(m.NINE, 'mutlu', 'gul'); m.ta(m.DUR, -1.6, -2.8, 0, bas=(0,.08,.14), k=(-.6,-1.1), rz=.15, z=.15); m.yuz(m.DUR, 'mutlu', 'gul'); m.kamera((0,-3,4.15), 13.4, 0, 4, 10)
+elif AD == 'sehir':                                          # balkonda kar yağdıran baba kız
+    m.durum(k('yagdir', 3.05)); m.kamera((.2,-1.5,m.B1+4.5), 14.6, 2, 0, 20)
+elif AD == 'tren':                                           # rayın başında iki çocuk
+    m.durum(k('cocuk', 4.3)); m.gorunur(m.RAY, False); m.gorunur(m.VAG, False); [setattr(o, 'hide_render', True) for o in m.DMN]; m.serbest(m.TRN, (-.15,-3.0,1.15), (0,0,-.12), 1.0); m.suru(0); m.kamera((0,-1.8,2.95), 12.6, 0, 5, 18)
+elif AD == 'kulak':                                          # Masal ile Minnoş, ikisinin de kulağında mor cihaz
+    m.durum(k('saril', 2.3)); m.gorunur(m.ANN[0], False); m.yuz(m.MAS, 'mutlu', 'gul'); m.kamera((.25,-1,4.6), 12.6, 1, 3, 16)
+elif AD == 'at':                                             # tahtanın iki yanında dede ve torun
+    m.durum(k('otur_', 4.75)); m.dede(0, (.06,0,.05), (-.55,-.55), 'mutlu', 'gul'); m.kamera((0,-1.8,4.4), 15.2, 0, 7, 18)
 else:                                                        # suçüstü: tablada Pamuk, tepesinde spagetti
     m.durum(k('yaka', .95)); m.POK.rotation_euler = (0,.14,0); [setattr(o, 'hide_render', n != 'acik') for n, o in m.POL.items()]; m.kamera((.1,-6.0,4.45), 8.6, 0, 7, 10)
 m.uret_kapak()
