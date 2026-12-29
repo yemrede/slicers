@@ -77,3 +77,14 @@ Seri adı: **3Dükkanı Hikayeleri** (hikâye filmleri: yılbaşı, Dedemin Rady
 ## Beğen + takip et kartı (hikâye filmleri)
 
 Her hikâye filminde, anlatımın sustuğu "baskı" sahnesinde bir kez görünür: `video3d/takip.js` (görüntü), `video3d/takip_ses.py` (ses). Montaj dosyasında `const TK = require('./takip.js')(başlangıç_sn, 'normal' | 'kisa')`. Kart y 250–426 aralığındadır; o anda karakterlerin gözlerini kapatmadığını önizlemeyle kontrol et.
+
+## Ortak film altyapısı (Aya Merdiven, Duvardaki İsim, Babaannemin Kurabiyesi, Suçlu Kim?)
+
+`video3d/film.py` ortak sahne, ışık, kamera ve render döngüsüdür. Her film kendi `video3d/<film>.py` dosyasında sahnelerini ve `durum(i)` işlevini yazar. `<film>`: `ay`, `isim`, `kurabiye`, `suclu`.
+
+1. Doku klasörü: `outfit800.ttf` (Outfit, kalınlık 800) ve filmin çizimi (`marka/cizim-<film>.png` kopyası `<film>.png` adıyla; kurabiye için ayrıca `kurabiye2.png`).
+2. Kareler: `python <film>.py <doku> <kareler>` (yarıda kalırsa aynı komut kaldığı yerden sürer; ikinci süreci `RD_TERS=1` ile sondan başlat). Deneme: üçüncü değer kare numaraları, `RD_OLCEK=35`.
+3. Ses: `python3 <film>_ses.py` (çalgılar ve karışım `ses_ortak.py` içinde).
+4. Montaj: `node hikaye.js <film> <kareler> <çıktı.mp4>`. Alt yazılar, takip kartı ve kapanış `hikaye_ayar.js` içindedir. Önizleme: çıktı yerine klasör, sonuna saniyeler.
+5. Kapak: `python hikaye_kapak.py <doku> <klasör> <film>`, sonra `node hikaye_kapak.js <film> <klasör> <çıktı.jpg>`.
+

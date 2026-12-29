@@ -97,7 +97,7 @@ def saat(sa, dk): AKR.rotation_euler = (0,2*PI*(sa+dk/60)/12,0); YEL.rotation_eu
 def durum(i):
     t = i/FPS; ad = [s for s in SAHNE if t >= T[s]-1e-6][-1]; u = t-T[ad]; sc.frame_set(i+1); nk.energy = 0; NOK.location = (0,-5,6); f = None; hl = None; kr = kirpik(t); kp = kirpik(t, 1.3); bas = 999; pl_.energy = 0; SEH.location = (0,3.2,0); SAAT.location = (-1.75,YD-.2,9.6); G1A.default_value, G1U.default_value, G1G.default_value = srgb('#3D5A9A'), srgb('#182A58'), .9; KAN[0].location.x = 1.62
     if ad == 'cam':
-        mod('karan'); IS['arka'].energy = 300; IS['ana'].energy = 2600; IS['dolgu'].energy = 1700; goster(DIS, DEF[0], KAR.o); KAR.at(t, (0,-3.2), 4.5, 2.6, 3, 13); nk.energy = 700; nk.color = srgb('#FFC078')[:3]; NOK.location = (-1.6,4.4,11.0)
+        mod('karan'); IS['arka'].energy = 300; IS['ana'].energy = 4300; IS['ana'].color = srgb('#C9C4F2')[:3]; IS['dolgu'].energy = 2500; IS['dolgu'].color = srgb('#D8C4DC')[:3]; goster(DIS, DEF[0], KAR.o); KAR.at(t, (0,-3.2), 4.5, 2.6, 3, 13, ac=(-.1,.72,4.35)); nk.energy = 700; nk.color = srgb('#FFC078')[:3]; NOK.location = (-1.6,4.4,11.0)
         e = ys((u-2.2)/.8); otur(DEF, .1, 1.35, t, (-.16+.30*e,.05*math.sin(u),.34*math.sin(u*1.15+.4)*(1-e)), (-1.35,-1.35), z=5.35); yuz(DEF, 'kapali' if 1.3 < u < 1.42 or 3.0 < u < 3.12 else 'acik', 'uz', 'kas_uz'); f = (0,.6,8.6)
         for s in (-1, 1): DEF[2][s].rotation_euler = (-1.75,0,s*.12)
     elif ad == 'hast':

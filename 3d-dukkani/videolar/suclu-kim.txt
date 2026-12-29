@@ -1,0 +1,18 @@
+3D baskın neden spagettiye dönüyor? Can geceye kamera kurdu ve suçluyu yakaladı. 🐈
+
+Pamuk sıcacık tablayı yatak sanmış. Senin suçlun büyük ihtimalle kedi değil, o yüzden önce şunlara bak:
+
+1️⃣ İlk katman: Tablayı temizle, yüksekliği (Z offset) ayarla. Baskı yerinden koparsa sonrası havaya basılır.
+2️⃣ Küçük taban: Dar oturan modellere 5–8 mm brim ekle.
+3️⃣ Destek: Havada başlayan yerleri dilimleyicide katman katman kontrol et.
+4️⃣ Sallanma: Yazıcıyı sağlam bir yere koy, kayışları kontrol et.
+5️⃣ Evde kedi varsa: Kapaklı kabin iyi çözüm. Nozul 200 °C'yi geçer, tabla da yakar. Patileri uzak tut.
+
+⚠️ Kabinde PLA basıyorsan içerisi fazla ısınmasın, kapağı biraz aralık bırak. Elektronik kısım hava alsın.
+
+📌 Kaydet, bir dahaki spagettide aç bak.
+Peki senin baskını kim bozuyor? Suçlunun adını yaz 👇
+
+🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.
+
+#3dbaskı #3dyazıcı #spagetti #kedi #3dprinting

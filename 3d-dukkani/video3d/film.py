@@ -108,7 +108,9 @@ class Taneler:                                                # kar, havai fişe
     def koy(s, P, R): V = (np.asarray(P)[:,None,:]+s.v[None]*np.broadcast_to(np.asarray(R, float), (s.n,))[:,None,None]).reshape(-1).astype(np.float32); s.o.data.vertices.foreach_set('co', V); s.o.data.update()
 class Kar(Taneler):                                           # kutu içinde süzülen kar (merkez, yarı genişlik x,y; z0-z1)
     def __init__(s, n=190, r=.042): super().__init__(n, isik_bul('kart', '#F4F8FF', .55), 'kar_t'); g = np.random.default_rng(3); s.a = g.random((n,3)); s.r = r*(.6+.8*g.random(n)); s.h = .8+.5*g.random(n)
-    def at(s, t, m, gx, gy, z0, z1, hiz=1.3): z = (s.a[:,2]-t*hiz*s.h/(z1-z0)) % 1; s.koy(np.stack([m[0]+(s.a[:,0]*2-1)*gx+.25*np.sin(t*1.3+s.a[:,1]*20), m[1]+(s.a[:,1]*2-1)*gy, z0+z*(z1-z0)], 1), s.r)
+    def at(s, t, m, gx, gy, z0, z1, hiz=1.3, ac=None):         # ac: (x, yarı genişlik, alt z) yüzün önü açık kalsın
+        z = z0+((s.a[:,2]-t*hiz*s.h/(z1-z0)) % 1)*(z1-z0); x = m[0]+(s.a[:,0]*2-1)*gx+.25*np.sin(t*1.3+s.a[:,1]*20)
+        s.koy(np.stack([x, m[1]+(s.a[:,1]*2-1)*gy, z], 1), s.r if ac is None else s.r*np.clip(np.maximum(np.abs(x-ac[0])-ac[1], ac[2]-z)/.3, 0, 1))
 def isikli_mat(ad, renk, guc=1.):                             # duvara düşen ışık: arkasındaki rengin üstüne eklenir
     m = bpy.data.materials.new(ad); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); nn = nt.nodes.new; em = nn('ShaderNodeEmission'); em.inputs[0].default_value = srgb(renk); em.inputs[1].default_value = guc
     tr = nn('ShaderNodeBsdfTransparent'); ad_ = nn('ShaderNodeAddShader'); o = nn('ShaderNodeOutputMaterial'); nt.links.new(em.outputs[0], ad_.inputs[0]); nt.links.new(tr.outputs[0], ad_.inputs[1]); nt.links.new(ad_.outputs[0], o.inputs[0]); return m, em.inputs[1]

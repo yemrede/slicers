@@ -56,6 +56,8 @@ def insan(ad, boy, kiyafet, kiyafet2, sac, tip, ten=TEN):
     Y['o'] = kure(AGIZ, .13, (0,-1.36,-.62), (1,.5,1.15), seg=20); Y['o'].parent = B
     Y['konus'] = kure(AGIZ, .3, (0,-1.24,-.6), (1,.5,.68), seg=24); Y['konus'].parent = B
     KSM = mat(ad+'kas', sac, 0, .6); Y['kas_uz'] = birles([boru(KSM, [(s*.3,-1.36,.56),(s*.52,-1.36,.5),(s*.74,-1.26,.38)], .05) for s in (-1, 1)], ad+'_kasuz', B)
+    Y['duz'] = birles([boru(AGIZ, [(-.20+i*.05, -1.37-.03*(1-((i-4)/4)**2)+d, zz-.10-.03*(1-((i-4)/4)**2)) for i in range(9)], .05)], ad+'_duz', B)
+    Y['kas_kiz'] = birles([boru(KSM, [(s*.26,-1.40,.40),(s*.50,-1.38,.50),(s*.76,-1.26,.56)], .06) for s in (-1, 1)], ad+'_kaskiz', B)
     K = {}
     for s in (-1, 1): K[s] = birles([boru(G, [(0,0,0),(s*.35,0,-.9),(s*.5,-.1,-1.75)], .38), kure(ten, .42, (s*.53,-.12,-2.05), seg=24)], f'{ad}_kol{s}', A, (s*1.05,0,3.65))
     A.scale = (boy,)*3; return A, B, K, Y
