@@ -327,7 +327,7 @@
       "aciklama": "3D yazıcıyla köpek yürüteci yapılır mı? Yapılır. Pati de böyle koştu. 🐾\n\nMert onu karda buldu, arka ayakları tutmuyordu. Babasıyla ölçtüler, çizdiler, bastılar. İlk deneme devrildi. Tekerlekleri biraz daha açtılar ve Pati koştu.\n\nSen de bir dosta yardım etmek istersen:\n1️⃣ Önce veteriner: Yürüteç ona uygun mu, ölçüsü nasıl alınmalı, birlikte bakın.\n2️⃣ Sıfırdan çizmek zorunda değilsin. \"dog wheelchair\" diye arayınca ücretsiz, ölçüye göre ayarlanan modeller çıkıyor.\n3️⃣ Gövdeyi PETG gibi dayanıklı, lastikleri TPU gibi esnek filamentle bas.\n4️⃣ Kayışı ve kemeri hazır al, tene değen yerleri yumuşak malzemeyle kapla.\n5️⃣ Evde, birkaç dakikalık denemelerle başla. Yanından ayrılma.\n\n💡 Devriliyorsa tekerlek aralığına bak: Aralık açıldıkça yana devrilmesi zorlaşır.\n\n⚠️ Bu bir canlandırma, tıbbi tarif değil. Arka ayaklarda ani güçsüzlük acildir, hemen veterinere götür.\n\n📌 Kaydet, belki bir dost için lazım olur.\nSenin dostunun adı ne? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #köpek #engellidostlar",
       "kapak": "gonderiler/kapak/patinin-tekerlekleri.jpg",
       "dosya": "videolar/2026-12-26-pati.mp4",
-      "not": "26 Aralık 20:02 paylaşımı hesaptan kalktı; 29 Aralık 20:00 ayrı zamanlanmış görev yeniden paylaşır."
+      "not": "29 Aralık 16:00'da ayrı görevle paylaşılacak"
     },
     {
       "tarih": "2026-12-29",
@@ -365,7 +365,9 @@
       },
       "aciklama": "Parçaların arasında örümcek ağı gibi iplikler mi var? 🕸️ Buna stringing deniyor.\n\n4 adımda çöz:\n1️⃣ Geri çekme: direct drive 0,5–1 mm, bowden 4–6 mm\n2️⃣ Geri çekme hızı 35–45 mm/s\n3️⃣ Nozul sıcaklığını 5–10°C düşür\n4️⃣ Filamenti kurut (PLA 45–50°C, 4–6 saat)\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSende en çok ip çeken filament hangisi? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #stringing #filament",
       "kapak_ms": 1500,
-      "sesli": true
+      "sesli": true,
+      "ozel": true,
+      "not": "29 Aralık 20:00'de ayrı görevle paylaşılacak (16:00'yı Pati filmi aldı)"
     },
     {
       "tarih": "2026-12-30",
