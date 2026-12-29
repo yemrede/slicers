@@ -29,10 +29,10 @@ module.exports = {
     { a: 29.9, b: 32.7, h: 'Duvarda bir isim<br>daha vardı: <em>Mert</em>' },
     { a: 33.2, b: 35.4, h: '“Önce <em>sen</em> vardın.' },
     { a: 35.6, b: 37.9, h: 'O, <em>senin yanına</em><br>geliyor.”' }] },
-  kurabiye: { n: 1003, son: 41.8, dur: 47.2, tk: 16.5, iz: 975, izk: 'width:560px;left:-85px;top:-300px', renk: '#FFD9A0',
+  kurabiye: { n: 1003, son: 41.8, dur: 47.2, tk: 16.5, iz: 975, izk: 'width:500px;left:-45px;top:-190px', renk: '#FFD9A0',
     ust: 'Sen hangi tadı', bas: 'yeniden<br><b>bulmak isterdin?</b>', alt: 'Yorumlara yaz', s: [
     { a: 0, b: 3.5, k: 1, h: 'Babaannem artık<br><em>adımı bile unutuyor.</em>' },
-    { a: 4.2, b: 7.0, h: 'Eski defterinde<br><em>bir çizim buldum.</em>' },
+    { a: 4.2, b: 6.4, y: 200, h: 'Eski defterinde<br><em>bir çizim buldum.</em>' },
     { a: 7.55, b: 10.8, h: 'Her bayram yaptığı<br><em>gülen yıldız kurabiyesi</em>' },
     { a: 11.3, b: 13.4, h: 'Kalıbı <em>çoktan<br>kaybolmuştu.</em>' },
     { a: 13.85, b: 16.1, h: 'Ben de yenisini<br><em>çizdim, bastım.</em>' },

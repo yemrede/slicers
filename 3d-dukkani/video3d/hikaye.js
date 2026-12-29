@@ -18,12 +18,12 @@ const html = `<html><head><style>
 .iz{position:relative;width:430px;height:430px;border-radius:50%;overflow:hidden;background:#111;border:10px solid ${O}}.iz img{position:absolute;${F.izk}}
 #out .hp{font:700 54px Outfit;color:${F.renk};letter-spacing:-.6px;text-align:center}#out .c{font:600 44px Outfit;color:#D9D6CE;text-align:center}#out .l{font:700 32px 'JetBrains Mono';color:${O};letter-spacing:2px}
 </style></head><body><img id="bg"><div class="g" id="g1"></div>
-${S.map((s, i) => `<div class="s ${s.k ? 'k' : ''}" id="s${i}">${s.no ? `<div class="no">${s.no}</div>` : ''}<h1>${s.h}</h1></div>`).join('')}
+${S.map((s, i) => `<div class="s ${s.k ? 'k' : ''}" id="s${i}"${s.y ? ` style="bottom:auto;top:${s.y}px"` : ''}>${s.y ? `<div style="position:absolute;left:-60px;right:-60px;top:${-s.y-60}px;height:${s.y+520}px;z-index:-1;background:linear-gradient(180deg,rgba(18,12,10,.78),rgba(18,12,10,.62) 60%,rgba(18,12,10,0))"></div>` : ''}${s.no ? `<div class="no">${s.no}</div>` : ''}<h1>${s.h}</h1></div>`).join('')}
 ${(F.ek || []).map((e, i) => `<div class="rec" id="r${i}"><i></i>KAYIT<b>${e.h}</b></div>`).join('')}
 ${TK.html}<div id="out"><div class="iz"><img src="data:image/jpeg;base64,${fs.existsSync(kare(F.iz)) ? b64(kare(F.iz)) : ''}"></div>${F.ust ? `<div class="hp">${F.ust}</div>` : ''}<h2>${F.bas}</h2><div class="c" id="alt">${F.alt}</div><div class="l">@3DUKKANIMIZ</div>${require('./seri_tabela.js')(300)}</div>
 <script>const S=${JSON.stringify(S)},Z=${F.son},G=${F.gec || 0},E=${JSON.stringify(F.ek || [])},cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3);
 window.ciz=t=>{S.forEach((s,i)=>{const g=s.k?1:eo((t-s.a)/.45),c=1-cl((t-s.b+.2)/.2),e=document.getElementById('s'+i);e.style.opacity=t<s.a&&!s.k?0:g*c;e.style.transform='translateY('+(1-g)*40+'px)'});
-document.getElementById('g1').style.opacity=Math.max(...S.map(s=>(s.k?1:cl((t-s.a+.3)/.4))*(1-cl((t-s.b)/.5))));
+document.getElementById('g1').style.opacity=Math.max(...S.map(s=>s.y?0:(s.k?1:cl((t-s.a+.3)/.4))*(1-cl((t-s.b)/.5))));
 E.forEach((e,i)=>{const r=document.getElementById('r'+i);r.style.opacity=t>=e.a&&t<e.b?1:0;r.children[0].style.opacity=(t*1.6)%1<.6?1:.15});const q=eo((t-Z+.12)/.5);document.getElementById('out').style.clipPath='inset('+(1-q)*100+'% 0 0 0)';const u=eo((t-Z-.35)/.4),d=document.querySelector('.iz');d.style.opacity=u;d.style.transform='scale('+(.8+.2*u)+')';if(G)document.getElementById('alt').style.opacity=eo((t-G)/.4)};${TK.js}</script></body></html>`;
 (async () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'hk-')), br = await chromium.launch();
