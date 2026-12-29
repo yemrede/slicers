@@ -101,7 +101,7 @@ def durum(i):
         e = ys((u-2.2)/.8); otur(DEF, .1, 1.35, t, (-.16+.30*e,.05*math.sin(u),.34*math.sin(u*1.15+.4)*(1-e)), (-1.35,-1.35), z=5.35); yuz(DEF, 'kapali' if 1.3 < u < 1.42 or 3.0 < u < 3.12 else 'acik', 'uz', 'kas_uz'); f = (0,.6,8.6)
         for s in (-1, 1): DEF[2][s].rotation_euler = (-1.75,0,s*.12)
     elif ad == 'hast':
-        mod('hastane'); goster(HST, ANNE[0]); e = ys((u-1.35)/.7); otur(ANNE, -1.0, -4.6, t, (.10*(1-e)-.16*e,-.05,.12+1.0*e), (-.75,-.95), rz=.05+.35*e); kiyafet(False); yuz(ANNE, 'kapali' if .8 < u < .92 or 2.75 < u < 2.87 else 'acik', 'gul' if u > .95 else 'uz')
+        mod('hastane'); goster(HST, ANNE[0]); e = ys((u-1.35)/.7); otur(ANNE, -1.0, -4.6, t, (.10*(1-e)-.16*e,-.05,.12+.46*e), (-.75,-.95), rz=.05+.27*e); kiyafet(False); yuz(ANNE, 'kapali' if .8 < u < .92 or 2.75 < u < 2.87 else 'acik', 'gul' if u > .95 else 'uz')
         nk.energy = 160*e; nk.color = srgb('#FFF0CC')[:3]; NOK.location = (1.6,-5.4,7.4)
     elif ad == 'ay':
         mod('yuva'); IS['ana'].energy = 1900; goster(SAL, DEF[0], BABA[0]); e = ys((u-.9)/.5)*(1-ys((u-3.75)/.5)); ks = u > .25 and u < 3.9
@@ -129,7 +129,7 @@ def durum(i):
     else:
         k = u if ad == 'kimin' else u+5.4; mod('safak'); G1A.default_value, G1U.default_value, G1G.default_value = srgb('#F6BE96'), srgb('#7C8FCB'), .95; goster(SAL, SEH, AYL, ANNE[0], DEF[0], BABA[0], HAL); gorunur(GY, False); kiyafet(False); SEH.location = (.15,3.2,0); hl = lamba((.2,3.1,2.78), .86, 1, .05, 240)
         sr = ys((k-5.3)/.7); kn = .7 < k < 1.9; dk = 2.75 < k < 3.6 or 4.1 < k < 5.1
-        lb = 1-ys((k-1.75)/.5); otur(ANNE, 1.75+.10*sr, .4, t, (.10-.18*lb+.16*sr, -.20*sr, (-.35-.55*lb)*(1-sr)), (-.35,-.8), rz=-.55+.27*sr, z=-1.15+.95*sr, eg=.05*sr)
+        lb = 1-ys((k-1.75)/.5); otur(ANNE, 1.75+.10*sr, .4, t, (.10-.18*lb+.16*sr, -.20*sr, (-.35-.27*lb)*(1-sr)), (-.35,-.8), rz=-.55+.27*sr, z=-1.15+.95*sr, eg=.05*sr)
         a = ys(k/.4)*(1-ys((k-1.9)/.5)); ANNE[2][-1].rotation_euler = (-.6-.65*sr-.75*a,0,-.2+.42*sr); ANNE[2][1].rotation_euler = (-.7-.55*sr,0,-.40*sr); yuz(ANNE, 'mutlu' if k > 4.7 else ('kapali' if kp else 'acik'), 'konus' if kn and (k*3.3) % 1 < .55 else ('o' if 3.6 < k < 4.6 else 'gul'), None)
         otur(DEF, -1.60+2.02*sr, -.3-1.15*sr, t, (-.12+.06*sr,.24*sr,.42-.3*sr), (-.4,-.5), rz=.5-.22*sr, z=.08*abs(math.sin(k*7))*(5.3 < k < 6)); p_ = ys((k-2.6)/.4)*(1-ys((k-5.0)/.4)); DEF[2][1].rotation_euler = (-.5-.85*p_-.5*sr,0,.3*p_-.25*sr); DEF[2][-1].rotation_euler = (-.4-.5*sr,0,.3*sr); yuz(DEF, 'mutlu' if k > 5.2 else ('kapali' if kr else 'acik'), 'konus' if dk and (k*3.3) % 1 < .55 else 'gul')
         otur(BABA, -3.35, 2.6, t, (.05,.06,.35), (-.3,-.3), rz=.35); yuz(BABA, 'mutlu' if k > 4.4 else ('kapali' if kirpik(t, 2.2) else 'acik'), 'gul')
