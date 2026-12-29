@@ -1,6 +1,6 @@
 # GTA 6'yı Bitirdim: Spoilersız Değerlendirme (v4)
 
-Durum: v4 TASLAK, onay bekliyor. Kullanıcı kendi sesiyle çekecek, yatay. Kişisel anların bir kısmı taslak, kullanıcı kendi yaşadığıyla değiştirecek.
+Durum: METİN ONAYLANDI (29 Ara). Çekim kullanıcıda. Kullanıcı kendi sesiyle çekecek, yatay. Kişisel anların bir kısmı taslak, kullanıcı kendi yaşadığıyla değiştirecek.
 
 Al sana GTA! Al sana Ci Ti Ey Six! Al sana Getea Altı! (vuuh, nefes al)
 
@@ -33,3 +33,7 @@ Peki kime göre değil? Aç, on dakika ortalığı dağıt, kapat diyorsan bu oy
 Bu arada 156 saatte bitirdim dedim ya, yalan. Hikâyeyi bitirdim. Haritada hâlâ gitmediğim yer var, açmadığım kapı var, yarım bıraktığım görev var. O papağanın işi bile tam bitmedi bende! Bu oyunun net 300 saati var abi.
 
 O yüzden, bir oyuna para vereceksen ve o oyunun suyunu çıkaracaksan... o oyun bu oyun abi. Net.
+
+---
+**Başlık önerisi:** GTA 6'yı 156 Saatte Bitirdim! 😮‍💨 Alınır mı? (Spoilersız)
+**Kapak önerisi:** "156 SAAT" + kurdele "SPOILER YOK"
