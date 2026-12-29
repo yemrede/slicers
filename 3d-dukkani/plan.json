@@ -334,7 +334,7 @@
       "tur": "reels",
       "konu": "Ayar Kartı #05: Stringing (örümcek ağı)",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "kart": {
         "etiket": "Ayar kartı · #05",
         "baslik": "Baskında<br><em>örümcek ağı</em> mı var?",
@@ -367,7 +367,7 @@
       "kapak_ms": 1500,
       "sesli": true,
       "ozel": true,
-      "not": "29 Aralık 20:00'de ayrı görevle paylaşılacak (16:00'yı Pati filmi aldı)"
+      "medya_id": "4062969374529688110"
     },
     {
       "tarih": "2026-12-30",

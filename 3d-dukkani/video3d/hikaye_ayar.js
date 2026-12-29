@@ -14,7 +14,7 @@ module.exports = {
     { a: 29.95, b: 33.9, h: 'Sabah annem, evimizi<br><em>ışığından tanıdı.</em>' },
     { a: 35.0, b: 36.8, h: '“Bu ay <em>kimin?”</em>' },
     { a: 37.2, b: 39.9, h: '“Senin.<br><em>Yolunu bul diye.”</em>' }] },
-  isim: { n: 1013, son: 42.2, dur: 47.4, tk: 16.8, iz: 985, izk: 'width:440px;left:-10px;top:-150px', renk: '#FFD98A',
+  isim: { n: 1013, son: 42.2, dur: 47.4, tk: 16.8, iz: 985, izk: 'width:520px;left:-34px;top:-319px', renk: '#FFD98A',
     ust: 'Senin duvarında', bas: 'Hangi isim<br><b>yazsın?</b>', alt: 'Yorumlara yaz', s: [
     { a: 0, b: 3.5, k: 1, h: 'Kardeşi olacağını<br><em>duyunca sustu.</em>' },
     { a: 4.2, b: 7.4, h: 'Herkes soruyordu:<br><em>“Adı ne olacak?”</em>' },
