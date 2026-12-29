@@ -109,3 +109,12 @@ class Taneler:                                                # kar, havai fişe
 class Kar(Taneler):                                           # kutu içinde süzülen kar (merkez, yarı genişlik x,y; z0-z1)
     def __init__(s, n=190, r=.042): super().__init__(n, isik_bul('kart', '#F4F8FF', .55), 'kar_t'); g = np.random.default_rng(3); s.a = g.random((n,3)); s.r = r*(.6+.8*g.random(n)); s.h = .8+.5*g.random(n)
     def at(s, t, m, gx, gy, z0, z1, hiz=1.3): z = (s.a[:,2]-t*hiz*s.h/(z1-z0)) % 1; s.koy(np.stack([m[0]+(s.a[:,0]*2-1)*gx+.25*np.sin(t*1.3+s.a[:,1]*20), m[1]+(s.a[:,1]*2-1)*gy, z0+z*(z1-z0)], 1), s.r)
+def isikli_mat(ad, renk, guc=1.):                             # duvara düşen ışık: arkasındaki rengin üstüne eklenir
+    m = bpy.data.materials.new(ad); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); nn = nt.nodes.new; em = nn('ShaderNodeEmission'); em.inputs[0].default_value = srgb(renk); em.inputs[1].default_value = guc
+    tr = nn('ShaderNodeBsdfTransparent'); ad_ = nn('ShaderNodeAddShader'); o = nn('ShaderNodeOutputMaterial'); nt.links.new(em.outputs[0], ad_.inputs[0]); nt.links.new(tr.outputs[0], ad_.inputs[1]); nt.links.new(ad_.outputs[0], o.inputs[0]); return m, em.inputs[1]
+def duz(o): o.visible_shadow = o.visible_diffuse = o.visible_glossy = False; return o
+def yassi(m, P):                                              # xz düzleminde tek yüzlü şekil (ışık lekesi)
+    me = bpy.data.meshes.new('ys'); me.from_pydata([(x,0,z) for x, z in P], [], [tuple(range(len(P)))]); me.materials.append(m); o = bpy.data.objects.new('ys', me); sc.collection.objects.link(o); return duz(o)
+def yassi_yazi(m, s, boy, kal=0.):                            # xz düzleminde düz yazı; kal: dış hattı genişletir (yumuşak kenar için)
+    cu = bpy.data.curves.new('yy', 'FONT'); cu.body = s; cu.font = bpy.data.fonts.load(os.path.join(DOK, 'outfit800.ttf'), check_existing=True); cu.size = boy; cu.space_character = 1.10; cu.offset = kal; cu.align_x = 'CENTER'; cu.align_y = 'CENTER'; cu.fill_mode = 'FRONT'; cu.dimensions = '2D'
+    o = bpy.data.objects.new('yy', cu); sc.collection.objects.link(o); bpy.ops.object.select_all(action='DESELECT'); o.select_set(True); bpy.context.view_layer.objects.active = o; bpy.ops.object.convert(target='MESH'); o = bpy.context.object; o.data.materials.clear(); o.data.materials.append(m); uygula(o, DIK); return duz(o)
