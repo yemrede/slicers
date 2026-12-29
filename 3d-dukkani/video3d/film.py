@@ -80,6 +80,8 @@ def ara(t, Y):
     for a, b in zip(Y, Y[1:]):
         if t <= b[0]: u = ys((t-a[0])/(b[0]-a[0])); return [p+(q-p)*u for p, q in zip(a[1:], b[1:])]
     return list(Y[-1][1:])
+def ic_dolu(m, col, g=.62):                                  # yarım baskıya üstten bakınca içi boş değil, basılan katman gibi görünsün
+    nt = m.node_tree; ge = nt.nodes.new('ShaderNodeNewGeometry'); mu = nt.nodes.new('ShaderNodeMath'); mu.operation = 'MULTIPLY'; mu.inputs[1].default_value = g; p = nt.nodes['Principled BSDF']; p.inputs['Emission Color'].default_value = srgb(col); nt.links.new(ge.outputs['Backfacing'], mu.inputs[0]); nt.links.new(mu.outputs[0], p.inputs['Emission Strength']); return m
 def gosterici(HEP, kol=()):                                   # sahnede yalnız verilenleri göster; kol: elde tutulan, karakterle açılmaması gerekenler
     def goster(*L):
         for o in HEP: gorunur(o, False)
