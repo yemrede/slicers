@@ -1,4 +1,4 @@
-# Hikâye üçlüsü (30 Ara) — DURUM: ONAY BEKLİYOR, seslendirilmedi
+# Hikâye üçlüsü (30 Ara) — DURUM: METİN ONAYLANDI, NİL İLE SESLENDİRİLDİ (41 / 39 / 40 sn). Video yapılmadı.
 Ses: Nil. Hedef 35-40 sn. Kapanış cümlesi yok. Seslendirmede GTA 6 = "Ci Ti Ey Six" (Six'te).
 
 ## 1) Lucia, Mandy'yi Yakalarsa!
