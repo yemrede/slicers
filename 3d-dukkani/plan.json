@@ -373,7 +373,7 @@
       "tarih": "2026-12-30",
       "tur": "reels",
       "konu": "Nozul çapı rehberi: 0,2 / 0,4 / 0,6 / 0,8",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Donanım rehberi",
@@ -407,7 +407,7 @@
       "kapak_ms": 1500,
       "sesli": true,
       "ertelendi": true,
-      "not": "30 Aralık: kullanıcı bilgi içeriklerini erteledi (öncesinde onaylıydı). Yeni tarih verilmeden paylaşılmaz."
+      "not": "30 Aralık: kullanıcı bilgi videolarını yeniden 16:00'ya aldı; günlük görev paylaşır"
     },
     {
       "tarih": "2026-12-30",
@@ -476,7 +476,7 @@
       "tarih": "2027-01-01",
       "tur": "reels",
       "konu": "Yılbaşında yazıcı mı geldi? 5 altın kural",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Yeni başlayanlar",
@@ -509,7 +509,7 @@
       "kapak_ms": 1500,
       "sesli": true,
       "ertelendi": true,
-      "not": "30 Aralık: kullanıcı bilgi içeriklerini erteledi (öncesinde onaylıydı). Yeni tarih verilmeden paylaşılmaz."
+      "not": "30 Aralık: kullanıcı bilgi videolarını yeniden 16:00'ya aldı; günlük görev paylaşır"
     },
     {
       "tarih": "2027-01-01",
@@ -527,7 +527,7 @@
       "tarih": "2027-01-02",
       "tur": "reels",
       "konu": "Ayar Kartı #06: Warping (köşe kalkması)",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Ayar kartı · #06",
@@ -566,7 +566,7 @@
       "kapak_ms": 1500,
       "sesli": true,
       "ertelendi": true,
-      "not": "30 Aralık: kullanıcı bilgi içeriklerini erteledi (öncesinde onaylıydı). Yeni tarih verilmeden paylaşılmaz."
+      "not": "30 Aralık: kullanıcı bilgi videolarını yeniden 16:00'ya aldı; günlük görev paylaşır"
     },
     {
       "tarih": "2027-01-02",
@@ -636,7 +636,7 @@
       "tarih": "2027-01-04",
       "tur": "reels",
       "konu": "Dükkân Hesabı #02: Fiyatlandırma 3 yöntem",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "kart": {
         "etiket": "Dükkân hesabı · #02",
@@ -665,7 +665,7 @@
       "kapak_ms": 1500,
       "sesli": true,
       "ertelendi": true,
-      "not": "30 Aralık: kullanıcı bilgi içeriklerini erteledi (öncesinde onaylıydı). Yeni tarih verilmeden paylaşılmaz."
+      "not": "30 Aralık: kullanıcı bilgi videolarını yeniden 16:00'ya aldı; günlük görev paylaşır"
     },
     {
       "tarih": "2027-01-04",
