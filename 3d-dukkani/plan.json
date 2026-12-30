@@ -374,7 +374,7 @@
       "tur": "reels",
       "konu": "Nozul çapı rehberi: 0,2 / 0,4 / 0,6 / 0,8",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "kart": {
         "etiket": "Donanım rehberi",
         "baslik": "Hangi <em>nozul çapı</em>?",
@@ -405,8 +405,7 @@
       },
       "aciklama": "Hangi nozul çapını kullanmalısın? 🔩\n\n🔹 0,2 mm: ince detay, minyatür, çok yavaş\n🔹 0,4 mm: standart, hız ve detay dengesi\n🔹 0,6 mm: hızlı ve daha sağlam parçalar\n🔹 0,8 mm: büyük parçalar ve vazo modu\n\nKural: katman yüksekliği nozul çapının %75'ini geçmesin.\n\n📌 Kaydet, nozul alırken lazım olacak.\nSenin yazıcında hangisi takılı? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #nozul #nozzle",
       "kapak_ms": 1500,
-      "sesli": true,
-      "not": "30 Aralık: kullanıcı bilgi videolarını yeniden 16:00'ya aldı; günlük görev paylaşır"
+      "sesli": true
     },
     {
       "tarih": "2026-12-30",
