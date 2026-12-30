@@ -1,0 +1,464 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/hikaye_uclu/Lucia_Mandy_Nil.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/hikaye_uclu/mandy/words.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "B": "/tmp/claude-0/s/794347308147/scratchpad/hik/src/B.mp4",
+  "E": "/tmp/claude-0/s/794347308147/scratchpad/hik/src/E.mp4",
+  "P": "/tmp/claude-0/s/794347308147/scratchpad/hik/src/P.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/hik/out/mandy/GTA6_Lucia_Mandy.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "P",
+   "t": 43.4,
+   "crop": [
+    600,
+    0,
+    1200
+   ],
+   "end": 1.3,
+   "eq": "eq=gamma=1.3:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 36,
+   "crop": [
+    760,
+    330,
+    700
+   ],
+   "end": 2.4,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "P",
+   "t": 47.6,
+   "crop": [
+    560,
+    60,
+    1160
+   ],
+   "end": 3.4,
+   "eq": "eq=gamma=1.3:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 17,
+   "crop": [
+    300,
+    0,
+    1200
+   ],
+   "end": 4.9,
+   "eq": "eq=gamma=1.3:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 36,
+   "crop": [
+    340,
+    60,
+    1160
+   ],
+   "end": 6.35,
+   "eq": "eq=gamma=1.2:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 47,
+   "crop": [
+    300,
+    0,
+    1200
+   ],
+   "end": 7.7,
+   "eq": "eq=gamma=1.5:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "P",
+   "t": 0.4,
+   "crop": [
+    300,
+    75,
+    1140
+   ],
+   "end": 9.05,
+   "eq": "eq=gamma=1.9:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 0.2,
+   "crop": [
+    500,
+    60,
+    1000
+   ],
+   "end": 10.05,
+   "eq": "eq=gamma=1.6:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 9.3,
+   "crop": [
+    200,
+    0,
+    1200
+   ],
+   "end": 11.2,
+   "eq": "eq=gamma=1.5:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 12,
+   "crop": [
+    300,
+    0,
+    1120
+   ],
+   "end": 12.35,
+   "eq": "eq=gamma=1.6:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 32.6,
+   "crop": [
+    300,
+    100,
+    1080
+   ],
+   "end": 13.9,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "P",
+   "t": 26,
+   "crop": [
+    440,
+    180,
+    960
+   ],
+   "end": 15.2,
+   "eq": "eq=gamma=1.5:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 34.2,
+   "crop": [
+    740,
+    300,
+    720
+   ],
+   "end": 17.3,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "P",
+   "t": 15,
+   "crop": [
+    420,
+    60,
+    1100
+   ],
+   "end": 18.5,
+   "eq": "eq=gamma=1.5:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 31.7,
+   "crop": [
+    720,
+    300,
+    760
+   ],
+   "end": 19.8,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 32.8,
+   "crop": [
+    960,
+    360,
+    960
+   ],
+   "end": 21.45,
+   "eq": "eq=gamma=1.3:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 37.1,
+   "crop": [
+    200,
+    100,
+    1040
+   ],
+   "end": 22.95,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 39.3,
+   "crop": [
+    680,
+    260,
+    780
+   ],
+   "end": 26.05,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "P",
+   "t": 41.6,
+   "crop": [
+    500,
+    0,
+    1200
+   ],
+   "end": 28.4,
+   "eq": "eq=gamma=1.4:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 43.4,
+   "crop": [
+    760,
+    320,
+    700
+   ],
+   "end": 30.4,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "E",
+   "t": 46.2,
+   "crop": [
+    820,
+    0,
+    1100
+   ],
+   "end": 31.4,
+   "eq": "eq=gamma=1.25:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "P",
+   "t": 45.6,
+   "crop": [
+    560,
+    60,
+    1160
+   ],
+   "end": 33.1,
+   "eq": "eq=gamma=1.3:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 411.5,
+   "crop": [
+    300,
+    0,
+    1200
+   ],
+   "end": 35.2,
+   "eq": "eq=gamma=1.5:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 419.4,
+   "crop": [
+    360,
+    60,
+    1200
+   ],
+   "end": 36.8,
+   "eq": "eq=gamma=1.5:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 443.2,
+   "crop": [
+    560,
+    100,
+    1100
+   ],
+   "end": 38.1,
+   "eq": "eq=gamma=1.45:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 445.8,
+   "crop": [
+    420,
+    120,
+    1060
+   ],
+   "end": 39.0,
+   "eq": "eq=gamma=1.8:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 450.2,
+   "crop": [
+    0,
+    360,
+    960
+   ],
+   "end": 39.65,
+   "eq": "eq=gamma=1.5:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 454.45,
+   "crop": [
+    700,
+    240,
+    1060
+   ],
+   "end": 40.6,
+   "eq": "eq=gamma=1.6:contrast=1.08:saturation=1.2"
+  },
+  {
+   "s": "B",
+   "t": 458,
+   "crop": [
+    420,
+    200,
+    1100
+   ],
+   "end": 41.95,
+   "eq": "eq=gamma=1.7:contrast=1.08:saturation=1.2"
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "LUCIA, MANDY'Yİ",
+   "l2": "YAKALADI!",
+   "pill": "TEK ŞANSIN VAR",
+   "red": true
+  },
+  {
+   "from": 3.4,
+   "l1": "ÇOĞU OYUNCU",
+   "l2": "KAÇIRDI!",
+   "pill": "GTA 6 · GİZLİ SAHNE",
+   "red": true
+  },
+  {
+   "from": 6.4,
+   "l1": "BÖLÜM 1 SONU",
+   "l2": "EV YANIYOR",
+   "pill": "HOME SWEET HOME"
+  },
+  {
+   "from": 9.1,
+   "l1": "KAÇMA!",
+   "l2": "SOLA GİT",
+   "pill": "ÇALILARIN ARASI"
+  },
+  {
+   "from": 12.4,
+   "l1": "MANDY",
+   "l2": "İFADE VERİYOR",
+   "pill": "POLİSE NE DİYOR?"
+  },
+  {
+   "from": 15.25,
+   "l1": "“YAKMAK İSTEDİM",
+   "l2": "YAPAMADIM”",
+   "pill": "MANDY'NİN İTİRAFI",
+   "red": true
+  },
+  {
+   "from": 19.8,
+   "l1": "ŞİMDİ",
+   "l2": "2 SEÇENEK",
+   "pill": "SEN SEÇ"
+  },
+  {
+   "from": 21.55,
+   "l1": "SEÇENEK 1/3",
+   "l2": "KONUŞ",
+   "pill": "“HAPİSHANE KARISI BU!”"
+  },
+  {
+   "from": 26.1,
+   "l1": "SEÇENEK 2/3",
+   "l2": "KIŞKIRT",
+   "pill": "“JASON'DAN UZAK DUR!”",
+   "red": true
+  },
+  {
+   "from": 30.4,
+   "l1": "FAZLA YAKLAŞMA",
+   "l2": "POLİS GELİR",
+   "pill": "4 YILDIZ",
+   "red": true
+  },
+  {
+   "from": 33.2,
+   "l1": "SEÇENEK 3/3",
+   "l2": "ASIL İNTİKAM",
+   "pill": "MANDY'NİN EVİ",
+   "red": true
+  },
+  {
+   "from": 36.9,
+   "l1": "BU GECE",
+   "l2": "ARABASI AÇIK",
+   "pill": "MANDY'NİN APOC'U"
+  },
+  {
+   "from": 39.65,
+   "l1": "ÇAL VE",
+   "l2": "KAÇ!",
+   "pill": "İNTİKAM TAMAM",
+   "red": true
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.1,
+   "type": "boom",
+   "g": 0.28
+  },
+  {
+   "t": 7,
+   "type": "boom",
+   "g": 0.2
+  },
+  {
+   "t": 12.4,
+   "type": "beep",
+   "g": 0.12
+  },
+  {
+   "t": 21.55,
+   "type": "beep",
+   "g": 0.16
+  },
+  {
+   "t": 26.1,
+   "type": "beep",
+   "g": 0.16
+  },
+  {
+   "t": 31.8,
+   "type": "boom",
+   "g": 0.24
+  },
+  {
+   "t": 33.2,
+   "type": "beep",
+   "g": 0.16
+  },
+  {
+   "t": 39.65,
+   "type": "ding",
+   "g": 0.28
+  }
+ ]
+}
