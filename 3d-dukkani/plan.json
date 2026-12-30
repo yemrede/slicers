@@ -461,6 +461,17 @@
     {
       "tarih": "2026-12-31",
       "tur": "reels",
+      "konu": "Destekler sökülmüyor (3B, Ayar Kartı #02)",
+      "onay": false,
+      "paylasildi": false,
+      "aciklama": "Destekler modele kaynak yapmış gibi yapışıyorsa sorun yazıcında değil, ayarlarında. 🛠️\n\n4 ayarla desteği tek hamlede ayırabilirsin:\n1️⃣ Üst Z mesafesi: 0,2 mm\n2️⃣ Arayüz katmanı: 2–3\n3️⃣ Destek türü: Ağaç (Tree)\n4️⃣ XY mesafesi: 0,35 mm\n\n💡 Bonus: AMS ya da çift nozulun varsa arayüzü PETG ile bas, PLA'dan kendiliğinden ayrılır.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #orcaslicer #bambulab",
+      "kapak_ms": 1500,
+      "sesli": true,
+      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
+    },
+    {
+      "tarih": "2026-12-31",
+      "tur": "reels",
       "konu": "Aya Merdiven filmi (3B, kadın anlatımlı)",
       "onay": true,
       "paylasildi": false,
@@ -619,6 +630,17 @@
     {
       "tarih": "2027-01-03",
       "tur": "reels",
+      "konu": "Bu saksı kaç TL? (3B, Dükkân Hesabı #01)",
+      "onay": false,
+      "paylasildi": false,
+      "aciklama": "3D baskı maliyeti nasıl hesaplanır? Bu saksı 34 gram, 1 saat 14 dakika sürüyor ve bize yaklaşık 37 TL'ye geliyor. 🪴\n\n🟠 Filament: 34 g × 0,80 TL = 27 TL\n🟡 Elektrik: 0,1 kW × 1,2 saat × 4 TL = 0,5 TL\n🟢 Yıpranma: 25.000 TL ÷ 5.000 saat = saatte 5 TL → 6 TL\n🔴 Fire: +%10 = 3,5 TL\n\nRakamlar örnek: kendi filament, elektrik ve yazıcı fiyatını yaz, formül aynı.\nBu satış fiyatı değil, üstüne emeğin ve kârın gelir.\n\nSen fiyatı neye göre belirliyorsun: gram mı, saat mi, adet mi? 👇\n\n📌 Kaydet, fiyat verirken lazım olacak.\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #3dbaskısatış #maliyethesaplama",
+      "kapak_ms": 1500,
+      "sesli": true,
+      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
+    },
+    {
+      "tarih": "2027-01-03",
+      "tur": "reels",
       "konu": "Kar Yağmayan Şehir filmi (3B, kadın anlatımlı)",
       "onay": true,
       "paylasildi": false,
@@ -727,6 +749,17 @@
     {
       "tarih": "2027-01-06",
       "tur": "reels",
+      "konu": "Modeli çevir: aynı askı, yarı süre (3B, Dükkân Hesabı #03)",
+      "onay": false,
+      "paylasildi": false,
+      "aciklama": "3D baskı süresi nasıl kısalır? Bazen tek yapman gereken modeli yan yatırmak. 🔄\n\nAynı kulaklık askısı, aynı ayarlar:\n🟠 Dik: 43 dakika, 10 gram, destekli\n🟢 Yan: 19 dakika, 8 gram, desteksiz\n\nÜstelik daha sağlam. Baskı en kolay katmanların arasından kopar. Yan basınca yük katmanları birbirinden ayırmaz.\n\nBasmadan önce kendine 3 şey sor:\n1️⃣ Tablaya en geniş hangi yüzü oturuyor?\n2️⃣ Altı boşta kalan yer var mı?\n3️⃣ Yük katmanları ayırıyor mu?\n\n(Süre ve gram PrusaSlicer tahmini.)\n\n📌 Kaydet, basmadan önce modeli bir kez çevir.\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #dilimleyici #prusaslicer",
+      "kapak_ms": 1500,
+      "sesli": true,
+      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
+    },
+    {
+      "tarih": "2027-01-06",
+      "tur": "reels",
       "konu": "Ayıcığın Kulağı filmi (3B, kadın anlatımlı)",
       "onay": true,
       "paylasildi": false,
@@ -739,6 +772,17 @@
     {
       "tarih": "2027-01-07",
       "tur": "reels",
+      "konu": "Üst yüzeyde delikler (3B, Ayar Kartı #07)",
+      "onay": false,
+      "paylasildi": false,
+      "aciklama": "Baskının üst yüzeyinde delikler ya da kabarcıklar mı var? 🕳️ Buna pillowing deniyor.\n\n4 ayarla çöz:\n1️⃣ Üst katman sayısını 4–6 yap\n2️⃣ Dolguyu %15'in altına düşürme\n3️⃣ Üst yüzeyde fanı %100 çalıştır (PLA)\n4️⃣ Pürüzsüz yüzey için ütülemeyi (ironing) aç\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nÜtülemeyi hiç denedin mi? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #pillowing #orcaslicer",
+      "kapak_ms": 1500,
+      "sesli": true,
+      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
+    },
+    {
+      "tarih": "2027-01-07",
+      "tur": "reels",
       "konu": "Eksik At filmi (3B, kadın anlatımlı)",
       "onay": true,
       "paylasildi": false,
@@ -747,6 +791,17 @@
       "dosya": "videolar/eksik-at.mp4",
       "aciklama": "Kayıp satranç taşı 3D baskıyla yapılır mı? Yapılır. Ama bu dedenin eksiği at değilmiş. ♞\n\nTorunu yeni atı tahtaya koydu, dedesi yine oynamadı. Sonra karşısındaki boş sandalyeyi gördü. Orada eskiden Hasan amca otururdu.\n\nSenin takımında da taş eksikse:\n\n1️⃣ Eş taşın boyunu ve taban çapını ölç. Tahtada en çok bu ikisi göze çarpar.\n2️⃣ At zor bir şekil. Sıfırdan çizmek yerine telefonla tarama yapabilir ya da kullanım izni olan hazır bir modeli ölçüne getirebilirsin.\n3️⃣ 0,12 mm katman yüksekliği yüz ve yele ayrıntısını daha iyi gösterir.\n4️⃣ Tabanın içine boşluk bırak, baskıdan sonra bir somun yapıştır. Taş ağırlaşır, devrilmez.\n5️⃣ Altına keçe yapıştır: tahtayı çizmez, sesi de güzelleşir.\n\n🧡 Bazen en güzel hamle, karşısına oturmaktır.\n\n📌 Kaydet, bu pazar bir büyüğünün karşısına otur.\nPeki sen, kimin karşısına oturmak isterdin? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #satranç #dedetorun #3dyazıcı #aile",
       "not": "Kullanıcı filmi izleyip onayladı (30 Aralık); 7 Ocak 20:00 için zamanlandı"
+    },
+    {
+      "tarih": "2027-01-08",
+      "tur": "reels",
+      "konu": "Vazo modu (3B, Dükkân Hesabı #04)",
+      "onay": false,
+      "paylasildi": false,
+      "aciklama": "Vazo modu nedir? Aynı vazoyu 34 gram yerine 8 gramla basmanın yolu. 🌾\n\nNozul hiç durmadan döner ve tek bir duvarı sarmal çizerek yükselir. Dikiş izi yok, dolgu yok, üst katman yok.\n\n⚙️ Dilimleyicide \"Spiral vazo\" kutucuğunu aç.\n\n⚠️ Bilmen gerekenler:\n• Duvar tek hat, su sızdırabilir. Kuru çiçek için birebir.\n• Üstü kapalı ya da çok parçalı modellerde çalışmaz.\n• Daha sağlam olsun istersen 0,6 mm nozul kullan.\n\n(Gramlar PrusaSlicer tahmini, normal baskıda 2 mm duvar.)\n\n📌 Kaydet, bir sonraki vazoda dene.\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #vazomodu #spiralvazo",
+      "kapak_ms": 1500,
+      "sesli": true,
+      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
     },
     {
       "tarih": "2027-01-08",

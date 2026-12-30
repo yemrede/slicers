@@ -29,7 +29,7 @@ def durum(i):
     for o, *_ in DM: o.hide_render = True
     cg.hide_render = t < 24.55; T1.yaz(8.4); T2.yaz(33.7); V1.rotation_euler = V2.rotation_euler = (0,0,0)
     if a_:
-        d = ys((t-2.3)/.9); T2.o.location = (2.95+7*(1-d),0,0); V1.location = (-2.95,.25,UST); V2.location = (2.95+7*(1-d),.25,UST); V1.rotation_euler = V2.rotation_euler = (0,0,.3*t); kamera((-2.95*(1-d),0,4.85), 23.6+.6*d-.4*ys((t-3)/5), -7+11*t/8.5, 12, 5.6)
+        d = ys((t-2.3)/.9); T2.o.location = (2.95+7*(1-d),0,0); V1.location = (-2.95,.25,UST); V2.location = (2.95+7*(1-d),.25,UST); V1.rotation_euler = V2.rotation_euler = (0,0,.3*t); kamera((-2.95*(1-d),0,4.6), 23.6+.6*d-.4*ys((t-3)/5), -7+11*t/8.5, 12, 5.6)
     elif b_:
         V1.location = (0,0,0); q = (t-8.6)/5.0; z = 1.2+88.4*max(0, min(1, .30+.70*q)); p, e = uc(min(z, 89.6), -PI/2+(t-8.45)*2*PI*1.15)
         if q < 1: ESK.default_value = e; NZ.location = (p[0],p[1],p[2])

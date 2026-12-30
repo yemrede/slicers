@@ -20,7 +20,7 @@ def durum(i):
     if not f3:
         A.location = (-2.95,0,0); B.location = (2.95,0,0)
         if t < 10.6: u = t/10.6; kamera((0,0,2.9), 21.6-1.0*u, -9+15*u, 30-6*ys((t-7.7)/2), 6)
-        elif t < 14.85: u = (t-10.6)/4.25; kamera((-2.7,0,2.7), 16.4-1.4*u, 22+12*u, 15, 5.6)
+        elif t < 14.85: u = (t-10.6)/4.25; kamera((-2.7,0,3.4), 17.6-1.2*u, 22+12*u, 15, 5.6)
         elif t < 17.55:
             u = (t-14.85)/2.7; q = 1-ys((t-14.95)/.75); Bm.rotation_euler = (-PI/2*q,0,0); Bm.location = (0,0,3.5*q+1.2*math.sin(PI*q)); kamera((3.0,0,1.6), 15.6-1.0*u, -16+14*u, 30, 5.6)
         else: u = (t-17.55)/3.9; kamera((0,0,2.7), 21.2-.6*u, 7-12*u, 32, 6)
@@ -28,6 +28,6 @@ def durum(i):
         u = t-21.45; A.location = (-2.7,0,2.2); B.location = (2.7-.0,0,2.2); Bm.rotation_euler = (-PI/2,0,0); Bm.location = (0,0,3.5)
         in_ = ys(u/.7); k = max(0, t-23.6); dus = min(k*k*7, 9.) if k > 0 else 0; sal = .02*math.sin(t*5)
         wx = 1.0; W1.location = (-2.7+wx, -3.2*min(k*1.6,1), 2.2+3.85-1.2+2.5*(1-in_)-dus); W2.location = (2.7+wx, 0, 2.2+3.85-1.2+2.5*(1-in_)); W1.rotation_euler = W2.rotation_euler = (0,sal,0)
-        ge_ = .05*ys((t-23.1)/.5); Aa.location = (.5*min(k*2,1)+.02*(ge_ > 0), -3.2*min(k*1.6,1), -ge_-dus); Aa.rotation_euler = (0, .03*ys((t-23.1)/.5)+min(k*1.3,.9), 0); kamera((-.25,0,4.3), 19.4-.5*ys(u/4), -14+3.0*u, 7, 6)
+        ge_ = .05*ys((t-23.1)/.5); Aa.location = (.5*min(k*2,1)+.02*(ge_ > 0), -3.2*min(k*1.6,1), -ge_-dus); Aa.rotation_euler = (0, .03*ys((t-23.1)/.5)+min(k*1.3,.9), 0); kamera((-.25,0,5.1), 20.4-.5*ys(u/4), -14+3.0*u, 7, 6)
     nokta_('kol', A.matrix_world @ Vector((.6,-1.1,2.4))); nokta_('kirik', A.matrix_world @ Vector((-1.4,-1.1,KIR))); nokta_('dik', A.matrix_world @ Vector((0,0,7.3))); nokta_('yan', B.matrix_world @ Vector((0,0,2.4)))
 if __name__ == '__main__': cek(durum, N)
