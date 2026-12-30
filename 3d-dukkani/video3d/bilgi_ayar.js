@@ -5,7 +5,7 @@ module.exports = {
   destek: { n: 694, et: 'Ayar Kartı #02', kay: 25.55, kart: 'Destek ayarı', ozet: [['Üst Z mesafesi', '0,2 mm'], ['Arayüz katmanı', '3']], gec: [5.6, 11.8, 18.5, 23.4, 25.5],
     m: [['sıfır virgül iki milimetre', '0,2 mm'], ['üç', '3']],
     h: [[0, 5.6, 'Destekler<br><b>sökülmüyor</b> mu?'], [5.6, 11.75, 'Sorun<br><b>aradaki boşlukta</b>'], [11.75, 22.45, panel('Dilimleyici › Destek', satir('Üst Z mesafesi', d(13.8, '0 mm', '0,2 mm')), satir('Üst arayüz katmanı', d(19.7, '0', '3')))], [22.45, 25.55, 'Tek hamlede<br><b>ayrılıyor</b>']],
-    e: [{ a: 8.9, b: 11.7, t: 'Boşluk 0 mm', p: 'ust', x: 540, y: 900, c: 'k' }, { a: 14.4, b: 18.3, t: '0,2 mm boşluk', p: 'alt', x: 540, y: 1200, c: 't' }, { a: 19.6, b: 22.2, t: '3 arayüz katmanı', p: 'a0', x: 540, y: 1215, c: 's' }] },
+    e: [{ a: 8.9, b: 11.7, t: 'Boşluk 0 mm', p: 'ust', x: 540, y: 900, c: 'k' }, { a: 14.4, b: 18.3, t: '0,2 mm boşluk', p: [540, 1035], x: 540, y: 1200, c: 't' }, { a: 19.6, b: 22.2, t: '3 arayüz katmanı', p: 'a0', x: 540, y: 1215, c: 's' }] },
   maliyet: { n: 734, et: 'Dükkân Hesabı #01', kay: 27.15, kart: 'Bu saksı', ozet: [['Filament', 'gram × kilo fiyatı'], ['Elektrik', 'saat × 0,1 kW'], ['Yıpranma', 'saat × 5 TL'], ['Fire', '+%10']], gec: [5.5, 9.5, 13.2, 16.2, 19.4, 27.1],
     m: [['otuz dört gram', '34 gram'], ['yirmi yedi lira', '27 TL'], ['elli kuruş', '50 kuruş'], ['altı lira', '6 TL'], ['yüzde on', '%10'], ['otuz yedi lira', '37 TL']],
     h: [[0, 5.5, 'Bu saksı<br><b>kaç TL’ye</b> çıktı?'], [5.5, 19.3, panel('Baskı süresi 1 sa 14 dk · 34 g PLA', satir('Maliyet', '<i class="v sy" data-sy="5.95:27,10.95:27.5,13.6:33.7,17.3:37"></i>'))], [19.3, 21.8, 'Toplam<br><b>37 TL</b>'], [21.8, 27.15, 'Satış fiyatı<br><b>değil!</b>']],
