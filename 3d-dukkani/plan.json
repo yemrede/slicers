@@ -405,19 +405,20 @@
       },
       "aciklama": "Hangi nozul çapını kullanmalısın? 🔩\n\n🔹 0,2 mm: ince detay, minyatür, çok yavaş\n🔹 0,4 mm: standart, hız ve detay dengesi\n🔹 0,6 mm: hızlı ve daha sağlam parçalar\n🔹 0,8 mm: büyük parçalar ve vazo modu\n\nKural: katman yüksekliği nozul çapının %75'ini geçmesin.\n\n📌 Kaydet, nozul alırken lazım olacak.\nSenin yazıcında hangisi takılı? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #nozul #nozzle",
       "kapak_ms": 1500,
-      "sesli": true
+      "sesli": true,
+      "medya_id": "18036862709871632"
     },
     {
       "tarih": "2026-12-30",
       "tur": "reels",
       "konu": "Duvardaki İsim filmi (3B, kadın anlatımlı)",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "ozel": true,
       "kapak": "gonderiler/kapak/duvardaki-isim.jpg",
       "dosya": "videolar/duvardaki-isim.mp4",
       "aciklama": "İsmi duvara yansıtan gece lambası 3D yazıcıyla yapılır mı? Yapılır. Mert'inki iki isim birden yazdı. 💛\n\nKardeşi olacağını duyunca Mert sustu. Herkes bebeğin adını soruyordu, kimse ona bir şey sormuyordu. Babası da evi birazcık çevirdi.\n\nİsim yansıtan lambanın püf noktaları:\n1️⃣ Tek ve küçük bir LED kullan. Işık kaynağı ne kadar küçükse yazı o kadar net düşer.\n2️⃣ Harfleri delik olarak çiz. İ, A, O gibi harflerin içi düşmesin diye şablon (stencil) yazı tipi seç.\n3️⃣ Dış kabuğu koyu renk ya da kalın duvarla bas, ışık yalnız harflerden çıksın.\n4️⃣ Duvara uzaklığı değiştirerek yazının boyunu ayarla.\n5️⃣ Bebek odasında düşük voltajlı LED kullan, kabloyu ve küçük parçaları bebeğin uzanamayacağı yerde tut.\n\nBir de şu: Yeni bebeğe hediye alırken, abiye ve ablaya da bir şey götür. 🧡\n\n📌 Kaydet, kardeş bekleyen bir aileye gönder.\nSenin duvarında hangi isim yazsın? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #gecelambası #3dyazıcı #bebekodası #kardeş",
-      "not": "30 Aralık 20:00'de ayrı görevle paylaşılacak"
+      "medya_id": "18133784389872772"
     },
     {
       "tarih": "2026-12-31",
