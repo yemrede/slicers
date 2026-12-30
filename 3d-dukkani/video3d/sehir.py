@@ -122,7 +122,7 @@ def durum(i):
     elif ad == 'ciz':
         mod('gunduz'); goster(SAL, MSA, KGT, EL); KGT.location = (0,-6.4,2.5); nk.energy = 120; nk.color = srgb('#FFDDB4')[:3]; NOK.location = (-2.5,-8,6.5); p = cl((u+.2)/3.1); e = .97-.94*p; KGE.default_value = e if p < 1 else -1; lx = .42*math.sin(u*11)*(1-.35*abs(2*p-1)); g = ys((u-3.0)/.35); EL.location = (lx*3.3+.32, -6.4+(e-.5)*4.03-.4-g*1.2, 2.95+.03*abs(math.sin(u*22)))
     elif ad == 'baski':
-        mod('gunduz'); goster(SAL, MSA, YAZ, BAS, ECE[0], BABA[0]); kis(False); ks = .33; b0 = 2.48; YAZ.scale = (ks,)*3; YAZ.location = (0,-6.5,b0); by = b0+2.3*ks; p = cl(.06+u/4.3); ty = .8*math.sin(u*4.6)*(1-ys((u-4.1)/.4)); TAB.location.y = ty
+        mod('gunduz'); goster(SAL, MSA, YAZ, BAS, ECE[0], BABA[0]); kis(False); ks = .33; b0 = 2.48; YAZ.scale = (ks,)*3; YAZ.location = (0,-6.5,b0); by = b0+2.3*ks+.03; p = cl(.06+u/4.3); ty = .8*math.sin(u*4.6)*(1-ys((u-4.1)/.4)); TAB.location.y = ty
         serbest(BAS, (0,-6.55+ty*ks,by), (0,0,.0), 1.0); L_ = by+.32*p; bas = L_ if p < 1 else 999; KOP.location.z = (L_-b0)/ks+1.42+3.0*ys((u-4.2)/.7); xk = 3.2*math.sin(u*5.3)*(p < 1); YK.location.x = xk; nk.energy = 90; nk.color = srgb('#FFE6C8')[:3]; NOK.location = (xk*ks,-7.9,L_+1.6)
         otur(ECE, -2.15, -3.0, t, (.14+.03*math.sin(u*2),.05,.26), (-.9,-.9), .0, .75); yuz(ECE, 'mutlu' if u > 4.0 else ('kapali' if kr else 'acik'), 'gul'); otur(BABA, 2.3, -.9, t, (.2,-.06,-.14-.3*ys((u-3.2)/.6)), (-.7,-.5), -.75, -.16); yuz(BABA, 'mutlu' if u > 3.8 else ('kapali' if kp else 'acik'), 'gul'); f = (0,-6.5+2.2*ys((u-3.1)/1.8),3.6)
     elif ad == 'balkon':

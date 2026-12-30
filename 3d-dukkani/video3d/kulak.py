@@ -82,7 +82,7 @@ def durum(i):
     elif ad == 'ciz':
         mod('yuva'); goster(ODA, MSA, KGT, EL); gece(True); KGT.location = (0,-6.4,2.5); nk.energy = 120; nk.color = srgb('#FFDDB4')[:3]; NOK.location = (-2.5,-8,6.5); p = cl((u+.2)/1.75); e = .97-.94*p; KGE.default_value = e if p < 1 else -1; lx = .42*math.sin(u*13)*(1-.35*abs(2*p-1)); g = ys((u-1.6)/.3); EL.location = (lx*3.3+.32, -6.4+(e-.5)*4.03-.4-g*1.2, 2.95+.03*abs(math.sin(u*22)))
     elif ad == 'baski':
-        mod('karan'); IS['ana'].energy = 2400; goster(ODA, MSA, YAZ, BAS, ANN[0], AYI); gece(True); ks = .33; b0 = 2.48; YAZ.scale = (ks,)*3; YAZ.location = (0,-6.5,b0); by = b0+2.3*ks; p = cl(.08+u/3.1); ty = .8*math.sin(u*4.6)*(1-ys((u-2.9)/.3)); TAB.location.y = ty; j = ys((u-3.0)/.5)
+        mod('karan'); IS['ana'].energy = 2400; goster(ODA, MSA, YAZ, BAS, ANN[0], AYI); gece(True); ks = .33; b0 = 2.48; YAZ.scale = (ks,)*3; YAZ.location = (0,-6.5,b0); by = b0+2.3*ks+.03; p = cl(.08+u/3.1); ty = .8*math.sin(u*4.6)*(1-ys((u-2.9)/.3)); TAB.location.y = ty; j = ys((u-3.0)/.5)
         serbest(BAS, (0,-6.55+ty*ks-.35*j,by+1.35*j), (PI/2*j,0,0), .95); L_ = by+.60*p; bas = L_ if p < 1 else 999; KOP.location.z = (L_-b0)/ks+1.42+7.2*ys((u-2.7)/.5); xk = 2.9*math.sin(u*5.3)*(p < 1); YK.location.x = xk; nk.energy = 300; nk.color = srgb('#FFD2A0')[:3]; NOK.location = (-2.2,-8.2,6.0)
         tt(ANN, 2.35, -1.4, (.2,-.06,-.30), (-.7,-.5), z=.1); yuz(ANN, 'mutlu' if u > 3.0 else ('kapali' if kp else 'acik'), 'gul'); ayi((-2.55,-4.6,2.48), .45, .80, (.08,.06*math.sin(u*2),.05)); f = (0,-6.5+1.2*ys((u-2.4)/1.1),3.6); yildizlar((u-3.05)/1.0, (0,-6.9,5.1), .9, 2.0)
     elif ad in ('sabah', 'saril'):

@@ -61,7 +61,7 @@ module.exports = {
     { a: 31.2, b: 33.9, h: 'Yazıcıya da<br><em>kapaklı bir kabin</em>' },
     { a: 34.5, b: 37.1, h: 'Artık herkes<br><em>kendi yerinde uyuyor.</em>' },
     { a: 37.4, b: 40.2, h: 'Yani… <em>neredeyse.</em>' }] },
-  sehir: { n: 1008, son: 41.8, dur: 47.4, tk: 19.6, iz: 995, izk: 'width:470px;left:-60px;top:-170px', renk: '#BFE3FF',
+  sehir: { n: 1008, son: 41.8, dur: 47.4, tk: 19.6, iz: 995, izk: 'width:450px;left:-20px;top:-225px', renk: '#BFE3FF',
     ust: 'Peki sen, çocukken', bas: 'Neyi çok<br><b>bekledin?</b>', alt: 'Yorumlara yaz', s: [
     { a: 0, b: 3.4, k: 1, h: 'Bizim şehrimize<br><em>hiç kar yağmazdı.</em>' },
     { a: 3.9, b: 7.0, h: 'Ben her sabah yine de<br><em>pencereye koşardım.</em>' },

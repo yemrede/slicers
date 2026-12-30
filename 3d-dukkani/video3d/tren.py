@@ -83,7 +83,7 @@ def durum(i):
     elif ad == 'ciz':
         mod('yuva'); goster(ODA, MSA, KGT, EL); KGT.location = (0,-6.4,2.5); nk.energy = 120; nk.color = srgb('#FFDDB4')[:3]; NOK.location = (-2.5,-8,6.5); p = cl((u+.2)/2.3); e = .97-.94*p; KGE.default_value = e if p < 1 else -1; lx = .42*math.sin(u*12)*(1-.35*abs(2*p-1)); g = ys((u-2.15)/.3); EL.location = (lx*3.3+.32, -6.4+(e-.5)*4.03-.4-g*1.2, 2.95+.03*abs(math.sin(u*22)))
     elif ad == 'baski':
-        mod('yuva'); goster(ODA, MSA, YAZ, BAS, KER[0], ANN[0]); ks = .33; b0 = 2.48; YAZ.scale = (ks,)*3; YAZ.location = (0,-6.5,b0); by = b0+2.3*ks; p = cl(.08+u/3.5); ty = .8*math.sin(u*4.6)*(1-ys((u-3.25)/.3)); TAB.location.y = ty; j = ys((u-3.45)/.5)
+        mod('yuva'); goster(ODA, MSA, YAZ, BAS, KER[0], ANN[0]); ks = .33; b0 = 2.48; YAZ.scale = (ks,)*3; YAZ.location = (0,-6.5,b0); by = b0+2.3*ks+.03; p = cl(.08+u/3.5); ty = .8*math.sin(u*4.6)*(1-ys((u-3.25)/.3)); TAB.location.y = ty; j = ys((u-3.45)/.5)
         serbest(BAS, (0,-6.55+ty*ks-.35*j,by+1.45*j), (PI/2*j,0,0), 1.0); BAS.rotation_euler = (PI/2*j, 5.5*(u-3.45)*(u > 3.45), 0) if j >= 1 else (PI/2*j,0,0); L_ = by+.40*p; bas = L_ if p < 1 else 999; KOP.location.z = (L_-b0)/ks+1.42+7.2*ys((u-3.15)/.5); xk = 2.9*math.sin(u*5.3)*(p < 1); YK.location.x = xk; nk.energy = 90; nk.color = srgb('#FFE6C8')[:3]; NOK.location = (xk*ks,-7.9,L_+1.6)
         otur(KER, -2.15, -3.0, t, (.14+.03*math.sin(u*2),.05,.26), (-.9-.9*j,-.9-.9*j), .75); yuz(KER, 'mutlu' if u > 3.7 else ('kapali' if kr else 'acik'), 'gul'); otur(ANN, 2.35, -1.4, t, (.2,-.06,-.30), (-.7,-.5), .1); yuz(ANN, 'mutlu' if u > 3.6 else ('kapali' if kp else 'acik'), 'gul'); f = (0,-6.5+1.5*ys((u-2.8)/1.2),3.6)
     elif ad == 'kapi':
