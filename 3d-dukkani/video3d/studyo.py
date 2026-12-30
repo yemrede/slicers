@@ -21,9 +21,10 @@ UST = 1.24
 def tabla(w=9.6, d=8.4): return birles([kutu(TBL, (w,d,.22), (0,0,-.11), bev=.06), kutu(mat('tk', '#F26B2A', 0, .5), (w,.06,.07), (0,-d/2-.01,-.11), bev=.02)], 'tabla')
 def nozul_yap(): return birles([koni(PRN, .10, .46, .55, (0,0,.30), v=32), koni(PRN, .035, .10, .05, (0,0,.025), v=24), koni(PRN, .46, .46, .3, (0,0,.72), v=6), kutu(mat('blk', '#4A4B4E', .6, .4), (1.9,1.5,.95), (0,0,1.32), bev=.1), koni(MTL, .28, .28, .8, (0,0,2.1), v=24), kutu(mat('kp', '#F26B2A', 0, .4), (2.1,1.7,1.5), (0,0,3.1), bev=.22)], 'nozul')
 ANC = {}
-def nokta_(ad, p): v = world_to_camera_view(sc, cam, Vector(p)); ANC[ad] = [round(v.x*1080,1), round((1-v.y)*1920,1), round(v.z,2)]
+def nokta_(ad, p): bpy.context.view_layer.update() if os.environ.get('ANCY') else None; v = world_to_camera_view(sc, cam, Vector(p)); ANC[ad] = [round(v.x*1080,1), round((1-v.y)*1920,1), round(v.z,2)]
 def cek(durum, N):                                            # kareleri çiz; ANC=1 ise yalnız etiket noktalarını yaz
     if os.environ.get('ANCY'):
+        sc.render.resolution_x, sc.render.resolution_y = 720, 1280
         R = []
         for i in range(N): ANC.clear(); durum(i); bpy.context.view_layer.update(); R.append(json.loads(json.dumps(ANC)))
         json.dump(R, open(os.path.join(OUT, '..', 'anc.json'), 'w')); return
