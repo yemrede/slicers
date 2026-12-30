@@ -114,7 +114,7 @@ module.exports = {
     { a: 32.2, b: 33.95, h: 'Ayıcığıyla okula gitti.' },
     { a: 34.2, b: 36.1, h: 'Bir çocuk sordu:<br><em>“Bu ne?”</em>' },
     { a: 36.4, b: 40.55, h: '<em>“Süper kulağım!”</em> dedi.' }] },
-  at: { n: 998, son: 41.4, dur: 46.9, tk: 13.8, iz: 985, izk: 'width:480px;left:-90px;top:-190px', renk: '#FFD98A',
+  at: { n: 998, son: 41.4, dur: 46.9, tk: 13.8, iz: 985, izk: 'width:480px;left:-55px;top:-190px', renk: '#FFD98A',
     ust: 'Peki sen,', bas: 'Kimin<br><b>karşısına</b><br>oturmak isterdin?', alt: 'Yorumlara yaz', s: [
     { a: 0, b: 3.5, k: 1, h: 'Dedem artık<br><em>satranç oynamıyordu.</em>' },
     { a: 4.1, b: 5.75, h: '“Atı <em>kayboldu,”</em> dedi.' },
