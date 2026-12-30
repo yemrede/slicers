@@ -15,8 +15,10 @@ PRF = {'piyon': [(.13,0),(.14,.05),(.10,.10),(.055,.18),(.05,.27),(.085,.30),(.0
        'vezir': [(.16,0),(.17,.07),(.12,.14),(.065,.28),(.06,.55),(.11,.58),(.07,.61),(.14,.78),(.09,.78),(.05,.84),(0,.88)],
        'sah': [(.16,0),(.17,.07),(.12,.14),(.07,.28),(.065,.60),(.12,.63),(.08,.66),(.13,.84),(.08,.88),(0,.90)]}
 ATP = [(-.62,0),(.66,0),(.62,.5),(.56,1.05),(.52,1.45),(.36,1.82),(.10,2.05),(.02,2.30),(-.12,2.04),(-.34,1.92),(-.60,1.58),(-.92,1.28),(-.98,1.06),(-.84,.92),(-.62,.96),(-.36,1.10),(-.18,1.08),(-.30,.80),(-.50,.45)]
-def at_tasi(m, s=1., ad='at', goz=KOYU):                                # yan profil at; boyu 2.75*s
-    g = [torna(m, [(0,0),(.86,0),(.90,.10),(.86,.24),(.70,.34),(.66,.46),(0,.46)], 48), uygula(plaka(m, ATP, .56, -.28, .10), (PI/2,0,0), (0,0,.42)), uygula(plaka(m, [(x+.05,y) for x, y in ((.60,.55),(.72,.9),(.70,1.4),(.50,1.86),(.16,2.16),(.10,2.0),(.36,1.7),(.46,1.3),(.44,.7))], .30, -.15, .06), (PI/2,0,0), (0,0,.42))]+[kure(goz, .075, (-.38,q*.27,2.02), (1,.5,1), seg=14) for q in (-1, 1)]
+ATB = ATP[:11]+[(-.98,1.12),(-.84,1.03),(-.62,.95),(-.44,.87),(-.34,.80),(-.50,.45)]   # basılan at: çenesi boyna bağlı, havada başlayan katman yok
+assert len(ATP) == 19
+def at_tasi(m, s=1., ad='at', goz=KOYU, P=ATP):                                # yan profil at; boyu 2.75*s
+    g = [torna(m, [(0,0),(.86,0),(.90,.10),(.86,.24),(.70,.34),(.66,.46),(0,.46)], 48), uygula(plaka(m, P, .56, -.28, .10), (PI/2,0,0), (0,0,.42)), uygula(plaka(m, [(x+.05,y) for x, y in ((.60,.55),(.72,.9),(.70,1.4),(.50,1.86),(.16,2.16),(.10,2.0),(.36,1.7),(.46,1.3),(.44,.7))], .30, -.15, .06), (PI/2,0,0), (0,0,.42))]+[kure(goz, .075, (-.38,q*.27,2.02), (1,.5,1), seg=14) for q in (-1, 1)]
     o = birles(g, ad); o.data.transform(Matrix.Scale(s, 4)); return o
 MES = {}
 for k, pr in PRF.items():
@@ -46,7 +48,7 @@ SN1 = sandalye('sn1', AH); SN2 = sandalye('sn2', AH); CAY = bos('cay'); CAYM = m
 # ---------- MASA (çizim, baskı)
 MSA = masa(None); KGT, KGE = kagit('kagit_o', 'at.png', 3.3, 4.03, (0,-6.4,2.5)); EL = kol_on('el_ciz', bpy.data.materials['babak'], TEN, [(.25,-.35,.12),(1.1,-1.7,.75),(1.9,-3.6,1.6)], True); ELT = kol_on('el_tor', bpy.data.materials['tork'], TEN, [(.3,.1,.35),(1.4,.9,1.5),(2.9,1.9,2.9)], False, .27)
 KMP = bos('kumpas'); CEL = mat('celik', '#C9CED4', .75, .3); birles([kutu(CEL, (.28,.09,3.4), (0,0,.9), bev=.02), kutu(CEL, (1.6,.1,.26), (-.7,0,-.62), bev=.03)], 'kmp_g', KMP); KMC = bos('kmc', KMP); birles([kutu(CEL, (1.6,.1,.26), (-.7,0,0), bev=.03), kutu(TUR, (.44,.15,.9), (0,-.01,.3), bev=.04)], 'kmc_g', KMC)
-ORN = at_tasi(KYT, .72, 'ornek'); BM = ic_dolu(baski('bm', '#F26B2A', 'bas', .35, lh=.05), '#F26B2A', .7); BAS = at_tasi(BM, .80, 'basilan', baski('bg', '#26231F', 'bas', .4, lh=.05)); HB = 2.75*.80
+ORN = at_tasi(KYT, .72, 'ornek'); BM = ic_dolu(baski('bm', '#F26B2A', 'bas', .35, lh=.05), '#F26B2A', .7); BAS = at_tasi(BM, .80, 'basilan', baski('bg', '#26231F', 'bas', .4, lh=.05), ATB); HB = 2.75*.80
 # hatıra: altın tozları
 TOZ = Kar(130, .032); TOZ.o.data.materials[0] = isik_bul('toz', '#FFE2A0', 1.3)
 TBR = bos('tabure'); birles([torna(AH, [(0,.80),(.98,.80),(1.05,.84),(1.05,.93),(.98,.97),(0,.97)], 48)]+[koni(AH, .13, .10, .84, (.68*math.cos(a),.68*math.sin(a),.42), v=20) for a in (PI/4+q*PI/2 for q in range(4))], 'tabure_g', TBR)   # çocuğun masaya yetiştiği tabure
@@ -67,6 +69,7 @@ XD, YS, TY, OLK = 2.25, -.90, -3.6, .8                                          
 def salon(t, oyun=0, yeni=False, x2=0., cay=True, ek_=()):    # masa, tahta, iki sandalye, çay
     goster(ODA, CRC, MSC, TAH, SN1, SN2, DED[0], *((CAY,) if cay else ()), *ek_); serbest(TAH, (0,TY,ZM), (0,0,0), OLK); dizil(oyun); serbest(SN1, (-XD-.40,-.45,0), (0,0,PI+.55), .95); serbest(SN2, (XD+.40+x2,-.45+.35*x2,0), (0,0,-.55), .95); serbest(CAY, (-.35,-1.98,ZM), (0,0,0), .95); serbest(CY2, (.55,-1.98,ZM), (0,0,0), .95); gorunur(YAS, False); gorunur(BLG, False)
     if yeni: gorunur(YAT, True); YAT.parent = TAH; YAT.matrix_parent_inverse = Matrix(); YAT.location = YER(0, KB) if yeni is True else yeni; YAT.rotation_euler = (0,0,PI); YAT.scale = (1,)*3
+    else: gorunur(YAT, False)                                 # tahtanın çocuğu olduğundan ayrıca gizlenir
 def dede(t, b=(0,0,0), k=(-.75,-.75), g='acik', a='duz', ks=None, P=None, s=-1, z=.85): P = P or DED; otur(P, s*XD, YS+.15, t, b, k, rz=-s*.62, z=z); yuz(P, g, a, ks)
 def cocuk(t, b=(0,0,0), k=(-.9,-.9), g='acik', a='gul', ks=None, z=1.75): otur(TOR_, XD, YS+.15, t, b, k, rz=-.62, z=z); yuz(TOR_, g, a, ks)
 def durum(i):
