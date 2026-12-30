@@ -49,6 +49,7 @@ KMP = bos('kumpas'); CEL = mat('celik', '#C9CED4', .75, .3); birles([kutu(CEL, (
 ORN = at_tasi(KYT, .72, 'ornek'); BM = ic_dolu(baski('bm', '#F26B2A', 'bas', .35, lh=.05), '#F26B2A', .7); BAS = at_tasi(BM, .80, 'basilan'); HB = 2.75*.80
 # hatıra: altın tozları
 TOZ = Kar(130, .032); TOZ.o.data.materials[0] = isik_bul('toz', '#FFE2A0', 1.3)
+TBR = bos('tabure'); birles([torna(AH, [(0,.80),(.98,.80),(1.05,.84),(1.05,.93),(.98,.97),(0,.97)], 48)]+[koni(AH, .13, .10, .84, (.68*math.cos(a),.68*math.sin(a),.42), v=20) for a in (PI/4+q*PI/2 for q in range(4))], 'tabure_g', TBR)   # çocuğun masaya yetiştiği tabure
 #        t, hedef x,y,z, görüş yüksekliği, azimut, yükselti, f
 YOL = dict(dede=[(0,-.9,-1.8,4.2,12.0,8,5,16),(3.9,-1.1,-1.8,4.3,9.8,4,5,16)],
            kayip=[(0,-.85,-4.1,3.1,3.8,22,46,8),(1.7,-1.0,-4.25,3.05,2.8,16,44,8),(2.3,-1.4,-1.8,4.7,8.2,8,6,12),(3.9,-1.4,-1.8,4.8,7.6,6,6,12)],
@@ -61,7 +62,7 @@ YOL = dict(dede=[(0,-.9,-1.8,4.2,12.0,8,5,16),(3.9,-1.1,-1.8,4.3,9.8,4,5,16)],
            otur_=[(0,.2,-1.8,4.2,13.2,2,5,16),(2.1,.1,-1.8,4.3,12.6,0,5,16),(3.0,.7,-1.8,4.5,10.0,-5,4,14),(5.2,.6,-1.8,4.5,9.6,-3,4,14)],
            eksik=[(0,-1.7,-1.8,4.8,7.2,10,5,12),(1.2,-1.5,-1.8,4.6,7.4,8,6,12),(2.8,-.2,-2.2,4.3,11.0,2,9,14)],
            pazar=[(0,0,-1.8,4.3,13.8,-4,6,18),(4.6,0,-1.8,4.3,12.2,2,5,18)])
-goster = gosterici([DED[0], HAS[0], TOR_[0], BABA[0], ODA, MSC, TAH, SN1, SN2, CAY, CY2, YAT, MSA, KGT, EL, ELT, KMP, ORN, YAZ, BAS, TOZ.o], (YAS, CRC, BLG))
+goster = gosterici([DED[0], HAS[0], TOR_[0], BABA[0], ODA, MSC, TAH, SN1, SN2, CAY, CY2, YAT, MSA, KGT, EL, ELT, KMP, ORN, YAZ, BAS, TBR, TOZ.o], (YAS, CRC, BLG))
 XD, YS, TY, OLK = 2.25, -.90, -3.6, .8                                          # oturanların masaya uzaklığı
 def salon(t, oyun=0, yeni=False, x2=0., cay=True, ek_=()):    # masa, tahta, iki sandalye, çay
     goster(ODA, CRC, MSC, TAH, SN1, SN2, DED[0], *((CAY,) if cay else ()), *ek_); serbest(TAH, (0,TY,ZM), (0,0,0), OLK); dizil(oyun); serbest(SN1, (-XD-.40,-.45,0), (0,0,PI+.55), .95); serbest(SN2, (XD+.40+x2,-.45+.35*x2,0), (0,0,-.55), .95); serbest(CAY, (-.35,-1.98,ZM), (0,0,0), .95); serbest(CY2, (.55,-1.98,ZM), (0,0,0), .95); gorunur(YAS, False); gorunur(BLG, False)
@@ -87,15 +88,15 @@ def durum(i):
         mod('gunduz'); IS['ana'].energy = 2900; q = ys((u-.35)/.9); gd = u < 1.95; Y0 = Vector(YER(0, KB)); pz = Y0+Vector((.55,.25,1.15))*(1-q); salon(t, 0, tuple(pz)); w_ = ys((u-2.9)/.6)
         if gd: gorunur(ELT, True); g = ys((u-1.45)/.45); ELT.location = Vector((0,TY,ZM))+(pz+Vector((.10,.12,.92)))*OLK+Vector((.8,.8,1.0))*g; ELT.scale = (.62,)*3
         e = ys((u-2.0)/.4); a_ = u > 3.7; dede(t, (.34-.20*e+.10*a_*ys((u-3.7)/.5),0,.10-.1*e), (-.15,-.15), 'mutlu' if 2.1 < u < 3.3 else ('kapali' if 3.5 < u < 3.7 else 'acik'), 'gul' if 1.6 < u < 3.6 else 'duz', 'kas_uz' if u > 3.6 else None)
-        if not gd: gorunur(TOR_[0], True); otur(TOR_, .55, .9, t, (.10,0,-.55), (-.6,-.6), rz=-.25, z=.95); yuz(TOR_, kc, 'gul' if u < 3.8 else 'duz', None if u < 4.0 else 'kas_uz')
+        if not gd: gorunur(TOR_[0], True); gorunur(TBR, True); TBR.location = (.55,.9,0); otur(TOR_, .55, .9, t, (.10,0,-.55), (-.6,-.6), rz=-.25, z=.95); yuz(TOR_, kc, 'gul' if u < 3.8 else 'duz', None if u < 4.0 else 'kas_uz')
     elif ad == 'bos':
-        mod('gunduz'); kar_mod('gunduz', 'yuva', ys(u/3.0)); salon(t, 0, True); dede(t, (.22,0,-.05+.0*u), (-.55,-.55), 'kapali' if 1.2 < u < 1.4 else 'acik', 'duz', 'kas_uz'); gorunur(TOR_[0], True); e = ys((u-.5)/.8); otur(TOR_, .25, .9, t, (.08,0,-.45+1.15*e), (-.6,-.6), rz=-.2+.4*e, z=.95); yuz(TOR_, kc, 'duz')
+        mod('gunduz'); kar_mod('gunduz', 'yuva', ys(u/3.0)); salon(t, 0, True); dede(t, (.22,0,-.05+.0*u), (-.55,-.55), 'kapali' if 1.2 < u < 1.4 else 'acik', 'duz', 'kas_uz'); gorunur(TOR_[0], True); gorunur(TBR, True); TBR.location = (.25,.9,0); e = ys((u-.5)/.8); otur(TOR_, .25, .9, t, (.08,0,-.45+1.15*e), (-.6,-.6), rz=-.2+.4*e, z=.95); yuz(TOR_, kc, 'duz')
     elif ad == 'hasan':                                        # hatıra: iki arkadaş, altın ışık
         mod('yuva'); IS['ana'].energy = 4200; IS['ana'].color = srgb('#FFC67A')[:3]; IS['dolgu'].energy = 2300; IS['dolgu'].color = srgb('#FFD9A0')[:3]; BG.inputs[0].default_value = srgb('#E8B878'); BG.inputs[1].default_value = .75; GKA.default_value = srgb('#FFE7B0'); GKU.default_value = srgb('#FFC36B'); salon(t, 1, False, ek_=(HAS[0], CY2, TOZ.o)); KYB.hide_render = False; q = ys((u-.5)/.7)*(1-ys((u-1.5)/.4)); KYB.location = Vector(YER(0,1)).lerp(Vector(YER(2,2)), ys((u-.7)/.7))+Vector((0,0,.35*math.sin(PI*ys((u-.7)/.7)))); TOZ.at(t, (0,-2.8), 5.2, 2.2, .8, 8, .35)
         dede(t, (.16-.2*ys((u-1.8)/.4),.05*math.sin(u*5)*(u > 1.8),.10), (-.75,-.75-.45*q), 'mutlu' if u > 1.7 else 'acik', 'konus' if 1.9 < u < 3.2 and (u*3.4) % 1 < .5 else 'gul'); dede(t, (.20-.28*ys((u-2.0)/.4),.05*math.sin(u*5+1)*(u > 2.0),-.05), (-.75-1.1*ys((u-2.0)/.4),-.75), 'saskin' if 1.3 < u < 2.0 else ('mutlu' if u > 2.0 else 'acik'), 'o' if 1.3 < u < 2.0 else 'gul', None, HAS, 1)
     elif ad == 'otur_':
-        mod('yuva'); IS['ana'].energy = 2900; e = ys((u-.2)/.8); o_ = ys((u-1.15)/.55); x2 = 1.5*e*(1-ys((u-1.75)/.45)); salon(t, 0, True, x2); gorunur(TOR_[0], True); x = .25+.9*e*(1-o_)+(XD-.25)*o_; y = .9*(1-o_)+(YS+.15)*o_; m = 2.75 < u < 4.0
-        otur(TOR_, x, y+.0, t, (.05,.05*math.sin(u*2),-.05-.15*o_), (-1.2+.4*o_,-1.2+.4*o_), rz=.55*(1-o_)-.62*o_, z=.95+.80*o_+.55*math.sin(PI*o_)); yuz(TOR_, kc, 'konus' if m and kon else ('gul' if u > 1.8 else 'duz')); g = ys((u-1.3)/.5); s_ = u > 1.4; dede(t, (.22-.22*g,0,-.05+.08*g), (-.55,-.55), 'saskin' if s_ and u < 3.6 else ('kapali' if 3.6 < u < 3.8 else 'acik'), 'o' if s_ and u < 3.2 else ('duz' if u < 3.9 else 'gul'), 'kas_uz' if u < 1.4 else None)
+        mod('yuva'); IS['ana'].energy = 2900; e = ys((u-.2)/.8); o_ = ys((u-1.15)/.55); x2 = 1.5*e*(1-ys((u-1.75)/.45)); salon(t, 0, True, x2); gorunur(TOR_[0], True); gorunur(TBR, True); TBR.location = (.25,.9,0); x = .25+1.75*e*(1-o_)+(XD-.25)*o_; y = .9*(1-o_)+(YS+.15)*o_; m = 2.75 < u < 4.0
+        otur(TOR_, x, y+.0, t, (.05,.05*math.sin(u*2),-.05-.15*o_), (-1.2+.4*o_,-1.2+.4*o_), rz=.55*(1-o_)-.62*o_, z=.97*(1-ys((u-.45)/.45))*(1-o_)+1.75*o_+.55*math.sin(PI*o_)+.12*abs(math.sin(u*9))*(1-o_)*(u > .3)); yuz(TOR_, kc, 'konus' if m and kon else ('gul' if u > 1.8 else 'duz')); g = ys((u-1.3)/.5); s_ = u > 1.4; dede(t, (.22-.22*g,0,-.05+.08*g), (-.55,-.55), 'saskin' if s_ and u < 3.6 else ('kapali' if 3.6 < u < 3.8 else 'acik'), 'o' if s_ and u < 3.2 else ('duz' if u < 3.9 else 'gul'), 'kas_uz' if u < 1.4 else None)
     elif ad == 'eksik':
         mod('yuva'); IS['ana'].energy = 3200; q = ys((u-1.2)/.8); A, B_ = Vector(YER(0,KB)), Vector(YER(2,2)); salon(t, 0, tuple(A.lerp(B_, q)+Vector((0,0,.4*math.sin(PI*q))))); dede(t, (.06+.14*ys((u-.9)/.4),0,-.05), (-.55,-.55-.75*ys((u-.8)/.4)*(1-ys((u-2.2)/.4))), 'mutlu' if u > .35 else 'acik', 'gul'); gorunur(YAS, True); w_ = cl((u-.25)/1.3); YAS.location = (-.74-.24*w_**1.4,-1.37+.31*w_**1.4,-.14-.48*w_**1.4); YAS.scale = (1.45*min(1,w_*4+.01)*(1-ys((u-1.5)/.3))+.001,)*3; cocuk(t, (.10,0,0), g=kc)
         gorunur(TOR_[0], True); yuz(TOR_, 'mutlu' if u > 2.0 else kc, 'gul')
