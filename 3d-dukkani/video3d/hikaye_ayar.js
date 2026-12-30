@@ -79,7 +79,7 @@ module.exports = {
     { a: 34.6, b: 37.6, h: 'Bütün sokak<br><em>bembeyazdı.</em>' },
     { a: 38.4, b: 40.15, h: 'O kış bize kar yağmadı.' },
     { a: 40.2, b: 41.75, h: 'Biz <em>yağdırdık.</em>' }] },
-  tren: { n: 1008, son: 41.8, dur: 47.3, tk: 17.4, iz: 1000, izk: 'width:520px;left:-215px;top:-240px', renk: '#FFD98A',
+  tren: { n: 1008, son: 41.8, dur: 47.3, tk: 17.4, iz: 1000, izk: 'width:450px;left:-17px;top:-120px', renk: '#FFD98A',
     ust: 'Senin çocukken en sevdiğin', bas: 'Oyuncak<br><b>neydi?</b>', alt: 'Yorumlara yaz', s: [
     { a: 0, b: 2.9, k: 1, h: 'Babam<br><em>hep yorgundu.</em>' },
     { a: 3.6, b: 6.8, h: 'Bir gün tavan arasında<br><em>eski bir tren</em> buldum.' },
