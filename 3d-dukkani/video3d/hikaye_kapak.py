@@ -19,6 +19,8 @@ elif AD == 'kulak':                                          # Masal ile Minnoş
     m.durum(k('saril', 2.3)); m.gorunur(m.ANN[0], False); m.yuz(m.MAS, 'mutlu', 'gul'); m.kamera((.25,-1,4.6), 12.6, 1, 3, 16)
 elif AD == 'at':                                             # tahtanın iki yanında dede ve torun
     m.durum(k('otur_', 4.75)); m.dede(0, (.06,0,.05), (-.55,-.55), 'mutlu', 'gul'); m.kamera((0,-1.8,4.4), 15.2, 0, 7, 18)
+elif AD == 'yapabilirim':                                    # Deniz, Üçgöz'ü havaya kaldırmış
+    m.durum(k('kaldir', 1.30)); [setattr(o, 'hide_render', True) for o in m.YLD]; m.gorunur(m.ANN[0], False); m.otur(m.DNZ, -.35, -2.3, 0, (-.06,.08,.06), (-1.0,-2.75), z=.1, kz=.42); h = m.el_yer(m.DNZ, 1); m.din(h+m.Vector((.05,-.05,.12)), (0,.10,.0), .56, True); m.yuz(m.DNZ, 'mutlu', 'gul'); m.kamera((.25,-1.5,4.55), 13.0, 0, 2, 16)
 else:                                                        # suçüstü: tablada Pamuk, tepesinde spagetti
     m.durum(k('yaka', .95)); m.POK.rotation_euler = (0,.14,0); [setattr(o, 'hide_render', n != 'acik') for n, o in m.POL.items()]; m.kamera((.1,-6.0,4.45), 8.6, 0, 7, 10)
 m.uret_kapak()
