@@ -462,12 +462,11 @@
       "tarih": "2026-12-31",
       "tur": "reels",
       "konu": "Destekler sökülmüyor (3B, Ayar Kartı #02)",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "aciklama": "Destekler modele kaynak yapmış gibi yapışıyorsa sorun yazıcında değil, ayarlarında. 🛠️\n\n4 ayarla desteği tek hamlede ayırabilirsin:\n1️⃣ Üst Z mesafesi: 0,2 mm\n2️⃣ Arayüz katmanı: 2–3\n3️⃣ Destek türü: Ağaç (Tree)\n4️⃣ XY mesafesi: 0,35 mm\n\n💡 Bonus: AMS ya da çift nozulun varsa arayüzü PETG ile bas, PLA'dan kendiliğinden ayrılır.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #orcaslicer #bambulab",
       "kapak_ms": 1500,
-      "sesli": true,
-      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
+      "sesli": true
     },
     {
       "tarih": "2026-12-31",
