@@ -1,4 +1,4 @@
-# Focus modunda renkler (31 Ara) — DURUM: METİN ONAY BEKLİYOR (ses ve video yapılmadı)
+# Focus modunda renkler (31 Ara) — DURUM: metin onaylandı, video hazır, paylaşım onayı bekliyor
 Ses: Nil. Hedef 48-52 sn. Kapanış cümlesi yok. "Focus" seslendirmede "Fokus" yazılır.
 Başlık: GTA 6'da Yeşil Yanan Adamı BAYILTMA! 🟢 Renklerin Anlamı
 Kapak: YEŞİLİ / BAYILTMA! / 6 RENGİN SIRRI

@@ -46,7 +46,7 @@ def draw_head(d, h, k):
         y2 = 640 - 26 - (b2[3])  # l2 alt kenarı pill'in üstünde
         if y2 + b2[1] >= b1[3] + 14 or f2.size < 60: break
         f2 = A(f2.size - 4)
-    d.text((x, y2), h["l2"], font=f2, fill=RED if h.get("red") else ORANGE, stroke_width=4, stroke_fill=(0, 0, 0))
+    d.text((x, y2), h["l2"], font=f2, fill=tuple(h["col"]) if h.get("col") else RED if h.get("red") else ORANGE, stroke_width=4, stroke_fill=(0, 0, 0))
     if h.get("pill"):
         fp = e.font(e.FONT_BLACK, 44); pw = d.textbbox((0, 0), h["pill"], font=fp)[2]
         d.rounded_rectangle([x, 640, x + pw + 56, 640 + 76], 38, fill=(32, 16, 30), outline=ORANGE, width=5)
