@@ -1,4 +1,4 @@
-# Yıldızların Kırmızıysa Kurtulmadın! (Nil, dikey, ~50 sn) — ONAY BEKLİYOR
+# Yıldızların Kırmızıysa Kurtulmadın! (Nil, dikey, ~50 sn) — METİN ONAYLANDI, seslendirildi (Nil, 1,1x hız, ~54 sn)
 Kapak: KIRMIZI YILDIZ / KURTULDUN SANMA!
 
 Yıldızların kırmızıya döndüyse, sakın kurtuldum sanma!
