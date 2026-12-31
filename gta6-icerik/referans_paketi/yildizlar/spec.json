@@ -1,0 +1,725 @@
+{
+ "voice": "/home/user/slicers/gta6-icerik/referans_paketi/yildizlar/Yildizlar_Nil.mp3",
+ "words": "/home/user/slicers/gta6-icerik/referans_paketi/yildizlar/words_ekran.json",
+ "tempo": 1.0,
+ "music": "/tmp/claude-0/s/794347308147/scratchpad/st/music.mp3",
+ "music_vol": 0.3,
+ "src": {
+  "S": "/tmp/claude-0/s/794347308147/scratchpad/yildiz/src/S.mp4",
+  "U": "/tmp/claude-0/s/794347308147/scratchpad/yildiz/src/U.mp4",
+  "N": "/tmp/claude-0/s/794347308147/scratchpad/yildiz/src/N.mp4"
+ },
+ "out": "/tmp/claude-0/s/794347308147/scratchpad/yildiz/out/GTA6_Yildizlar.mp4",
+ "tail": 0.5,
+ "shots": [
+  {
+   "s": "U",
+   "t": 240.2,
+   "crop": [
+    250,
+    60,
+    880
+   ],
+   "end": 1.9,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1112,
+    14,
+    159,
+    53
+   ]
+  },
+  {
+   "s": "U",
+   "t": 242.1,
+   "crop": [
+    380,
+    180,
+    640
+   ],
+   "end": 3.5,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1112,
+    14,
+    159,
+    53
+   ]
+  },
+  {
+   "s": "S",
+   "t": 257.9,
+   "crop": [
+    800,
+    0,
+    1100
+   ],
+   "end": 4.7,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1668,
+    22,
+    238,
+    79
+   ]
+  },
+  {
+   "s": "N",
+   "t": 696.2,
+   "crop": [
+    430,
+    0,
+    850
+   ],
+   "end": 5.9,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1112,
+    14,
+    159,
+    53
+   ]
+  },
+  {
+   "s": "N",
+   "t": 310.3,
+   "crop": [
+    230,
+    60,
+    880
+   ],
+   "end": 8.25,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "N",
+   "t": 240.6,
+   "crop": [
+    370,
+    0,
+    900
+   ],
+   "end": 9.8,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1112,
+    14,
+    159,
+    53
+   ]
+  },
+  {
+   "s": "N",
+   "t": 216.1,
+   "crop": [
+    420,
+    0,
+    860
+   ],
+   "end": 11.55,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1112,
+    14,
+    159,
+    53
+   ]
+  },
+  {
+   "s": "N",
+   "t": 243.2,
+   "crop": [
+    370,
+    0,
+    900
+   ],
+   "end": 13.5,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1112,
+    14,
+    159,
+    53
+   ]
+  },
+  {
+   "s": "N",
+   "t": 263.42,
+   "crop": [
+    230,
+    30,
+    880
+   ],
+   "end": 14.75,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1112,
+    14,
+    159,
+    53
+   ]
+  },
+  {
+   "s": "S",
+   "t": 57.2,
+   "crop": [
+    560,
+    0,
+    1046
+   ],
+   "end": 16.5,
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1668,
+    22,
+    238,
+    79
+   ]
+  },
+  {
+   "s": "S",
+   "t": 62.05,
+   "crop": [
+    560,
+    0,
+    1046
+   ],
+   "end": 19.0,
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1668,
+    22,
+    238,
+    79
+   ]
+  },
+  {
+   "s": "S",
+   "t": 260.2,
+   "crop": [
+    500,
+    60,
+    1240
+   ],
+   "end": 20.5,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1668,
+    22,
+    238,
+    79
+   ]
+  },
+  {
+   "s": "S",
+   "t": 248.3,
+   "crop": [
+    800,
+    60,
+    1110
+   ],
+   "end": 22.35,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1668,
+    22,
+    238,
+    79
+   ]
+  },
+  {
+   "s": "S",
+   "t": 282.3,
+   "crop": [
+    560,
+    60,
+    1240
+   ],
+   "end": 23.8,
+   "eq": "eq=gamma=1.7:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "N",
+   "t": 700.3,
+   "crop": [
+    500,
+    0,
+    780
+   ],
+   "end": 25.2,
+   "eq": "eq=gamma=1.6:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "S",
+   "t": 77,
+   "crop": [
+    0,
+    0,
+    1046
+   ],
+   "end": 26.4,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1668,
+    22,
+    238,
+    79
+   ]
+  },
+  {
+   "s": "N",
+   "t": 62.2,
+   "crop": [
+    560,
+    30,
+    700
+   ],
+   "end": 28.6,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "U",
+   "t": 249.1,
+   "crop": [
+    300,
+    40,
+    900
+   ],
+   "end": 31.2,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1112,
+    14,
+    159,
+    53
+   ]
+  },
+  {
+   "s": "N",
+   "t": 650.3,
+   "crop": [
+    330,
+    60,
+    880
+   ],
+   "end": 33.05,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "S",
+   "t": 264.3,
+   "crop": [
+    500,
+    0,
+    1240
+   ],
+   "end": 35.15,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1668,
+    22,
+    238,
+    79
+   ]
+  },
+  {
+   "s": "S",
+   "t": 139.9,
+   "crop": [
+    240,
+    20,
+    1060
+   ],
+   "end": 36.6,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "S",
+   "t": 124.3,
+   "crop": [
+    560,
+    0,
+    1110
+   ],
+   "end": 37.9,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "S",
+   "t": 0.05,
+   "crop": [
+    520,
+    75,
+    900
+   ],
+   "end": 39.2,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "S",
+   "t": 2.6,
+   "crop": [
+    380,
+    75,
+    930
+   ],
+   "end": 41.45,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "S",
+   "t": 169.05,
+   "crop": [
+    100,
+    0,
+    1110
+   ],
+   "end": 42.1,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "U",
+   "t": 257.6,
+   "crop": [
+    540,
+    0,
+    740
+   ],
+   "end": 43.15,
+   "eq": "eq=gamma=1.1:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "S",
+   "t": 95.15,
+   "crop": [
+    560,
+    230,
+    800
+   ],
+   "end": 43.95,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "S",
+   "t": 133.3,
+   "crop": [
+    500,
+    0,
+    1110
+   ],
+   "end": 44.8,
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "N",
+   "t": 395.5,
+   "crop": [
+    250,
+    30,
+    880
+   ],
+   "end": 45.85,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "U",
+   "t": 233.3,
+   "crop": [
+    300,
+    60,
+    880
+   ],
+   "end": 47.6,
+   "eq": "eq=gamma=1.4:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1112,
+    14,
+    159,
+    53
+   ]
+  },
+  {
+   "s": "N",
+   "t": 54,
+   "crop": [
+    560,
+    0,
+    720
+   ],
+   "end": 49.2,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "N",
+   "t": 55.6,
+   "crop": [
+    850,
+    0,
+    430
+   ],
+   "end": 51.1,
+   "eq": "eq=gamma=1.2:contrast=1.06:saturation=1.15"
+  },
+  {
+   "s": "S",
+   "t": 284.7,
+   "crop": [
+    420,
+    60,
+    1240
+   ],
+   "end": 53.97,
+   "eq": "eq=gamma=1.3:contrast=1.06:saturation=1.15",
+   "zoom": [
+    1668,
+    22,
+    238,
+    79
+   ]
+  }
+ ],
+ "heads": [
+  {
+   "from": 0,
+   "l1": "KIRMIZI YILDIZ",
+   "l2": "KURTULMADIN!",
+   "pill": "GTA 6 · ARANMA SİSTEMİ",
+   "red": true
+  },
+  {
+   "from": 3.5,
+   "l1": "YILDIZIN RENGİ",
+   "l2": "NE ANLATIYOR?",
+   "pill": "SONUNCUSU ALTIN DEĞERİNDE"
+  },
+  {
+   "from": 8.28,
+   "l1": "YILDIZ 1/5",
+   "l2": "GRİ",
+   "pill": "YOLDA YA DA SENİ KAYBETTİ",
+   "col": [
+    170,
+    175,
+    185
+   ]
+  },
+  {
+   "from": 13.1,
+   "l1": "HEMEN",
+   "l2": "KAÇ!",
+   "pill": "EN İYİ AN"
+  },
+  {
+   "from": 14.8,
+   "l1": "YILDIZ 2/5",
+   "l2": "İÇİ BOŞ",
+   "pill": "SENİ TANIMIYORLAR",
+   "col": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "from": 19.05,
+   "l1": "YILDIZ 3/5",
+   "l2": "DOLU BEYAZ",
+   "pill": "SENİ GÖRÜYORLAR",
+   "col": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "from": 22.35,
+   "l1": "ÖNCE",
+   "l2": "GÖZDEN KAYBOL",
+   "pill": "SONRA İZİNİ SİL"
+  },
+  {
+   "from": 23.85,
+   "l1": "YILDIZ 4/5",
+   "l2": "KIRMIZI",
+   "pill": "BÖLGE HÂLÂ TEHLİKELİ",
+   "red": true
+  },
+  {
+   "from": 28.6,
+   "l1": "GÖRÜRLERSE",
+   "l2": "BAŞTAN BAŞLAR",
+   "pill": "KOVALAMACA",
+   "red": true
+  },
+  {
+   "from": 31.25,
+   "l1": "SENİ NASIL",
+   "l2": "TANIYORLAR?",
+   "pill": "YILDIZLARIN ALTINA BAK"
+  },
+  {
+   "from": 35.2,
+   "l1": "ASKI",
+   "l2": "KIYAFETİN",
+   "pill": "SİMGE 1"
+  },
+  {
+   "from": 36.65,
+   "l1": "ARABA",
+   "l2": "ARACIN",
+   "pill": "SİMGE 2"
+  },
+  {
+   "from": 37.95,
+   "l1": "YÜZ",
+   "l2": "GÖRÜNÜŞÜN",
+   "pill": "SİMGE 3"
+  },
+  {
+   "from": 39.25,
+   "l1": "İKİ KİŞİ",
+   "l2": "BİRLİKTESİNİZ",
+   "pill": "SİMGE 4"
+  },
+  {
+   "from": 42.15,
+   "l1": "KIYAFETİNİ",
+   "l2": "DEĞİŞTİR",
+   "pill": "ASKI SİLİNİR",
+   "col": [
+    70,
+    235,
+    110
+   ]
+  },
+  {
+   "from": 43.15,
+   "l1": "ŞAPKA",
+   "l2": "TAK",
+   "pill": "YÜZ SİLİNİR",
+   "col": [
+    70,
+    235,
+    110
+   ]
+  },
+  {
+   "from": 43.95,
+   "l1": "ARABAYI",
+   "l2": "BIRAK",
+   "pill": "ARABA SİLİNİR",
+   "col": [
+    70,
+    235,
+    110
+   ]
+  },
+  {
+   "from": 44.85,
+   "l1": "JASON + LUCIA",
+   "l2": "AYRIL!",
+   "pill": "İKİ KİŞİ SİLİNİR",
+   "col": [
+    70,
+    235,
+    110
+   ]
+  },
+  {
+   "from": 45.85,
+   "l1": "SİMGELER",
+   "l2": "SİLİNİYOR",
+   "pill": "TEK TEK",
+   "col": [
+    70,
+    235,
+    110
+   ]
+  },
+  {
+   "from": 47.65,
+   "l1": "YILDIZ 5/5",
+   "l2": "İÇİ BOŞ KIRMIZI",
+   "pill": "ARTIK TANIMIYORLAR",
+   "red": true
+  },
+  {
+   "from": 51.1,
+   "l1": "POLİSİN YANINDAN",
+   "l2": "GEÇ GİT!",
+   "pill": "YENİ SUÇ İŞLEME",
+   "col": [
+    70,
+    235,
+    110
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.1,
+   "type": "boom",
+   "g": 0.28
+  },
+  {
+   "t": 2.4,
+   "type": "boom",
+   "g": 0.24
+  },
+  {
+   "t": 8.4,
+   "type": "beep",
+   "g": 0.16
+  },
+  {
+   "t": 14.9,
+   "type": "beep",
+   "g": 0.16
+  },
+  {
+   "t": 19.15,
+   "type": "beep",
+   "g": 0.16
+  },
+  {
+   "t": 23.95,
+   "type": "beep",
+   "g": 0.16
+  },
+  {
+   "t": 47.75,
+   "type": "beep",
+   "g": 0.16
+  },
+  {
+   "t": 28.7,
+   "type": "boom",
+   "g": 0.24
+  },
+  {
+   "t": 42.2,
+   "type": "ding",
+   "g": 0.18
+  },
+  {
+   "t": 43.2,
+   "type": "ding",
+   "g": 0.18
+  },
+  {
+   "t": 44,
+   "type": "ding",
+   "g": 0.18
+  },
+  {
+   "t": 44.9,
+   "type": "ding",
+   "g": 0.18
+  },
+  {
+   "t": 51.15,
+   "type": "kaching",
+   "g": 0.26
+  }
+ ]
+}

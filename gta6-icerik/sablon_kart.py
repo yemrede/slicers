@@ -6,6 +6,7 @@
 # spec: {"voice": mp3, "words": json [{text,start,end}] (ham ses zamanları), "tempo": 1.0,
 #        "music": mp3, "src": {"a": mp4, ...}, "out": mp4,
 #        "shots": [{"s": "a", "t": 12.0, "crop": [x,y,w] (opsiyonel), "end": <ham ses zamanı>, "eq": "..."}],
+#        shot "zoom": [x,y,w,h] (opsiyonel): kaynağın bu bölgesi (örn. yıldızlar) kartın sağ üstünde büyütülür
 #        "heads": [{"from": <ham ses zamanı>, "l1": "GTA 6", "l2": "ŞİMŞEK McQUEEN", "pill": "SADECE 2.600$", "red": false}],
 #        "sfx": [{"t": <ham ses zamanı>, "type": "kaching|shot|ding|beep"}], "tail": 0.5}
 import sys, os, json, subprocess, wave
@@ -88,6 +89,12 @@ def main(spec_path):
         vf += (sh["eq"] + "," if sh.get("eq") else "") + f"scale={CW}:{CHT}:force_original_aspect_ratio=increase:flags=lanczos,crop={CW}:{CHT}"
         p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", str(sh["t"]), "-i", src, "-t", str(n / FPS + 0.3), "-vf", vf, "-an",
                               "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        zp = None; zim = None
+        if sh.get("zoom"):
+            zx, zy, zw, zh = sh["zoom"]; ZW = sh.get("zw", 640); ZH = round(ZW * zh / zw)
+            zp = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", str(sh["t"]), "-i", src, "-t", str(n / FPS + 0.3), "-vf",
+                                   f"fps={FPS},crop={zw}:{zh}:{zx}:{zy},scale={ZW}:{ZH}:flags=lanczos", "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+            zm = Image.new("L", (ZW, ZH), 0); ImageDraw.Draw(zm).rounded_rectangle([0, 0, ZW - 1, ZH - 1], 22, fill=255)
         last = None
         for i in range(n):
             t = t0 + i / FPS
@@ -102,6 +109,13 @@ def main(spec_path):
             d.rounded_rectangle([CX - 4, CY + 12, CX + CW + 4, CY + CHT + 22], CR + 4, fill=(8, 4, 12))
             fr.paste(fg, (CX, CY), mask)
             d.rounded_rectangle([CX, CY, CX + CW - 1, CY + CHT - 1], CR, outline=WHITE, width=3)
+            if zp:
+                zb = zp.stdout.read(ZW * ZH * 3)
+                if len(zb) == ZW * ZH * 3: zim = Image.frombytes("RGB", (ZW, ZH), zb)
+                if zim:
+                    zx0, zy0 = CX + CW - ZW - 24, CY + 24
+                    fr.paste(zim, (zx0, zy0), zm)
+                    d.rounded_rectangle([zx0 - 4, zy0 - 4, zx0 + ZW + 3, zy0 + ZH + 3], 26, outline=ORANGE, width=6)
             if si > 0 and i < 3:
                 fr = Image.blend(fr, Image.new("RGB", (W, H), WHITE), 0.45 * (1 - i / 3)); d = ImageDraw.Draw(fr)
             # başlık
@@ -127,6 +141,7 @@ def main(spec_path):
             fr = fr.convert("RGBA"); fr.alpha_composite(logo, (LX, LY))
             ff.stdin.write(fr.convert("RGB").tobytes())
         p.stdout.close(); p.wait()
+        if zp: zp.stdout.close(); zp.wait()
         if si > 0: cuts.append(t0)
         t0 = t1
     # kuyruk
