@@ -1,4 +1,4 @@
-# Focus renkleri — paylaşım metni (DURUM: onaylandı, 31 Ara 2026 gönderildi · YT 0903df5a · TT ec592570 · IG 5ed9bd1e)
+# Focus renkleri — paylaşım metni (DURUM: onaylandı, 31 Ara 2026 gönderildi · YT jEDFMhyTnis · TT ec592570 (TASLAK olarak gitti, kullanıcı uygulamadan tamamlayacak; tekrar gönderme) · IG 5ed9bd1e)
 YT: düz video + kapak_neon.jpg · TT ve IG: _kapakli.mp4 · Hashtag: TT #fyp, IG #reels; YT'de ilk satır başlık, etiketler tags alanına
 
 GTA 6'da Yeşil Yanan Adamı BAYILTMA! 🟢 Renklerin Anlamı
