@@ -464,10 +464,11 @@
       "tur": "reels",
       "konu": "Destekler sökülmüyor (3B, Ayar Kartı #02)",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "aciklama": "Destekler modele kaynak yapmış gibi yapışıyorsa sorun yazıcında değil, ayarlarında. 🛠️\n\n4 ayarla desteği tek hamlede ayırabilirsin:\n1️⃣ Üst Z mesafesi: 0,2 mm\n2️⃣ Arayüz katmanı: 2–3\n3️⃣ Destek türü: Ağaç (Tree)\n4️⃣ XY mesafesi: 0,35 mm\n\n💡 Bonus: AMS ya da çift nozulun varsa arayüzü PETG ile bas, PLA'dan kendiliğinden ayrılır.\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #orcaslicer #bambulab",
       "kapak_ms": 1500,
-      "sesli": true
+      "sesli": true,
+      "medya_id": "18114751940350310"
     },
     {
       "tarih": "2026-12-31",
@@ -479,7 +480,7 @@
       "aciklama": "3D baskı ay lambası nasıl yapılır? Bu, nöbetteki bir anne için yapıldı. 🌙\n\nYılbaşı gecesi Defne'nin annesi hastanede nöbetteydi. Defne de babasına sordu: \"Ayı eve getirsek, annem yolunu bulur mu?\"\n\nSen de yapmak istersen:\n1️⃣ Ay için \"moon lamp lithophane\" diye ara. Yüzeyi gerçek ay haritasından gelen ücretsiz modeller var.\n2️⃣ Küreyi beyaz PLA ile, ince katmanla ve yavaş bas. Işık kalınlık farkından geçer, kraterler öyle görünür.\n3️⃣ Merdiveni ve figürü ayrı bas, sonra yapıştır. Boyamak da kolaylaşır.\n4️⃣ İçine yalnızca LED koy. PLA sıcakta yumuşar, ısınan ampul uygun değil.\n5️⃣ Tabana onun adını yaz. Asıl hediye orası. 🧡\n\nBu gece çalışan hemşirelere, doktorlara, itfaiyecilere, güvenlik görevlilerine, şoförlere, nöbetteki herkese: Işığınız yanıyor. ✨\n\n📌 Bu gece çalışan birine gönder.\nSen kimi bekliyorsun? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #aylambası #3dyazıcı #yılbaşı #nöbet",
       "kapak": "gonderiler/kapak/aya-merdiven.jpg",
       "dosya": "videolar/aya-merdiven.mp4",
-      "not": "31 Aralık 20:00'de ayrı görevle paylaşılacak"
+      "not": "Kullanıcı 31 Aralık'ta erteledi; tarih yok, kullanıcı haber verince paylaşılacak"
     },
     {
       "tarih": "2027-01-01",
