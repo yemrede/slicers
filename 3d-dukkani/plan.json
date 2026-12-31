@@ -631,12 +631,11 @@
       "tarih": "2027-01-03",
       "tur": "reels",
       "konu": "Bu saksı kaç TL? (3B, Dükkân Hesabı #01)",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "aciklama": "3D baskı maliyeti nasıl hesaplanır? Bu saksı 34 gram, 1 saat 14 dakika sürüyor ve bize yaklaşık 37 TL'ye geliyor. 🪴\n\n🟠 Filament: 34 g × 0,80 TL = 27 TL\n🟡 Elektrik: 0,1 kW × 1,2 saat × 4 TL = 0,5 TL\n🟢 Yıpranma: 25.000 TL ÷ 5.000 saat = saatte 5 TL → 6 TL\n🔴 Fire: +%10 = 3,5 TL\n\nRakamlar örnek: kendi filament, elektrik ve yazıcı fiyatını yaz, formül aynı.\nBu satış fiyatı değil, üstüne emeğin ve kârın gelir.\n\nSen fiyatı neye göre belirliyorsun: gram mı, saat mi, adet mi? 👇\n\n📌 Kaydet, fiyat verirken lazım olacak.\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #3dbaskısatış #maliyethesaplama",
       "kapak_ms": 1500,
-      "sesli": true,
-      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
+      "sesli": true
     },
     {
       "tarih": "2027-01-03",
@@ -750,12 +749,11 @@
       "tarih": "2027-01-06",
       "tur": "reels",
       "konu": "Modeli çevir: aynı askı, yarı süre (3B, Dükkân Hesabı #03)",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "aciklama": "3D baskı süresi nasıl kısalır? Bazen tek yapman gereken modeli yan yatırmak. 🔄\n\nAynı kulaklık askısı, aynı ayarlar:\n🟠 Dik: 43 dakika, 10 gram, destekli\n🟢 Yan: 19 dakika, 8 gram, desteksiz\n\nÜstelik daha sağlam. Baskı en kolay katmanların arasından kopar. Yan basınca yük katmanları birbirinden ayırmaz.\n\nBasmadan önce kendine 3 şey sor:\n1️⃣ Tablaya en geniş hangi yüzü oturuyor?\n2️⃣ Altı boşta kalan yer var mı?\n3️⃣ Yük katmanları ayırıyor mu?\n\n(Süre ve gram PrusaSlicer tahmini.)\n\n📌 Kaydet, basmadan önce modeli bir kez çevir.\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #dilimleyici #prusaslicer",
       "kapak_ms": 1500,
-      "sesli": true,
-      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
+      "sesli": true
     },
     {
       "tarih": "2027-01-06",
@@ -773,12 +771,11 @@
       "tarih": "2027-01-07",
       "tur": "reels",
       "konu": "Üst yüzeyde delikler (3B, Ayar Kartı #07)",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "aciklama": "Baskının üst yüzeyinde delikler ya da kabarcıklar mı var? 🕳️ Buna pillowing deniyor.\n\n4 ayarla çöz:\n1️⃣ Üst katman sayısını 4–6 yap\n2️⃣ Dolguyu %15'in altına düşürme\n3️⃣ Üst yüzeyde fanı %100 çalıştır (PLA)\n4️⃣ Pürüzsüz yüzey için ütülemeyi (ironing) aç\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nÜtülemeyi hiç denedin mi? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #pillowing #orcaslicer",
       "kapak_ms": 1500,
-      "sesli": true,
-      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
+      "sesli": true
     },
     {
       "tarih": "2027-01-07",
@@ -796,24 +793,22 @@
       "tarih": "2027-01-08",
       "tur": "reels",
       "konu": "Vazo modu (3B, Dükkân Hesabı #04)",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "aciklama": "Vazo modu nedir? Aynı vazoyu 34 gram yerine 8 gramla basmanın yolu. 🌾\n\nNozul hiç durmadan döner ve tek bir duvarı sarmal çizerek yükselir. Dikiş izi yok, dolgu yok, üst katman yok.\n\n⚙️ Dilimleyicide \"Spiral vazo\" kutucuğunu aç.\n\n⚠️ Bilmen gerekenler:\n• Duvar tek hat, su sızdırabilir. Kuru çiçek için birebir.\n• Üstü kapalı ya da çok parçalı modellerde çalışmaz.\n• Daha sağlam olsun istersen 0,6 mm nozul kullan.\n\n(Gramlar PrusaSlicer tahmini, normal baskıda 2 mm duvar.)\n\n📌 Kaydet, bir sonraki vazoda dene.\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #3dyazıcı #3dprinting #vazomodu #spiralvazo",
       "kapak_ms": 1500,
-      "sesli": true,
-      "not": "Video çiziliyor; kullanıcı izleyip onaylayınca onay true yapılacak"
+      "sesli": true
     },
     {
       "tarih": "2027-01-08",
       "tur": "reels",
       "konu": "Yapabilirim filmi (3B, kadın anlatımlı)",
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "ozel": true,
       "kapak": "gonderiler/kapak/yapabilirim.jpg",
       "dosya": "videolar/yapabilirim.mp4",
-      "aciklama": "Çocuğa 3D yazıcı neden alınır? Çünkü “bana al” diyen çocuk, bir gün “bunu yapalım mı?” diye sorar. 🦖💚\n\nDeniz, hiçbir mağazada olmayan bir oyuncak istedi: üç gözlü, tekerlekli bir dinozor. İlki devrildi. Ayaklarını büyüttü, yeniden bastılar.\n\nEvde ne değişir?\n\n1️⃣ Hayal ettiği şeyi eline alır.\n2️⃣ Hata yapar, nedenini bulur, düzeltir.\n3️⃣ Beklemeyi öğrenir. Baskı acele etmez.\n4️⃣ Ekrandaki zaman, bir şey üretmeye döner.\n\nAraştırma ne diyor? Çekya’da 160 öğrenciyle yapılan bir çalışmada 3D modelleme yaratıcı düşünmeyi geliştirmiş. Çalışmalar henüz az, mucize vaat etmiyoruz.\n\n👨‍👩‍👧 İş bölümü: Çocuk çizer, renk seçer, boyar. Yazıcıyı her zaman yetişkin çalıştırır.\n⚠️ Kapalı kasalı model seç, iyi havalanan bir yere koy, çocuğun uyuduğu odada çalıştırma. Küçük parçaları 3 yaş altına verme.\n\n📌 Kaydet, karar vermeye çalışan bir ebeveyne gönder.\nSenin çocuğun ne yapmak isterdi? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dyazıcı #3dbaskı #ebeveyn #çocukgelişimi #anneçocuk",
-      "not": "20:00 için ayrıldı; senaryo onaylı, film bitince kullanıcı izleyip onaylayacak"
+      "aciklama": "Çocuğa 3D yazıcı neden alınır? Çünkü “bana al” diyen çocuk, bir gün “bunu yapalım mı?” diye sorar. 🦖💚\n\nDeniz, hiçbir mağazada olmayan bir oyuncak istedi: üç gözlü, tekerlekli bir dinozor. İlki devrildi. Ayaklarını büyüttü, yeniden bastılar.\n\nEvde ne değişir?\n\n1️⃣ Hayal ettiği şeyi eline alır.\n2️⃣ Hata yapar, nedenini bulur, düzeltir.\n3️⃣ Beklemeyi öğrenir. Baskı acele etmez.\n4️⃣ Ekrandaki zaman, bir şey üretmeye döner.\n\nAraştırma ne diyor? Çekya’da 160 öğrenciyle yapılan bir çalışmada 3D modelleme yaratıcı düşünmeyi geliştirmiş. Çalışmalar henüz az, mucize vaat etmiyoruz.\n\n👨‍👩‍👧 İş bölümü: Çocuk çizer, renk seçer, boyar. Yazıcıyı her zaman yetişkin çalıştırır.\n⚠️ Kapalı kasalı model seç, iyi havalanan bir yere koy, çocuğun uyuduğu odada çalıştırma. Küçük parçaları 3 yaş altına verme.\n\n📌 Kaydet, karar vermeye çalışan bir ebeveyne gönder.\nSenin çocuğun ne yapmak isterdi? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dyazıcı #3dbaskı #ebeveyn #çocukgelişimi #anneçocuk"
     }
   ]
 }
