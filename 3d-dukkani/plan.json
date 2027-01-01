@@ -487,7 +487,7 @@
       "tur": "reels",
       "konu": "Yılbaşında yazıcı mı geldi? 5 altın kural",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "kart": {
         "etiket": "Yeni başlayanlar",
         "baslik": "Yazıcı mı<br><em>hediye geldi?</em>",
@@ -518,19 +518,19 @@
       "aciklama": "İyi yıllar! 🎉 Yılbaşında 3D yazıcı mı hediye geldi?\n\nİlk haftanın 5 altın kuralı:\n1️⃣ PLA ile başla\n2️⃣ Tablayı temiz tut (IPA)\n3️⃣ Filamenti kuru sakla\n4️⃣ İlk katmanı izle\n5️⃣ Önce hazır profillerle bas\n\n📌 Kaydet, yazıcısı yeni gelen birine gönder.\nİlk baskın ne olacak? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #yenibaşlayanlar #bambulab",
       "kapak_ms": 1500,
       "sesli": true,
-      "not": "30 Aralık: kullanıcı bilgi videolarını yeniden 16:00'ya aldı; günlük görev paylaşır"
+      "medya_id": "18115734155216513"
     },
     {
       "tarih": "2027-01-01",
       "tur": "reels",
       "konu": "Babaannemin Kurabiyesi filmi (3B, kadın anlatımlı)",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "ozel": true,
       "kapak": "gonderiler/kapak/babaannemin-kurabiyesi.jpg",
       "dosya": "videolar/babaannemin-kurabiyesi.mp4",
       "aciklama": "3D baskı kurabiye kalıbı nasıl yapılır? Duru, babaannesinin kaybolan kalıbını eski defterdeki çizimden yeniden bastı. 🍪\n\nBabaannesi artık adını bile unutuyordu. Ama kalıbı avucuna alınca, elleri hamuru kendiliğinden açtı.\n\nSen de eski bir kalıbı geri getirmek istersen:\n1️⃣ Çizimin fotoğrafını tam tepeden çek, dış hattını SVG'ye çevir.\n2️⃣ Hattı 12–15 mm yükselt. Kesen kenarı ince tut (0,8 mm civarı), üst kenarı geniş bırak ki eli acıtmasın.\n3️⃣ Tertemiz bir nozulla, gıdaya uygun olduğu belirtilen filamentle bas.\n4️⃣ Katman aralarında kırıntı kalır ve orada bakteri üreyebilir. Hamurla kalıbın arasına streç film koy, ılık suyla elde yıka, eskitmeden yenile.\n5️⃣ Kalıbı fırına sokma, bulaşık makinesine atma. PLA yumuşar.\n\nTanıdık kokular, müzikler ve hareketler bazen kelimelerden önce geri gelir. Her zaman olmaz, ama birlikte hamur açmak yine de güzeldir. 🧡\n\n📌 Kaydet, bayramdan önce lazım olur.\nSen hangi tadı yeniden bulmak isterdin? 👇\n\n🎬 3B canlandırma, seslendirme yapay zekâ ile hazırlandı.\n\n#3dbaskı #kurabiyekalıbı #3dyazıcı #babaanne #aile",
-      "not": "1 Ocak 20:00'de ayrı görevle paylaşılacak"
+      "medya_id": "18151655911629041"
     },
     {
       "tarih": "2027-01-02",
