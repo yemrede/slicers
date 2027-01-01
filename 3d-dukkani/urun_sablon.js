@@ -31,6 +31,15 @@ const S = {
    ${H ? `<div style="left:${540 - H.w / 2}px;top:966px;width:${H.w}px">${H.svg}</div>` : `<div style="left:104px;right:104px;top:980px;text-align:center;font:600 56px Outfit;color:${R.zemin}">${U.ust}</div>`}
    <div style="left:104px;right:104px;top:1072px;text-align:center;color:${R.koyu}"><div class=sig data-w=790 style="font:600 58px/1.16 Outfit;letter-spacing:-1.3px;white-space:nowrap">${U.alt}</div></div>
    <div style="left:138px;right:138px;bottom:110px;height:74px;display:flex;justify-content:space-between;align-items:center;color:${R.koyu};font:600 29px Outfit"><img src="${LS}" style="height:74px"><svg width=300 height=36 viewBox="0 0 300 36">${[0, 1, 2, 3, 4].map(i => (i % 2 ? arti(30 + i * 60, 18, 5, R.ara) : elmas(30 + i * 60, 18, 3, 5, [R.zemin, R.acik, R.koyu]))).join('')}</svg><span>@3dukkanimiz</span></div>`; },
+  // 3b) Dokuma, hikâye boyu (1080x1920): yazılar Instagram'ın üst/alt düğmelerinden uzakta, altta çıkartma için yer var
+  hikaye: f => { const H = require('./kilim_harf.js').yaz(U.ust.toLocaleUpperCase('tr'), 5.6, { govde: R.zemin, ic: '#E9B98F', nokta: R.koyu, noktaIc: R.zemin }); let p = ''; const c = [R.acik, R.ara, R.koyu];
+    for (let j = 0; j < 16; j++) { const y = 60 + j * 120; for (let i = 0; i < 9; i++) { const x = 60 + i * 120, ic = y > 250 && y < 1650 && x > 100 && x < 980; if (ic) continue; p += (i + j) % 2 ? elmas(x, y, 3, 7, c) : elmas(x, y, 5, 7, c); if (i < 8 && !(y > 250 && y < 1650)) p += arti(x + 60, y, 6, R.ara); if (j < 15 && !(y + 60 > 222 && y + 60 < 1670 && x > 100 && x < 980)) p += arti(x, y + 60, 6, R.ara); } }
+    return `<div style="inset:0;background:${R.zemin}"></div><svg style="left:0;top:0" width=1080 height=1920>${p}</svg>
+   <div style="left:106px;top:236px;width:868px;height:1428px;background:${R.acik}"></div><img class=f src="${f.d}" style="left:120px;top:250px;width:840px;height:940px;object-fit:cover;object-position:${f.odak || '50%'} 50%">
+   <div style="left:${540 - H.w / 2}px;top:1228px;width:${H.w}px">${H.svg}</div>
+   <div style="left:120px;right:120px;top:1346px;text-align:center;color:${R.koyu}"><div class=sig data-w=790 style="font:600 58px/1.16 Outfit;letter-spacing:-1.3px;white-space:nowrap">${U.alt}</div></div>
+   <svg style="left:390px;top:1446px" width=300 height=36 viewBox="0 0 300 36">${[0, 1, 2, 3, 4].map(i => (i % 2 ? arti(30 + i * 60, 18, 5, R.ara) : elmas(30 + i * 60, 18, 3, 5, [R.zemin, R.acik, R.koyu]))).join('')}</svg>
+   <div style="left:160px;right:160px;top:1520px;height:96px;display:flex;justify-content:space-between;align-items:center;color:${R.koyu};font:600 36px Outfit"><img src="${LS}" style="height:96px"><span>@3dukkanimiz</span></div>`; },
   // 4) Sayfa kartı: bilgi videolarımızın beyaz başlık kartı + işaretler
   kart: f => `<div style="inset:0;background:#EAE9E3"></div>
    <img class=f src="${f.d}" style="left:40px;top:268px;width:1000px;height:940px;object-fit:cover;object-position:50% 62%;border-radius:44px">
@@ -44,7 +53,8 @@ const S = {
   fs.mkdirSync(CIK, { recursive: true }); const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 2 });
   for (const s of (SEC ? SEC.split(',') : Object.keys(S))) for (const f of U.foto) {
     f.d = 'data:image/jpeg;base64,' + b64(path.resolve(path.dirname(AYAR), f.dosya));
-    await p.setContent(`<style>@font-face{font-family:Outfit;src:url(data:font/ttf;base64,${b64(path.join(M, 'outfit.ttf'))});font-weight:100 900}*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:Outfit}body>*{position:absolute}
+    const boy = s === 'hikaye' ? 1920 : 1350; await p.setViewportSize({ width: 1080, height: boy });
+    await p.setContent(`<style>@font-face{font-family:Outfit;src:url(data:font/ttf;base64,${b64(path.join(M, 'outfit.ttf'))});font-weight:100 900}*{margin:0;box-sizing:border-box}body{width:1080px;height:${boy}px;overflow:hidden;position:relative;font-family:Outfit}body>*{position:absolute}
 .rz{background:rgba(252,250,244,.94);border-radius:28px;padding:15px 20px;box-shadow:0 8px 24px rgba(0,0,0,.22)}.rz img{height:88px;display:block}</style>${S[s](f)}`);
     await p.evaluate(async () => { await document.fonts.ready; await Promise.all([...document.images].map(i => i.decode()));
       for (const i of document.querySelectorAll('.ak')) { const c = document.createElement('canvas'); c.width = i.naturalWidth; c.height = i.naturalHeight; const x = c.getContext('2d'); x.drawImage(i, 0, 0); const d = x.getImageData(0, 0, c.width, c.height), a = d.data; for (let k = 0; k < a.length; k += 4) if (Math.max(a[k], a[k + 1], a[k + 2]) - Math.min(a[k], a[k + 1], a[k + 2]) < 50) { a[k] = 247; a[k + 1] = 235; a[k + 2] = 221; } x.putImageData(d, 0, 0); i.src = c.toDataURL(); await i.decode(); } // koyu zeminde logonun siyahları krem olur
