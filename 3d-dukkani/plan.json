@@ -555,7 +555,7 @@
       "tur": "reels",
       "konu": "Ayar Kartı #06: Warping (köşe kalkması)",
       "onay": true,
-      "paylasildi": false,
+      "paylasildi": true,
       "kart": {
         "etiket": "Ayar kartı · #06",
         "baslik": "Köşeler<br><em>tabladan kalkıyor</em> mu?",
@@ -592,7 +592,8 @@
       "aciklama": "Baskının köşeleri tabladan kalkıyor mu? 📐 Buna warping deniyor.\n\n5 çözüm:\n1️⃣ 5–8 mm brim ekle\n2️⃣ Tabla sıcaklığını sabit tut\n3️⃣ Cereyandan koru\n4️⃣ İnce bir kat glue stick\n5️⃣ İlk katmanda fan kapalı\n\n📌 Kaydet, bir dahaki baskında lazım olacak.\nSen en çok hangi filamentte yaşıyorsun? 👇\n\n#3dbaskı #3dyazıcı #3dprinting #warping #filament",
       "kapak_ms": 1500,
       "sesli": true,
-      "not": "30 Aralık: kullanıcı bilgi videolarını yeniden 16:00'ya aldı; günlük görev paylaşır"
+      "not": "30 Aralık: kullanıcı bilgi videolarını yeniden 16:00'ya aldı; günlük görev paylaşır",
+      "medya_id": "18094476068288891"
     },
     {
       "tarih": "2027-01-02",
