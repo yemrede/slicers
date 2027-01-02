@@ -148,7 +148,7 @@ module.exports = {
     { a: 32.0, b: 33.4, h: '<em>Oğlum da.</em>' },
     { a: 34.0, b: 36.95, h: 'Artık vitrine bakınca<br><em>başka bir şey</em> soruyor:' },
     { a: 37.15, b: 39.5, h: '“Anne, bunu<br><em>yapalım mı?”</em>' }] },
-  masalar: { n: 1234, son: 51.4, dur: 56.4, tk: 17.0, iz: 1222, izk: 'width:470px;left:-26px;top:-238px', renk: '#FFD98A', gec: 52.8,
+  masalar: { n: 1234, son: 51.4, dur: 56.4, tk: 17.0, iz: 1222, izk: 'width:450px;left:-38px;top:-285px', renk: '#FFD98A', gec: 52.8,
     ust: 'Kilim motifli tütsülük & kalemlik', bas: 'Uzaktaki birine<br><b>evini hatırlat.</b>', alt: 'Sipariş için bize yaz', s: [
     { a: 0, b: 3.6, k: 1, h: 'Her akşam annesine<br><em>aynı şeyi söylerdi:</em>' },
     { a: 3.8, b: 4.9, h: '<em>“İyiyim.”</em>' },
@@ -169,7 +169,7 @@ module.exports = {
     { a: 43.25, b: 46.2, h: 'Aynısından bir tane de,<br><em>onun masasındaydı.</em>' },
     { a: 46.7, b: 48.85, h: 'Uzaktaki birine,<br><em>evini hatırlat.</em>' },
     { a: 49.1, b: 51.6, h: 'Kilim motifli<br><em>tütsülük & kalemlik</em>' }] },
-  ofis: { n: 1272, son: 53.0, dur: 57.8, tk: 15.9, iz: 1260, izk: 'width:470px;left:-26px;top:-238px', renk: '#FFD98A', gec: 54.4,
+  ofis: { n: 1272, son: 53.0, dur: 57.8, tk: 15.9, iz: 1260, izk: 'width:450px;left:-38px;top:-285px', renk: '#FFD98A', gec: 54.4,
     ust: 'Kilim motifli tütsülük & kalemlik', bas: 'Masası gri<br><b>kalana.</b>', alt: 'Sipariş için bize yaz', s: [
     { a: 0, b: 2.0, k: 1, h: 'Derya’nın<br><em>ilk iş günüydü.</em>' },
     { a: 2.1, b: 3.7, h: 'Bütün masalar <em>griydi.</em>' },
@@ -180,7 +180,7 @@ module.exports = {
     { a: 15.75, b: 19.1, h: 'İş yerinde böyle biri varsa,<br><em>bizi takip et!</em>' },
     { a: 19.45, b: 21.95, h: 'Bir cuma, Kemal Bey<br><em>emekli oldu.</em>' },
     { a: 22.25, b: 23.95, h: 'O masa da <em>griye döndü.</em>' },
-    { a: 24.3, b: 27.55, h: 'Pazartesi, Derya’nın masasında<br><em>bir kutu vardı.</em>' },
+    { a: 24.3, b: 27.55, h: 'Pazartesi, masasında<br><em>bir kutu vardı.</em>' },
     { a: 31.5, b: 34.3, h: 'O gün ofis,<br><em>ilk kez gri değildi.</em>' },
     { a: 34.65, b: 37.3, h: '<em>Üç yıl sonra,</em><br>yeni gelen biri sordu:' },
     { a: 37.5, b: 39.1, h: '<em>“Kaleminiz var mı?”</em>' },
