@@ -1,4 +1,8 @@
-# Aranma yıldızları — DURUM: video hazır, PAYLAŞIM ONAYI YOK
+# Aranma yıldızları — DURUM: 2 Ocak 16:32 yayınlandı (YT + IG). TikTok taslaklarda, kullanıcı elle yayınlayacak
+
+YT: https://www.youtube.com/watch?v=JMyvbpN2lEc
+IG: https://www.instagram.com/reel/DhsfWzsypFz/
+
 
 GTA 6'da Yıldızın Kırmızıysa KURTULMADIN! ⭐ Renklerin Anlamı
 
