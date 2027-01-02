@@ -35,11 +35,11 @@ const S = {
   hikaye: f => { const H = require('./kilim_harf.js').yaz(U.ust.toLocaleUpperCase('tr'), 5.6, { govde: R.zemin, ic: '#E9B98F', nokta: R.koyu, noktaIc: R.zemin }); let p = ''; const c = [R.acik, R.ara, R.koyu];
     for (let j = 0; j < 16; j++) { const y = 60 + j * 120; for (let i = 0; i < 9; i++) { const x = 60 + i * 120, ic = y > 250 && y < 1650 && x > 100 && x < 980; if (ic) continue; p += (i + j) % 2 ? elmas(x, y, 3, 7, c) : elmas(x, y, 5, 7, c); if (i < 8 && !(y > 250 && y < 1650)) p += arti(x + 60, y, 6, R.ara); if (j < 15 && !(y + 60 > 222 && y + 60 < 1670 && x > 100 && x < 980)) p += arti(x, y + 60, 6, R.ara); } }
     return `<div style="inset:0;background:${R.zemin}"></div><svg style="left:0;top:0" width=1080 height=1920>${p}</svg>
-   <div style="left:106px;top:236px;width:868px;height:1428px;background:${R.acik}"></div><img class=f src="${f.d}" style="left:120px;top:250px;width:840px;height:940px;object-fit:cover;object-position:${f.odak || '50%'} 50%">
-   <div style="left:${540 - H.w / 2}px;top:1228px;width:${H.w}px">${H.svg}</div>
-   <div style="left:120px;right:120px;top:1346px;text-align:center;color:${R.koyu}"><div class=sig data-w=790 style="font:600 58px/1.16 Outfit;letter-spacing:-1.3px;white-space:nowrap">${U.alt}</div></div>
-   <svg style="left:390px;top:1446px" width=300 height=36 viewBox="0 0 300 36">${[0, 1, 2, 3, 4].map(i => (i % 2 ? arti(30 + i * 60, 18, 5, R.ara) : elmas(30 + i * 60, 18, 3, 5, [R.zemin, R.acik, R.koyu]))).join('')}</svg>
-   <div style="left:160px;right:160px;top:1520px;height:96px;display:flex;justify-content:space-between;align-items:center;color:${R.koyu};font:600 36px Outfit"><img src="${LS}" style="height:96px"><span>@3dukkanimiz</span></div>`; },
+   <div style="left:106px;top:236px;width:868px;height:1428px;background:${R.acik}"></div><img class=f src="${f.d}" style="left:120px;top:250px;width:840px;height:850px;object-fit:cover;object-position:${f.odak || '50%'} 50%">
+   <div style="left:${540 - H.w / 2}px;top:1134px;width:${H.w}px">${H.svg}</div>
+   <div style="left:120px;right:120px;top:1250px;text-align:center;color:${R.koyu}"><div class=sig data-w=790 style="font:600 58px/1.16 Outfit;letter-spacing:-1.3px;white-space:nowrap">${U.alt}</div></div>
+   <svg style="left:390px;top:1344px" width=300 height=36 viewBox="0 0 300 36">${[0, 1, 2, 3, 4].map(i => (i % 2 ? arti(30 + i * 60, 18, 5, R.ara) : elmas(30 + i * 60, 18, 3, 5, [R.zemin, R.acik, R.koyu]))).join('')}</svg>
+   <div style="left:160px;right:160px;top:1540px;height:96px;display:flex;justify-content:space-between;align-items:center;color:${R.koyu};font:600 36px Outfit"><img src="${LS}" style="height:96px"><span>@3dukkanimiz</span></div>`; },
   // 4) Sayfa kartı: bilgi videolarımızın beyaz başlık kartı + işaretler
   kart: f => `<div style="inset:0;background:#EAE9E3"></div>
    <img class=f src="${f.d}" style="left:40px;top:268px;width:1000px;height:940px;object-fit:cover;object-position:50% 62%;border-radius:44px">
