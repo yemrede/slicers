@@ -25,6 +25,8 @@ elif AD == 'masalar':                                        # iki masa, ortada 
     m.durum(k('iki', 2.9)); m.otur(m.ZEY, -2.55, -1.6, 0, (-.05,.06,.42), (-1.0,-1.0), rz=.18, z=.1); m.otur(m.ANS, 2.6, -1.6, 0, (-.05,-.06,-.42), (-1.0,-1.0), rz=-.18, z=.05)
     for U, x in ((m.U1,-2.2), (m.U2,2.25)): U['kok'].location.x = x; U['kok'].scale = (.30,)*3
     m.bpy.context.view_layer.update(); [m.kalp_ciz(S, tuple(m.uc(U)), (0,6.95), 1.06, s, 3, 1, 1., .17, tas=1) for S, s, U in ((m.K1,-1,m.U1), (m.K2,1,m.U2))]; [setattr(o.location, 'z', o.location.z-3.3) for o in m.IKI.children if o.type == 'MESH' and o.dimensions.x < .3]; m.kamera((0,-3,4.35), 16.6, 0, 3, 40)
+elif AD == 'ofis':                                           # gri sıraların ortasında tek kırmızı köşe ve Kemal Bey
+    m.durum(k('kose', 4.6)); [m.gorunur(o, True) for o in m.SIR]; m.gorunur(m.EKN, False); m.gorunur(m.LMB, False); m.gorunur(m.PNC, False); m.koy(m.U1, (-.05,-5.7,m.MT), 0, .46); m.otur(m.KEM, 0, -1.9, 0, (-.02,.05,.06), (-.9,-.9), z=.35); m.yuz(m.KEM, 'mutlu', 'gul'); m.kamera((0,-3,3.6), 14.2, 0, 7, 24)
 else:                                                        # suçüstü: tablada Pamuk, tepesinde spagetti
     m.durum(k('yaka', .95)); m.POK.rotation_euler = (0,.14,0); [setattr(o, 'hide_render', n != 'acik') for n, o in m.POL.items()]; m.kamera((.1,-6.0,4.45), 8.6, 0, 7, 10)
 m.uret_kapak()
